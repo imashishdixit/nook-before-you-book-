@@ -1,0 +1,354 @@
+{
+  "id": "a3fcc02d-3aef-4830-a0bc-d43485b39dcc",
+  "createdAt": "2026-12-11T04:42:09.598Z",
+  "model": "gemini-3.5-flash-lite",
+  "promptVersion": "uc-discovery-1.0",
+  "sources": [
+    {
+      "id": "RDT002_A01",
+      "text": "So i booked urban company bathroom intense cleaning.. Rs 500 for one bathroom.. the guy cleaned ok but he damaged the floor tiles.. he literally broke the corner of the tiles..\n\nI complained to UC.. They are also saying\" we will fix it with white cement or we will refund with rs 165\"\n\nIt's a rented house..Naalaiku house owner kita nan enna solluven..\n\nIt's like we can't even hold them accountable for their mistakes.\n\nGood for u then.. But i am never booking in UC again",
+      "sourceType": "Reddit",
+      "url": "https://www.reddit.com/r/chennaicity/comments/1wutlrh/do_not_book_urban_company_bathroom_cleaning/",
+      "category": "Bathroom cleaning",
+      "city": "Unknown",
+      "collectedAt": "2026-12-11",
+      "collectionNote": "User-pasted transcript; direct access unavailable. Bathroom-cleaning original post and same author's later refusal-to-book statement. Excerpts grouped per account, not necessarily a continuous quote. One selected thread; no verified dates or 90-day outcome. Reuse rights not independently verified."
+    },
+    {
+      "id": "RDT002_A02",
+      "text": "They did a great job at mine .",
+      "sourceType": "Reddit",
+      "url": "https://www.reddit.com/r/chennaicity/comments/1wutlrh/do_not_book_urban_company_bathroom_cleaning/",
+      "category": "Unknown",
+      "city": "Unknown",
+      "collectedAt": "2026-12-11",
+      "collectionNote": "User-pasted transcript; direct access unavailable. Comment beginning 'They did a great job'. Excerpts grouped per account, not necessarily a continuous quote. One selected thread; no verified dates or 90-day outcome. Reuse rights not independently verified."
+    },
+    {
+      "id": "RDT002_A03",
+      "text": "I booked them for a fridge cleaning service after much hesitation. It was my first time booking with them. I really thought the guy did a great job and even complimented him.\n\nOnly after an hour or so i noticed he broke the freezer panel. Now the whole fridge is full of mists and when I complained they just gave me a refund of 100/-\n\nthey said I can book another free visit from them for repair inspection but I get this message that all the professionals are busy and I can't book any.",
+      "sourceType": "Reddit",
+      "url": "https://www.reddit.com/r/chennaicity/comments/1wutlrh/do_not_book_urban_company_bathroom_cleaning/",
+      "category": "Fridge cleaning",
+      "city": "Unknown",
+      "collectedAt": "2026-12-11",
+      "collectionNote": "User-pasted transcript; direct access unavailable. First-time fridge-cleaning account. Excerpts grouped per account, not necessarily a continuous quote. One selected thread; no verified dates or 90-day outcome. Reuse rights not independently verified."
+    },
+    {
+      "id": "RDT002_A04",
+      "text": "I once booked in 2024.\n\nHe didn’t even use any liquid. That’s when I stopped using urban company completely.",
+      "sourceType": "Reddit",
+      "url": "https://www.reddit.com/r/chennaicity/comments/1wutlrh/do_not_book_urban_company_bathroom_cleaning/",
+      "category": "Unknown",
+      "city": "Unknown",
+      "collectedAt": "2026-12-11",
+      "collectionNote": "User-pasted transcript; direct access unavailable. Comment about a 2024 booking followed by stopping use. Excerpts grouped per account, not necessarily a continuous quote. One selected thread; no verified dates or 90-day outcome. Reuse rights not independently verified."
+    },
+    {
+      "id": "RDT002_A05",
+      "text": "I had a oven which stopped working, and I booked an expert in oven repair through UC.\n\nI tried calling UC support and they werent helpful at all. I decided then that I will never use UC services no matter how cheap they are. The best is to give to a local vendors who have setup shop.",
+      "sourceType": "Reddit",
+      "url": "https://www.reddit.com/r/chennaicity/comments/1wutlrh/do_not_book_urban_company_bathroom_cleaning/",
+      "category": "Oven repair",
+      "city": "Unknown",
+      "collectedAt": "2026-12-11",
+      "collectionNote": "User-pasted transcript; direct access unavailable. Oven-repair account describing unsuccessful attempts and local-provider preference. Excerpts grouped per account, not necessarily a continuous quote. One selected thread; no verified dates or 90-day outcome. Reuse rights not independently verified."
+    },
+    {
+      "id": "RDT002_A06",
+      "text": "i have urban company cleaning services over , atleast 3-4 times a year , they do some extraordinary work",
+      "sourceType": "Reddit",
+      "url": "https://www.reddit.com/r/chennaicity/comments/1wutlrh/do_not_book_urban_company_bathroom_cleaning/",
+      "category": "Cleaning",
+      "city": "Unknown",
+      "collectedAt": "2026-12-11",
+      "collectionNote": "User-pasted transcript; direct access unavailable. Comment reporting cleaning 3-4 times per year. Excerpts grouped per account, not necessarily a continuous quote. One selected thread; no verified dates or 90-day outcome. Reuse rights not independently verified."
+    },
+    {
+      "id": "RDT002_A07",
+      "text": "Enaku super ah paninanga. I've booked thrice so far. Even the bucket and mugs shined so well",
+      "sourceType": "Reddit",
+      "url": "https://www.reddit.com/r/chennaicity/comments/1wutlrh/do_not_book_urban_company_bathroom_cleaning/",
+      "category": "Unknown",
+      "city": "Unknown",
+      "collectedAt": "2026-12-11",
+      "collectionNote": "User-pasted transcript; direct access unavailable. Comment reporting three bookings and good cleaning. Excerpts grouped per account, not necessarily a continuous quote. One selected thread; no verified dates or 90-day outcome. Reuse rights not independently verified."
+    },
+    {
+      "id": "RDT002_A08",
+      "text": "opposite here\n\nam super satisfied with their service",
+      "sourceType": "Reddit",
+      "url": "https://www.reddit.com/r/chennaicity/comments/1wutlrh/do_not_book_urban_company_bathroom_cleaning/",
+      "category": "Unknown",
+      "city": "Unknown",
+      "collectedAt": "2026-12-11",
+      "collectionNote": "User-pasted transcript; direct access unavailable. Comment beginning 'opposite here'. Excerpts grouped per account, not necessarily a continuous quote. One selected thread; no verified dates or 90-day outcome. Reuse rights not independently verified."
+    },
+    {
+      "id": "RDT002_A09",
+      "text": "I've had really good experiences with bathroom cleaning on UC.\n\nwe've been using them for a yearly cleaning for a few years now and have met some extremely knowledgeable, professional guys.",
+      "sourceType": "Reddit",
+      "url": "https://www.reddit.com/r/chennaicity/comments/1wutlrh/do_not_book_urban_company_bathroom_cleaning/",
+      "category": "Bathroom cleaning",
+      "city": "Unknown",
+      "collectedAt": "2026-12-11",
+      "collectionNote": "User-pasted transcript; direct access unavailable. Comment describing yearly cleaning for several years. Excerpts grouped per account, not necessarily a continuous quote. One selected thread; no verified dates or 90-day outcome. Reuse rights not independently verified."
+    },
+    {
+      "id": "RDT002_A10",
+      "text": "It’s person specific. I had one guy come and clean 2 baths and it went well",
+      "sourceType": "Reddit",
+      "url": "https://www.reddit.com/r/chennaicity/comments/1wutlrh/do_not_book_urban_company_bathroom_cleaning/",
+      "category": "Bathroom cleaning",
+      "city": "Unknown",
+      "collectedAt": "2026-12-11",
+      "collectionNote": "User-pasted transcript; direct access unavailable. Comment describing two bathrooms cleaned successfully. Excerpts grouped per account, not necessarily a continuous quote. One selected thread; no verified dates or 90-day outcome. Reuse rights not independently verified."
+    },
+    {
+      "id": "RDT002_A12",
+      "text": "I had awesome experience with bathroom cleaning but for drain block removal that guy came and did nothing just said open this and check that’s it he made sure not to make his hands dirty",
+      "sourceType": "Reddit",
+      "url": "https://www.reddit.com/r/chennaicity/comments/1wutlrh/do_not_book_urban_company_bathroom_cleaning/",
+      "category": "Bathroom cleaning and drain unblocking",
+      "city": "Unknown",
+      "collectedAt": "2026-12-11",
+      "collectionNote": "User-pasted transcript; direct access unavailable. Comment comparing bathroom cleaning with drain-block removal. Excerpts grouped per account, not necessarily a continuous quote. One selected thread; no verified dates or 90-day outcome. Reuse rights not independently verified."
+    },
+    {
+      "id": "RDT002_A13",
+      "text": "We use bathroom cleaning & whole house cleaning through UC almost every month...havent faced a problem so far.",
+      "sourceType": "Reddit",
+      "url": "https://www.reddit.com/r/chennaicity/comments/1wutlrh/do_not_book_urban_company_bathroom_cleaning/",
+      "category": "Bathroom and whole-house cleaning",
+      "city": "Unknown",
+      "collectedAt": "2026-12-11",
+      "collectionNote": "User-pasted transcript; direct access unavailable. Comment reporting almost-monthly bathroom and whole-house cleaning. Excerpts grouped per account, not necessarily a continuous quote. One selected thread; no verified dates or 90-day outcome. Reuse rights not independently verified."
+    },
+    {
+      "id": "RDT002_A14",
+      "text": "I booked once and that guy poured acid way too much or idk what he poured .. The porcelain in the WC eroded and it still looks kinda abnormal.",
+      "sourceType": "Reddit",
+      "url": "https://www.reddit.com/r/chennaicity/comments/1wutlrh/do_not_book_urban_company_bathroom_cleaning/",
+      "category": "Unknown",
+      "city": "Unknown",
+      "collectedAt": "2026-12-11",
+      "collectionNote": "User-pasted transcript; direct access unavailable. Comment reporting a single booking and surface erosion. Excerpts grouped per account, not necessarily a continuous quote. One selected thread; no verified dates or 90-day outcome. Reuse rights not independently verified."
+    },
+    {
+      "id": "RDT002_A15",
+      "text": "i have booked bathroom cleaning from UC more than a dozen times, never faced any negative issue. but what u caution is right, if they break something, accountability would be a headache.\n\nat least with UC as a company we can escalate and ask for some monies.",
+      "sourceType": "Reddit",
+      "url": "https://www.reddit.com/r/chennaicity/comments/1wutlrh/do_not_book_urban_company_bathroom_cleaning/",
+      "category": "Bathroom cleaning",
+      "city": "Unknown",
+      "collectedAt": "2026-12-11",
+      "collectionNote": "User-pasted transcript; direct access unavailable. Comment reporting more than a dozen bookings and comparing accountability with local alternatives. Excerpts grouped per account, not necessarily a continuous quote. One selected thread; no verified dates or 90-day outcome. Reuse rights not independently verified."
+    }
+  ],
+  "duplicates": [],
+  "analysis": {
+    "summary": "An analysis of Reddit feedback regarding Urban Company services in Chennai, focusing on cleaning, appliance repair, and property damage accountability.",
+    "annotations": [
+      {
+        "sourceId": "RDT002_A01",
+        "stage": "Post-service",
+        "returnStatus": "Unknown",
+        "quote": "Good for u then.. But i am never booking in UC again",
+        "needTrigger": "Needed intense cleaning for a rented house bathroom",
+        "expectation": "Professional cleaning without property damage and reliable accountability if damage occurs",
+        "alternative": "Unknown",
+        "interpretation": "The user experienced floor tile damage during a bathroom cleaning and faced inadequate compensation, leading to total refusal to rebook.",
+        "uncertainty": "Exact date of booking within a 90-day window is not provided."
+      },
+      {
+        "sourceId": "RDT002_A02",
+        "stage": "Post-service",
+        "returnStatus": "Unknown",
+        "quote": "They did a great job at mine .",
+        "needTrigger": "General home service need",
+        "expectation": "Satisfactory execution of service",
+        "alternative": "Unknown",
+        "interpretation": "Short positive feedback indicating successful service fulfillment.",
+        "uncertainty": "Lacks specific service category and timeframe."
+      },
+      {
+        "sourceId": "RDT002_A03",
+        "stage": "Post-service",
+        "returnStatus": "Unknown",
+        "quote": "I booked them for a fridge cleaning service after much hesitation. It was my first time booking with them.",
+        "needTrigger": "Fridge cleaning requirement",
+        "expectation": "Thorough cleaning without physical damage to appliances",
+        "alternative": "Hesitation suggesting other unstated cleaning methods",
+        "interpretation": "First-time user experienced fridge panel breakage and encountered unhelpful support and scheduling bottlenecks for repairs.",
+        "uncertainty": "Subsequent booking status within 90 days is unknown."
+      },
+      {
+        "sourceId": "RDT002_A04",
+        "stage": "Post-service",
+        "returnStatus": "No repeat within 90d",
+        "quote": "That’s when I stopped using urban company completely.",
+        "needTrigger": "Cleaning service requirement",
+        "expectation": "Professional cleaning standards using appropriate liquids",
+        "alternative": "Unknown",
+        "interpretation": "Poor past performance in 2024 led to permanent discontinuation of platform use.",
+        "uncertainty": "Exact elapsed window duration is implicitly long-term rather than strictly measured 90 days."
+      },
+      {
+        "sourceId": "RDT002_A05",
+        "stage": "Post-service",
+        "returnStatus": "No repeat within 90d",
+        "quote": "I decided then that I will never use UC services no matter how cheap they are. The best is to give to a local vendors who have setup shop.",
+        "needTrigger": "Oven breakdown requiring repair",
+        "expectation": "Effective support and resolution for malfunctioning appliances",
+        "alternative": "Local vendors who have setup shop",
+        "interpretation": "Unhelpful support during an oven repair failure pushed the user toward local independent vendors.",
+        "uncertainty": "Exact 90-day tracking window not explicitly specified."
+      },
+      {
+        "sourceId": "RDT002_A06",
+        "stage": "Post-service",
+        "returnStatus": "Returned within 90d",
+        "quote": "i have urban company cleaning services over , atleast 3-4 times a year",
+        "needTrigger": "Routine home cleaning maintenance",
+        "expectation": "Extraordinary and consistent cleaning quality",
+        "alternative": "Unknown",
+        "interpretation": "High frequency repeat usage indicates strong satisfaction and recurring need fulfillment.",
+        "uncertainty": "Exact intervals between repeat bookings inside a specific 90-day anchor are inferred from frequency."
+      },
+      {
+        "sourceId": "RDT002_A07",
+        "stage": "Post-service",
+        "returnStatus": "Returned within 90d",
+        "quote": "I've booked thrice so far.",
+        "needTrigger": "Home cleaning requirement",
+        "expectation": "High-quality cleaning extending to small items like buckets and mugs",
+        "alternative": "Unknown",
+        "interpretation": "Multiple completed bookings show positive recurring engagement.",
+        "uncertainty": "Dates of the three bookings are unverified."
+      },
+      {
+        "sourceId": "RDT002_A08",
+        "stage": "Post-service",
+        "returnStatus": "Unknown",
+        "quote": "am super satisfied with their service",
+        "needTrigger": "General home service",
+        "expectation": "Quality execution",
+        "alternative": "Unknown",
+        "interpretation": "General positive sentiment supporting platform quality.",
+        "uncertainty": "Lacks specific context or timeline."
+      },
+      {
+        "sourceId": "RDT002_A09",
+        "stage": "Post-service",
+        "returnStatus": "Returned within 90d",
+        "quote": "we've been using them for a yearly cleaning for a few years now",
+        "needTrigger": "Yearly deep bathroom cleaning",
+        "expectation": "Knowledgeable and professional service execution",
+        "alternative": "Unknown",
+        "interpretation": "Long-term habitual repeat user experiencing consistently good service.",
+        "uncertainty": "Exact booking intervals within 90 days."
+      },
+      {
+        "sourceId": "RDT002_A10",
+        "stage": "Post-service",
+        "returnStatus": "Unknown",
+        "quote": "It’s person specific. I had one guy come and clean 2 baths and it went well",
+        "needTrigger": "Two bathroom cleaning requirement",
+        "expectation": "Good execution by professional",
+        "alternative": "Unknown",
+        "interpretation": "Acknowledges variability depending on the assigned professional, but experienced a successful service.",
+        "uncertainty": "Future booking intent not specified."
+      },
+      {
+        "sourceId": "RDT002_A12",
+        "stage": "Post-service",
+        "returnStatus": "Unknown",
+        "quote": "I had awesome experience with bathroom cleaning but for drain block removal that guy came and did nothing",
+        "needTrigger": "Bathroom cleaning and drain block removal",
+        "expectation": "Effective resolution of specific plumbing issues",
+        "alternative": "Unknown",
+        "interpretation": "Mixed experience where cleaning was great but specialized drain unclogging was inadequate.",
+        "uncertainty": "Repeat booking behavior unknown."
+      },
+      {
+        "sourceId": "RDT002_A13",
+        "stage": "Post-service",
+        "returnStatus": "Returned within 90d",
+        "quote": "We use bathroom cleaning & whole house cleaning through UC almost every month...havent faced a problem so far.",
+        "needTrigger": "Monthly bathroom and whole house cleaning",
+        "expectation": "Consistent, trouble-free monthly service",
+        "alternative": "Unknown",
+        "interpretation": "High-frequency monthly repeat user demonstrating high loyalty and satisfaction.",
+        "uncertainty": "Exact booking dates within the 90-day window are implicit."
+      },
+      {
+        "sourceId": "RDT002_A14",
+        "stage": "Post-service",
+        "returnStatus": "Unknown",
+        "quote": "I booked once and that guy poured acid way too much or idk what he poured .. The porcelain in the WC eroded",
+        "needTrigger": "Bathroom cleaning",
+        "expectation": "Safe chemical usage without harming bathroom fixtures",
+        "alternative": "Unknown",
+        "interpretation": "Single booking resulted in permanent fixture damage due to chemical misuse.",
+        "uncertainty": "Return behavior not explicitly stated."
+      },
+      {
+        "sourceId": "RDT002_A15",
+        "stage": "Post-service",
+        "returnStatus": "Returned within 90d",
+        "quote": "i have booked bathroom cleaning from UC more than a dozen times, never faced any negative issue",
+        "needTrigger": "Routine bathroom cleaning",
+        "expectation": "Reliable recurring service quality and corporate accountability",
+        "alternative": "Local alternatives",
+        "interpretation": "Highly frequent repeat customer who values platform escalation mechanisms despite acknowledging risks.",
+        "uncertainty": "Exact timing of the dozen bookings relative to a 90-day window."
+      }
+    ],
+    "opportunities": [
+      {
+        "title": "Property Damage Claims and Resolution Transparency",
+        "need": "Clear, equitable compensation and repair pathways when home fixtures or appliances are accidentally damaged during a service.",
+        "sourceIds": [
+          "RDT002_A01",
+          "RDT002_A03"
+        ],
+        "counterEvidenceIds": [
+          "RDT002_A15"
+        ],
+        "productOutcome": "Streamlined damage reporting, transparent assessment, and realistic repair fulfillment workflows.",
+        "customerControl": "Direct",
+        "alternativeExplanation": "Users may exaggerate minor wear-and-tear or expect full replacements for pre-existing damages.",
+        "interviewQuestion": "Can you describe a time when a home service caused accidental damage, and how you expected the platform to handle the repair?"
+      },
+      {
+        "title": "Specialized Service Skill Verification",
+        "need": "Reliable technical competence for complex tasks like drain unblocking and appliance repair matching general cleaning standards.",
+        "sourceIds": [
+          "RDT002_A03",
+          "RDT002_A05",
+          "RDT002_A12"
+        ],
+        "counterEvidenceIds": [
+          "RDT002_A09",
+          "RDT002_A13"
+        ],
+        "productOutcome": "Category-specific qualification checks and specialized tool verification before dispatching professionals.",
+        "customerControl": "Partial",
+        "alternativeExplanation": "Complex issues may inherently carry higher failure rates regardless of platform vetting.",
+        "interviewQuestion": "What factors make you trust a platform for specialized repairs like appliances versus routine cleaning?"
+      }
+    ],
+    "limitations": [
+      "Sample consists of self-selected social media comments from a single Reddit thread, introducing survivorship and negativity bias.",
+      "Lack of verified timestamps prevents precise calculation of the 90-day return window for most respondents.",
+      "City-level context and exact behavioral frequencies cannot be independently audited from user-pasted transcripts."
+    ]
+  },
+  "durationMs": 7992,
+  "inputHash": "07fb9d5efca85ad001ec5677afa796c7bbdb1deb673d3d12bfcf5751a3e809a5",
+  "humanLabelIds": [],
+  "usage": {
+    "promptTokens": 3126,
+    "outputTokens": 2488
+  }
+}

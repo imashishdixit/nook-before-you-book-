@@ -1,0 +1,349 @@
+{
+  "respondentId": "P6",
+  "recordStartedOn": "2026-12-11",
+  "interviewStatus": "Completed through user-relayed responses",
+  "interviewCompletedOn": "2026-12-11",
+  "source": "Responses relayed by the user from an interview; no recording or documents collected.",
+  "consent": {
+    "anonymousNotes": true,
+    "anonymousQuotesInAssignment": true,
+    "reportedAnswer": "yes",
+    "reportedOn": "2026-12-11"
+  },
+  "eligibility": "Self-reported new paid full-home cleaning around 13 or 14 June 2026 meets the recent-booking screening condition on the interview date, with no redo, warranty claim or refund. Date is approximate and unverified.",
+  "repeatGroup": "No repeat within 90 days (self-reported): new paid full-home cleaning was the only June UC service, with no later UC bookings reported and a mature observation window. Exact date is recalled as about 13 or 14 June. Overall satisfaction is not yet established; transaction history is unverified.",
+  "totalCompletedUcBookings": {
+    "lowerEstimate": 7,
+    "upperEstimate": 8,
+    "approximate": true,
+    "reportedPeriod": "Lifetime use over about four years",
+    "uncertainty": "Respondent is unsure of the exact count. Includes services for themselves or their daughter; no account-level transaction verification or separate participant count inferred."
+  },
+  "answers": [
+    {
+      "questionNumber": 2,
+      "question": "What was the most recent service you had completed through Urban Company, and roughly which month and year was it?",
+      "reportedAnswer": "That was a full home deep cleaning, in June 2026. My in-laws were coming to stay with us for a month, and I wanted the whole house properly done before they arrived. We haven't booked anything through Urban Company since then.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 3,
+      "question": "Do you remember roughly what date in June the cleaning was completed?",
+      "reportedAnswer": "It was around the second week of June, maybe the 13th or 14th, a Saturday. My in-laws arrived the following week, so I'd planned it a few days ahead to have some buffer.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 4,
+      "question": "Was the full-home cleaning a new service, or did it involve a redo, warranty claim, or refund?",
+      "reportedAnswer": "it was a new paid service. I used a small discount coupon that was showing in the app, around ₹200 off, but otherwise I paid the full amount. There was no redo, warranty claim or refund.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 5,
+      "question": "Was the full-home cleaning your first completed UC service in June, or had another service been completed earlier that month?",
+      "reportedAnswer": "It was the only one in June. Before that, my last booking was a salon service at home for my daughter's school farewell, back in February or March this year",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 6,
+      "question": "Roughly how many services have you had completed through Urban Company since you first started using it?",
+      "reportedAnswer": "Around seven or eight, over about four years. Most of them were salon services at home for me or my daughter, plus an AC service once, a sofa cleaning, and the deep cleaning in June. I'm not sure of the exact count, but it's in that range.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 7,
+      "question": "How did you first hear about Urban Company?",
+      "reportedAnswer": "From our apartment's WhatsApp group. Someone asked for a good beautician who could come home, and a few ladies said they use Urban Company and shared screenshots of the services. I tried it for a facial at home, liked it, and kept using it for salon services after that.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 8,
+      "question": "What did you do from deciding the home needed a deep clean to booking the June service?",
+      "reportedAnswer": "Once we confirmed my in-laws' tickets, I walked around the house and made a list: kitchen tiles and cabinets, bathroom grout, fans, windows and the balcony grills. My maid does daily cleaning, but I knew she couldn't manage all that, even if I paid her extra.\n\nI asked in the apartment WhatsApp group, and someone shared a local cleaning agency's number. I called them for a quote, then checked Urban Company's full-home deep cleaning for a 3BHK. The agency was a little cheaper, but they couldn't confirm a date, and Urban Company showed a clear price and checklist. So I booked the Saturday slot on the app about a week in advance and applied the coupon.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 9,
+      "question": "What were you expecting from that full-home cleaning?",
+      "reportedAnswer": "I expected everything on my list to be covered properly, especially the kitchen grease and the bathroom grout, since that's what my mother-in-law notices first. I thought a team of two or three people would come with machines and finish the whole 3BHK in one day.\n\nI also expected them to be careful with our furniture and the puja room, and to clean the fans and windows without leaving dirty water and dust everywhere. Basically, I wanted the house to look like I'd spent a week cleaning it myself.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 10,
+      "question": "How did the actual cleaning compare with those expectations?",
+      "reportedAnswer": "It was mixed. Three people came with machines, and the kitchen came out really well. The cabinets and tiles were spotless and the chimney area was degreased properly. They were careful in the puja room too.\n\nBut the bathrooms weren't as good as I hoped. The grout still looked grey in places. They also said the balcony grills weren't part of the package, even though I'd assumed \"full home\" meant everything. It ran from 9 in the morning to almost 6 in the evening, and my maid still had to mop again the next day because of the dust. For around ₹6,000, I felt it was only okay.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 11,
+      "question": "What happened in the days after the cleaning, if anything?",
+      "reportedAnswer": "In the first couple of days, my maid and I did a round of touch-ups. She mopped everything again, and I scrubbed the bathroom grout myself with an old toothbrush and some bleach. My husband cleaned the balcony grills on Sunday, grumbling the whole time.\n\nWhen my in-laws arrived, the house looked good and my mother-in-law didn't complain, so in the end it served its purpose. I did leave a three-star rating in the app and mentioned the grout and the grills, but I didn't raise a complaint.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 12,
+      "question": "In the three months after the June cleaning, what other jobs or services did your household need?",
+      "reportedAnswer": "While my in-laws were with us, the kitchen sink got blocked, and our society plumber cleared it in half an hour. [Private family health detail omitted.]\n\nFor salon services, which I used to book on Urban Company, I've switched to a beautician from our apartment WhatsApp group who comes home and charges less. And there's my daughter's room, which needs repainting. She's been asking since summer, but we haven't started yet.",
+      "reportedOn": "2026-12-11",
+      "redactionNote": "Unnecessary third-party family health information omitted. This is a redacted account, not an unaltered verbatim quote. That referral is excluded from the UC core-service opportunity analysis."
+    },
+    {
+      "questionNumber": 13,
+      "question": "Can you walk me through how you switched from UC salon services to that beautician?",
+      "reportedAnswer": "It happened around July, while my in-laws were staying. A neighbour posted in the WhatsApp group that her beautician had a couple of free slots and was charging a festive offer price. I'd been meaning to get a facial and waxing done, so I messaged the beautician directly.\n\nShe came on a weekday afternoon, and the price was roughly 30 to 40 percent less than what I usually paid on the app. She was friendly, her work was just as good, and I could pay her by UPI. After that I saved her number and started booking her directly. I haven't opened the app for salon services since.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 14,
+      "question": "Did the June deep-cleaning experience play any part in your choice of beautician?",
+      "reportedAnswer": "A little, yes, though price was the main reason. After the deep cleaning, I felt I'd paid a lot for something that was only okay, and I started noticing how much I was spending on the app overall. So when a cheaper option came up through someone I trusted, I didn't think twice.\n\nTo be fair, my salon bookings on Urban Company had always been good. If the cleaning had gone really well, I might have stayed out of habit. But it made me less attached to the app.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 15,
+      "question": "The last time you thought about getting your daughter's room repainted, what did you do next?",
+      "reportedAnswer": "That was in November, during her school holidays, when she showed me some colour ideas on Pinterest, a light lavender with one accent wall. I went with her to a paint shop nearby to look at shade cards, and the shop owner gave us the number of a painter he works with.\n\nI called the painter and he said he'd come to see the room and give a quote. But he kept postponing the visit, and then my daughter's exams started, so we decided not to disturb her room until they're over. It's on hold until early next year.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 16,
+      "question": "Did Urban Company come to mind as an option for painting the room?",
+      "reportedAnswer": "It did, briefly. I'd seen painting in the app when I was booking the deep cleaning, and my husband said, \"why not just book it on Urban Company?\" But painting is a bigger job and more money, and after the June cleaning was only okay, I didn't want to take that chance on something that lasts for years.\n\nWith a local painter, I can see his previous work in our building, negotiate the price, and choose the paint brand myself at the shop. That felt more in my control. So I didn't open the app to check the price.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 17,
+      "question": "Which city was the June full-home cleaning carried out in?",
+      "reportedAnswer": "Bengaluru. We live in our own 3BHK apartment in [neighbourhood omitted], and the cleaning was done there.",
+      "reportedOn": "2026-12-11",
+      "redactionNote": "Volunteered neighbourhood omitted. This is a redacted transcript, not an unaltered verbatim quote; no address or ownership documents recorded."
+    },
+    {
+      "questionNumber": 18,
+      "question": "Is there anything important about how you choose or book home services that we haven't covered?",
+      "reportedAnswer": "For me, what other people in my apartment say matters a lot. If three neighbours in the WhatsApp group recommend someone, I trust that more than app ratings, because I can actually ask them how it went.\n\nThe other thing is clarity about what a package really covers. \"Full home\" should mean the whole home, or the app should clearly list what's left out, like balcony grills, before I pay. And since I've booked so many times over the years, I'd expect some reward for being a regular customer. Right now I don't feel any reason to stay apart from habit.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 19,
+      "question": "What do you remember seeing in the package checklist before you booked?",
+      "reportedAnswer": "I remember it being split room by room: kitchen, bathrooms, bedrooms and living room. It mentioned things like cabinet cleaning inside and out, tile and grout scrubbing, fan and light dusting, and window glass cleaning. There were before-and-after photos too, which looked impressive.\n\nI don't remember seeing balconies called out separately, but I also didn't open the \"excluded\" or \"know more\" part. I saw \"full home\" and the room list and assumed balconies were included, since they're part of the house. Looking back, I probably should have checked more carefully.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 20,
+      "question": "Would you be willing to try a short home-services prototype later, using a real household task?",
+      "reportedAnswer": "Sure, I can try it. My daughter's room painting would be a good real task, but only after her exams, so sometime in January would suit us. Weekday afternoons are easiest for me, when she's at school and my husband is at work.",
+      "reportedOn": "2026-12-11"
+    }
+  ],
+  "reportedBookings": [
+    {
+      "service": "Full-home deep cleaning",
+      "completion": "Self-reported completed",
+      "when": "Around the second week of June 2026, estimated as the 13th or 14th; also recalled as a Saturday",
+      "datePrecision": "Approximate two-day range with a weekday recollection; no exact date selected or independently verified",
+      "trigger": "Preparing the home for in-laws visiting for a month",
+      "planningContext": "Scheduled a few days before the visitors arrived the following week, leaving a buffer",
+      "subsequentUcBookings": "Respondent reports none since",
+      "redoWarrantyRefundStatus": "Self-reported new paid service; no redo, warranty claim or refund",
+      "historicalCouponUse": {
+        "reportedAmount": "Approximately INR 200 off through a coupon shown in the app",
+        "amountPrecision": "Approximate; total service price not supplied",
+        "interpretationLimit": "A coupon does not by itself exclude a completed booking from the metric. This is historical behaviour, not an authorised discount-based solution or proof that the coupon caused the booking."
+      }
+    },
+    {
+      "service": "Home salon service connected with a family school event",
+      "completion": "Included in the respondent's subsequent account of completed salon services",
+      "when": "February or March 2026",
+      "datePrecision": "Uncertain between two months; no exact date selected",
+      "redoWarrantyRefundStatus": "Unknown",
+      "privacy": "No child identity, school, age or personal documents collected; do not infer who received the service or treat the family member as another research participant."
+    }
+  ],
+  "broaderBookingHistory": {
+    "predominantCategory": "Home salon services for respondent or daughter",
+    "otherCategoriesRecalled": ["One AC service", "One sofa cleaning", "June full-home deep cleaning"],
+    "evidenceLimit": "Category examples are not individually dated or independently verified. The June cleaning and family-event salon service already recorded above must not be counted again. No precise count of salon bookings inferred by subtraction from an approximate total."
+  },
+  "deepCleaningJourney": {
+    "trigger": "Visitors' travel was confirmed; wanted the home prepared before their month-long stay",
+    "customerPreparation": "Walked through the home and listed kitchen tiles/cabinets, bathroom grout, fans, windows and balcony grills",
+    "existingRoutineAlternative": "Has daily domestic cleaning help; considered the larger deep-cleaning scope beyond that person's capacity even with extra payment",
+    "providerSearch": ["Asked the apartment WhatsApp group", "Obtained a local cleaning agency contact", "Called for a quote", "Checked UC full-home deep cleaning for a 3BHK"],
+    "comparisonAsRecalled": "Local agency was a little cheaper but could not confirm a date; UC showed a clear price and checklist",
+    "preBookingChecklistRecall": {
+      "structure": "Room-by-room list covering kitchen, bathrooms, bedrooms and living room",
+      "itemsRecalled": ["Cabinet cleaning inside and out", "Tile and grout scrubbing", "Fan and light dusting", "Window glass cleaning"],
+      "otherContent": "Before-and-after images looked impressive",
+      "balconyMention": "Does not recall a separate balcony entry",
+      "exclusionDetails": "Did not open the excluded or know-more section",
+      "assumption": "Interpreted full home and the room list as including balconies",
+      "interpretationLimit": "The account establishes a mismatch between the customer's interpretation and the team's stated scope, not verified missing exclusions or deceptive presentation. Actual listing text is unverified. The customer's hindsight does not justify blaming them; information salience and task-to-package fit remain hypotheses for research. No screenshots collected."
+    },
+    "booking": "Selected a Saturday slot roughly one week ahead, then applied the coupon",
+    "preServiceExpectations": [
+      "Thoroughly cover the customer's list, especially kitchen grease and bathroom grout",
+      "Two or three people with equipment finish the 3BHK in one day",
+      "Careful handling of furniture and designated household areas",
+      "Clean fans and windows without leaving dirty water or dust behind",
+      "A result comparable to substantial personal cleaning effort before the visitors arrived"
+    ],
+    "expectationCaveat": "These are customer expectations, not verified package promises or crew-size commitments. No religious affiliation or other demographic attribute is inferred from a mentioned room or household custom.",
+    "reportedServiceOutcome": {
+      "team": "Three people with equipment",
+      "positiveResults": ["Kitchen cabinets and tiles looked spotless", "Chimney area reportedly degreased", "Careful handling of the designated household area"],
+      "shortfallsAsPerceived": ["Bathroom grout still looked grey in places", "Balcony grills not cleaned because the team said they were excluded", "Domestic helper needed to mop dust again the next day"],
+      "scopeExpectation": "Respondent had assumed full home meant everything on their list",
+      "timing": "From about 9 AM until almost 6 PM, as recalled",
+      "recalledCost": { "currency": "INR", "estimate": 6000, "approximate": true, "couponTreatment": "Whether this figure is before or after the previously mentioned coupon is not specified" },
+      "overallAssessment": "Mixed; only okay for the cost",
+      "interpretationLimits": [
+        "The recruitment preference was for a satisfied non-returner, but the actual account is mixed. Do not relabel satisfaction to fit the intended sample.",
+        "Grey grout is a reported appearance, not proof of residual dirt or a technically remediable defect. Actual condition and cleaning limits are unverified.",
+        "The team reportedly stated a balcony-grill exclusion. Listing wording and prior disclosure have not been independently checked; do not treat full-home wording as a verified promise of universal coverage.",
+        "The case includes substantial successful work as well as shortfalls. No causal link to the absence of later new bookings is established yet."
+      ]
+    },
+    "afterService": {
+      "timing": "First couple of days after the visit",
+      "householdActions": ["Domestic helper mopped again", "Respondent reports scrubbing the grout", "Husband cleaned balcony grills on Sunday"],
+      "goalOutcomeAsReported": "House looked good when visitors arrived and the respondent says it served its purpose",
+      "feedback": "Left a three-star app rating mentioning grout and grills",
+      "formalComplaint": "Did not raise one",
+      "interpretationLimits": [
+        "The eventual household goal was achieved with additional work by the household/helper. Do not attribute that whole outcome solely to the professional service or call the entire experience a failure.",
+        "App rating/feedback is engagement, not a new qualifying completed booking. It does not contradict the report of no later UC bookings.",
+        "Reported bleach use is retrospective behaviour, not endorsed cleaning instructions, a recommendation to repeat it or a determination of compatibility with previously used products.",
+        "Reasons for not raising a complaint and for not completing new bookings are not yet established. Do not equate a three-star rating with a demonstrated cause of non-return."
+      ]
+    },
+    "interpretationLimits": [
+      "The agency quote and date uncertainty came from a reported actual call, but price, scope and availability are unverified. Whether the comparison was before or after the coupon is unknown.",
+      "The account explicitly values a confirmed date and defined scope over the lower agency quote. It does not establish that the coupon caused the decision.",
+      "The assessment of the daily helper's capacity is the respondent's view, not an evaluation of that person's competence or a proposed change to professional management/pay.",
+      "No travel tickets, agency/helper identity, WhatsApp messages, phone numbers or screenshots were requested or collected."
+    ]
+  },
+  "otherHouseholdNeeds": [
+    {
+      "id": "P6_OTHER01",
+      "need": "Blocked kitchen sink",
+      "when": "During the visitors' stay following the June cleaning; exact date not supplied",
+      "provider": "Society plumber",
+      "outcome": "Reportedly cleared in half an hour",
+      "interpretationLimit": "Provider choice sequence, any UC consideration, cost and technical cause are not established. No plumber identity or contact details recorded."
+    },
+    {
+      "id": "P6_OTHER02",
+      "need": "At-home salon services",
+      "when": "Around July 2026 during the visitors' stay; consistent with the first 90 days after the mid-June anchor",
+      "provider": "Beautician found through apartment WhatsApp group",
+      "statedDifference": "Comes home and charges less, according to the respondent",
+      "choiceSequence": ["Already intended to have facial and waxing services", "Saw a neighbour's post about the beautician's available slots and offer price", "Messaged the beautician directly", "Had a weekday-afternoon appointment", "Saved the provider's number and reports booking directly since"],
+      "reportedComparison": {
+        "cost": "Roughly 30-40% less than usual past app spending, as recalled",
+        "quality": "Felt the work was just as good",
+        "interaction": "Found the beautician friendly",
+        "payment": "UPI",
+        "availability": "Offered slots in the community message and a weekday-afternoon visit"
+      },
+      "reportedLinkToAnchorExperience": {
+        "primaryReasonAsStated": "Price",
+        "secondaryInfluence": "Felt the June cleaning was only okay for the money, became more conscious of overall app spending and less attached to the platform",
+        "priorSalonAssessment": "Says UC salon bookings had always been good",
+        "counterfactual": "Might have stayed from habit if cleaning had gone very well",
+        "interpretationLimit": "This is self-reported influence after an explicit probe, not causal proof. Do not replace the respondent's stated primary price reason with a more convenient product hypothesis. The positive salon history contradicts a claim that all UC categories performed poorly, while the habit statement remains hypothetical."
+      },
+      "outcome": "Reports switching from UC salon bookings to this provider",
+      "interpretationLimit": "The comparison is with remembered usual UC spending, not a contemporaneous like-for-like quote or objective quality comparison. Whether the offer price continued is unknown. Provider affiliation is not established; do not infer diversion by a UC professional. Historical competitor offers may be recorded, but discounts, pricing changes and professional-management changes remain prohibited solution levers. The respondent links cleaning value to weaker attachment but explicitly says price mainly drove the switch. No provider name, number, message screenshots or payment identifiers collected."
+    },
+    {
+      "id": "P6_OTHER03",
+      "need": "Repainting a family member's room",
+      "when": "Requested since summer; still not started, exact onset unknown",
+      "specificDecisionEpisode": {
+        "when": "November 2026; outside the selected mid-June anchor's first 90 days",
+        "actions": ["Discussed colour ideas found online with family member", "Visited a nearby paint shop to view shade cards", "Obtained the shop's painter referral", "Called painter about seeing the room and quoting"],
+        "providerOutcome": "Painter reportedly kept postponing the assessment visit; no actual quote or work reported",
+        "householdConstraint": "Subsequent exams made avoiding disruption to the room a priority",
+        "currentPlan": "Hold until exams are over, around early next year; no exact date agreed"
+      },
+      "ucConsideration": {
+        "awareness": "Recalls seeing painting in the UC app during the earlier deep-cleaning booking",
+        "householdSuggestion": "Husband suggested booking through UC",
+        "respondentReaction": "Briefly considered UC but felt the larger, longer-lasting job carried more risk after the mixed June experience",
+        "actualAppAction": "Did not open UC to check painting prices",
+        "perceivedLocalAdvantages": ["Ability to see previous work in the building", "Ability to negotiate", "Ability to choose a paint brand through the shop"],
+        "evidenceLimit": "These are stated perceptions of control, not proof that past work was inspected, a quote negotiated or UC lacks equivalent choices. No contemporaneous UC quote, actual brand restriction or provider-quality comparison was established. The husband's suggestion does not imply the whole household rejected UC."
+      },
+      "outcome": "Deliberately postponed after referral delays and changing household timing",
+      "interpretationLimit": "This is not merely forgetting or failure to recognise a need. Painter availability is reported, and the household has chosen not to disturb the room now. UC awareness and brief consideration were reported after an explicit probe, but no app price/scope check occurred. The November episode cannot be used as direct evidence of a missed repeat inside the June anchor's first 90 days. Do not turn the local negotiation preference into a forbidden pricing intervention. No child identity, school name, exam dates, provider number, images or documents collected."
+    }
+  ],
+  "householdContext": {
+    "serviceCity": "Bengaluru",
+    "dwellingContext": "3BHK apartment, explicitly described",
+    "tenure": "Owner-occupied, according to the respondent; no ownership verification sought",
+    "locationPrivacy": "Volunteered neighbourhood not retained; no address, financial/ownership documents or contact details collected",
+    "routineMaintenance": "Daily domestic cleaning help, as reported",
+    "familyContext": "Family household with a daughter and visiting in-laws mentioned; no ages or identifying details collected"
+  },
+  "closingReflections": {
+    "trustPreference": "Values neighbours' recommendations more than app ratings because they can ask those neighbours about the experience",
+    "scopePreference": "Wants the practical coverage and exclusions of a full-home package clear before payment",
+    "relationshipExpectation": "Would expect some reward for regular use; perceives habit as the remaining reason to stay",
+    "interpretationLimits": [
+      "The three-neighbour example is a general preference, not evidence that exactly three people recommended the July beautician or a verified trust threshold.",
+      "The respondent now explicitly says the exclusion/know-more section was not opened and balconies were assumed included. Do not claim the app omitted exclusions. Possible scope salience or task-to-package fit issues remain hypotheses, not verified design defects.",
+      "Reward is unspecified; do not invent a requested amount, entitlement or membership. Discounts, coupons, memberships and pricing/professional-management changes remain prohibited solution levers.",
+      "The statement about habit is a reported attitude, not a prediction that the person will never use UC again or evidence that a new customer-side feature would restore usage."
+    ]
+  },
+  "firstDiscovery": {
+    "channel": "Apartment WhatsApp group",
+    "reportedContext": "Residents recommended UC in response to a request for an at-home beautician and shared service screenshots",
+    "firstReportedService": "Facial at home",
+    "initialOutcome": "Liked the service and reports subsequent salon use",
+    "privacy": "Group messages and screenshots were described but not requested, received or stored. No resident names, group link, apartment identity or contact details collected.",
+    "interpretationLimits": [
+      "Peer recommendations and later satisfaction are recalled, not independently verified. No exact first-use date or interval between salon bookings supplied.",
+      "Prior repeat use across years does not change the self-reported absence of a qualifying repeat after the selected June anchor. Do not label this person a permanent non-user or assume the platform relationship has ended."
+    ]
+  },
+  "followUpTestingConsent": {
+    "status": "Willing later, subject to exams being over",
+    "preferredTiming": "Sometime in January; weekday afternoons",
+    "candidateRealTask": "Planning the family member's room repainting",
+    "scheduledAt": null,
+    "testCompleted": false,
+    "contactDetailsCollected": false,
+    "deadlineStatus": "Stated January availability is after the 13 December 2026 submission deadline. Do not count on this participant for required pre-submission tests or assume permission to move their session earlier.",
+    "scopeCaveats": [
+      "Willingness is not a completed user test, scheduled session or evidence of prototype benefit.",
+      "The household has deliberately paused physical work during exams. Do not nudge earlier painting, arrange visits, promise actual quotes or request images/documents.",
+      "Any later test remains a short prototype task, not professional advice or a commitment to purchase a service."
+    ]
+  },
+  "researcherSynthesis": {
+    "author": "AI assistant interpreting the relayed interview; not independent verification",
+    "sampleSize": "One respondent; no prevalence or causal claims",
+    "nonReturnAccount": "The mid-June full-home cleaning is a mature self-reported non-return anchor. A new salon need in July was fulfilled through a community-recommended beautician rather than UC.",
+    "choiceFactors": "The respondent explicitly identifies price as the main reason for the salon switch, with perceived equivalent quality, trusted referral and direct contact also present. Mixed value from the cleaning reportedly weakened platform attachment, despite a positive history of UC salon services.",
+    "scopeFinding": "The respondent had a concrete household list but inferred balcony coverage from full-home wording and did not open exclusions. This is evidence of an interpretation gap, not verified absence of information or a promise that every area was included.",
+    "goalOutcomeDistinction": "The home was ready for visitors after further work by the household and daily helper. The professional service delivered substantial good work but was rated only okay overall; do not classify this as a wholly satisfied non-return case simply because that was the recruitment aim.",
+    "laterTaskFinding": "Room-painting referral delays and a deliberate exam-related pause are from November, outside the June anchor's first 90 days. UC was briefly considered but not checked for price; perceived control over materials and provider choice favoured a local route.",
+    "constraintCaution": "Price-driven switching and a wish for rewards cannot be addressed with prohibited discounts, memberships or pricing changes. A customer-side feature cannot promise to recover this price-sensitive case through information alone.",
+    "sampleLimitation": "All three interviewed non-returners describe negative or mixed anchor experiences. Positive category histories and parts of services are present, but a wholly satisfied anchor non-returner has not been established. Report this limitation honestly rather than relabeling the sample."
+  },
+  "referenceCandidate": {
+    "service": "Full-home deep cleaning",
+    "month": "2026-06",
+    "isFirstCompletedCoreBookingInMonth": "Yes; respondent says it was the only June UC service",
+    "windowAssessment": "Reported approximately 13-14 June completion is within six months of the interview and more than 90 days before it. No subsequent UC bookings reported.",
+    "classificationBlockers": "None for interview grouping on the supplied self-report; date precision and transaction history remain unverified.",
+    "cohortCaveat": "Interview reference months differ across respondents, and sampling is purposive. Group counts are not a measured monthly company retention rate."
+  },
+  "screeningNote": "The six-month screening period begins on 11 June 2026. Both dates in the respondent's current estimate fall within that period and have more than 90 days of follow-up. Keep the date approximate rather than selecting one based on the weekday recollection; no documents were requested."
+}

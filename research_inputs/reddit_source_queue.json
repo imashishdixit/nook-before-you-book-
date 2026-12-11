@@ -1,0 +1,48 @@
+{
+  "collectionDate": "2026-12-11",
+  "collectionMethod": "User-supplied public discussion URLs followed by pasted post/comment transcripts. Direct fetch was unsuccessful; no challenge bypass or authenticated collection. See reddit_batch_01.json for de-identified selected accounts and scope decisions.",
+  "uniqueUrlsSupplied": 3,
+  "postsWithReadableContent": 3,
+  "postsAnalysed": 3,
+  "analysisMeaning": "AI-assistant assessment of supplied transcripts, including scope exclusions. This is not a count of interviews, verified users or independently fetched posts. Gemini execution, if performed, is recorded separately.",
+  "geminiPilot": {
+    "runId": "a3fcc02d-3aef-4830-a0bc-d43485b39dcc",
+    "model": "gemini-3.5-flash-lite",
+    "uniqueIncludedAccounts": 14,
+    "includedThreads": 1,
+    "priorProviderRequestsRejectedForSchemaComplexity": 2,
+    "rawOutput": "reddit_pilot_gemini_run.json",
+    "review": "reddit_pilot_review.json",
+    "humanGoldenLabels": 0
+  },
+  "samplingLimitation": "User-selected starting sample; not representative. URL slugs have not been treated as review evidence.",
+  "sources": [
+    {
+      "id": "RDT001",
+      "url": "https://www.reddit.com/r/india/comments/1url7s1/review_urban_company_ro_m1_experiance_check_it/",
+      "status": "user_transcript_reviewed_context_only",
+      "accessObservation": "Markdown returned only the Reddit title. HTML inspection showed a JavaScript access challenge, not the discussion. The challenge was not executed.",
+      "text": "Selected excerpts stored in reddit_batch_01.json; usernames omitted.",
+      "category": "RO product after-sales / warranty context",
+      "repeatStatus": "Unknown"
+    },
+    {
+      "id": "RDT002",
+      "url": "https://www.reddit.com/r/chennaicity/comments/1wutlrh/do_not_book_urban_company_bathroom_cleaning/",
+      "status": "engine_run_completed_assistant_reviewed_human_review_pending",
+      "accessObservation": "Markdown returned only the Reddit title, without readable discussion content.",
+      "text": "Selected excerpts stored in reddit_batch_01.json; usernames omitted.",
+      "category": "Bathroom cleaning and related core-service accounts",
+      "repeatStatus": "Unknown"
+    },
+    {
+      "id": "RDT003",
+      "url": "https://www.reddit.com/r/NewDelhi/comments/1ugu482/my_experience_with_urban_companysnabbit_maid/",
+      "status": "user_transcript_reviewed_out_of_scope_context",
+      "accessObservation": "Markdown returned only the Reddit title, without readable discussion content.",
+      "text": "Selected excerpts stored in reddit_batch_01.json; usernames omitted.",
+      "category": "Snabbit quick-housekeeping and worker-policy discussion",
+      "repeatStatus": "Unknown"
+    }
+  ]
+}

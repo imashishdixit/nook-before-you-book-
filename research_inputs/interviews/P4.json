@@ -1,0 +1,392 @@
+{
+  "respondentId": "P4",
+  "recordStartedOn": "2026-12-11",
+  "interviewStatus": "Completed through user-relayed responses",
+  "interviewCompletedOn": "2026-12-11",
+  "source": "Responses relayed by the user from an interview; no recording or documents collected.",
+  "consent": {
+    "anonymousNotes": true,
+    "anonymousQuotesInAssignment": true,
+    "reportedAnswer": "yes",
+    "reportedOn": "2026-12-11"
+  },
+  "eligibility": "Self-reported new paid washing-machine repair in July 2026 falls within the six months before the interview and has had more than 90 days of observation; no refund or claimed warranty visit reported.",
+  "repeatGroup": "No repeat within 90 days (self-reported): new paid washing-machine repair was the first and only completed July UC service, with no UC bookings since and a full observation window by 11 December. Not independently verified transaction data.",
+  "totalCompletedUcBookings": {
+    "estimate": 3,
+    "approximate": true,
+    "reportedPeriod": "Lifetime use beginning during the lockdown years; exact first-use date unspecified",
+    "uncertainty": "Respondent says maybe three and identifies three service episodes; retain as a recalled estimate."
+  },
+  "answers": [
+    {
+      "questionNumber": 2,
+      "question": "What was the most recent service you had completed through Urban Company, and roughly which month and year was it?",
+      "reportedAnswer": "It was a washing machine repair, back in July 2026. The drum had stopped spinning in the middle of the monsoon, when clothes weren't drying anyway, so it was urgent. I haven't booked anything on Urban Company since then.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 3,
+      "question": "Was that washing-machine repair a new paid job, or was it a redo, warranty visit, or booking that was later refunded?",
+      "reportedAnswer": "It was a new paid job. I paid for the visit and the part they replaced. There was no refund, and I didn't use any warranty visit through the app, even though I probably could have later.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 4,
+      "question": "Was the washing-machine repair your first completed UC service in July, or had another service been completed earlier that month?",
+      "reportedAnswer": "It was my only Urban Company service in July, so the first and last one that month. Before that, my previous booking was a home cleaning back in March, I think.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 5,
+      "question": "Roughly how many services have you had completed through Urban Company since you first started using it?",
+      "reportedAnswer": "Not many, maybe three in total. The first was a men's haircut at home during the lockdown years, then the home cleaning in March and the washing machine repair in July. I mostly use it only when something urgent comes up.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 6,
+      "question": "How did you first hear about Urban Company?",
+      "reportedAnswer": "Back then it was still called UrbanClap. My flatmate used it for a massage, I think, and kept talking about it. During the lockdown all the salons were shut and my hair was getting out of control, so I finally downloaded it and booked a haircut at home.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 7,
+      "question": "Can you walk me through what you did when the washing-machine drum stopped spinning, up to booking the July repair?",
+      "reportedAnswer": "It stopped mid-cycle on a Sunday with a full load of wet clothes inside and an error code blinking. I first restarted it, checked the drain filter at the bottom and looked up the error code online, which said it might be the motor or the belt. That was beyond me.\n\nNext, I called the brand's customer care, but their earliest technician visit was four or five days away, and I had no clean clothes left for the week. So I opened the Urban Company app, searched for washing machine repair, picked the \"not spinning\" option for a front-load machine, and booked the earliest slot for the next morning.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 8,
+      "question": "What were you expecting from that repair visit?",
+      "reportedAnswer": "Honestly, I just wanted it working again the same day. I expected the technician to figure out quickly whether it was the belt or the motor and to bring common parts with him, so it wouldn't turn into a second visit.\n\nI also wanted a fair price for the part, without him pushing me to buy a new machine or adding things I didn't need. And since I had to log in for work by 10, I needed him to come on time.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 9,
+      "question": "How did the actual visit compare with those expectations?",
+      "reportedAnswer": "Not great, to be honest. He came almost an hour late, so I had to join my first work call from the balcony while he was opening the machine. He said the belt had snapped, but he didn't have the right one with him and came back the next evening to fit it.\n\nThe machine worked after that, so the fix itself was fine. But the belt plus labour came to around ₹1,800, and later I saw the same belt online for much less. So it was two days, a missed morning and a price that felt a bit high, for what turned out to be a simple part.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 10,
+      "question": "When and how did you find out what the repair would cost?",
+      "reportedAnswer": "On the first visit, after he found the snapped belt. The app had only shown the visit charge when I booked, something like ₹250 to ₹300. Then he opened the rate card on his phone and told me the belt and labour would come to around ₹1,800 in total.\n\nI didn't really have a choice at that point with the machine full of wet clothes, so I agreed. The final amount showed up in the app after the second visit and I paid there. I only checked the belt price online a couple of days later.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 11,
+      "question": "What happened with the washing machine in the weeks after the repair?",
+      "reportedAnswer": "It worked fine for the first few weeks. Then around August it started making a rattling noise during the spin cycle. I was worried the belt was going again, but it turned out the machine wasn't level anymore, probably from being moved during the repair. I adjusted the legs myself and the noise mostly went away.\n\nI didn't contact Urban Company about it. Since then it's been working okay, apart from being a bit louder than before.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 12,
+      "question": "What made you decide to handle the noise yourself rather than contact Urban Company?",
+      "reportedAnswer": "After the repair, I didn't really want to go through that again. The last time meant two visits, a missed morning and ₹1,800, so I wasn't keen on paying another visit charge just for someone to tell me what was wrong.\n\nI watched a YouTube video first, and it said rattling is often just the machine not being level, which seemed easy to check. I tried it, and it worked. Honestly, I also wasn't sure if the noise would be covered by the repair warranty or if they'd say it was a new issue.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 13,
+      "question": "In the three months after the July repair, what other household jobs needed attention?",
+      "reportedAnswer": "A few things came up. In September the bedroom AC stopped cooling properly, and I got a local AC mechanic my building's security guard recommended. He topped up the gas and cleaned it for less than I'd expected.\n\nIn October, one of the plug points in the kitchen got burnt after the microwave sparked. The society electrician replaced the socket the same day. And there's black mould on the bathroom ceiling that I've been ignoring for a while now, I just keep spraying it with cleaner when it gets bad.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 14,
+      "question": "For the September AC problem, how did you decide to use that local mechanic?",
+      "reportedAnswer": "It was pretty quick. I mentioned the AC problem to the security guard in passing, and he said a mechanic regularly services ACs in our building and gave me his number. I called him, he told me roughly what the gas top-up would cost on the phone, and he could come that same evening.\n\nI did think about Urban Company for a second, but after the washing machine experience I didn't want another visit charge followed by a bigger bill. With the local guy, the price was clear upfront, other people in the building already used him, and if something went wrong I knew where to find him.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 15,
+      "question": "How did the AC visit and the final bill compare with what he'd told you on the phone?",
+      "reportedAnswer": "Pretty close. On the phone he said the gas top-up would be around ₹2,000 to ₹2,500 depending on how much was needed. He came about 20 minutes late, but he messaged me first. He topped up the gas, did a quick wet cleaning of the indoor unit, and the final amount was ₹2,300.\n\nI paid him in cash and there was no proper bill, just what he wrote on a piece of paper. There was no formal warranty either, he just said to call him if it stopped cooling again. That was fine for me, since he's always around the building.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 16,
+      "question": "The last time you thought about getting the bathroom ceiling dealt with, what did you do next?",
+      "reportedAnswer": "That was about two weeks ago, while I was showering and saw the black patch had spread near the exhaust fan. I took a photo and searched online for \"bathroom ceiling mould treatment\". Most results said it's from poor ventilation and needs anti-fungal paint, not just cleaning.\n\nI asked the society electrician if he knew a painter, and he said he'd check, but he never came back to me. I bought another bottle of mould spray on my next grocery run, used it that weekend, and it's been sitting like that since.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 17,
+      "question": "Did Urban Company come to mind when you were looking for help with the bathroom ceiling?",
+      "reportedAnswer": "Not really, at least not at first. I think of Urban Company for cleaning or appliance repairs, not painting or mould. It only crossed my mind later, when the electrician didn't get back to me, but I assumed it would be a big painting job with a site visit and a high quote.\n\nAnd after the washing machine experience, I was a bit wary of booking something where the final price is only decided once they show up. So I didn't even open the app to check.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 18,
+      "question": "Which city was the July washing-machine repair carried out in?",
+      "reportedAnswer": "Bengaluru. I share a rented flat in [neighbourhood omitted], and the repair was done there. With the July rains, clothes were already taking forever to dry, which is why it felt so urgent.",
+      "reportedOn": "2026-12-11",
+      "redactionNote": "Volunteered neighbourhood omitted. This is a redacted transcript, not an unaltered verbatim quote; no address recorded."
+    },
+    {
+      "questionNumber": 19,
+      "question": "Who would normally arrange and pay for work on the bathroom ceiling?",
+      "reportedAnswer": "That's a grey area for us. Since I share the flat, my flatmate and I split small things like cleaning or minor repairs, and anything structural, like leaks or wiring in the walls, is supposed to be the landlord's job.\n\nMould sits somewhere in between. I haven't told the landlord yet, because he's slow to respond and I have a feeling he'll say it's our fault for not running the exhaust fan. So if it gets done soon, it'll probably be my flatmate and me paying for it.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 20,
+      "question": "Is there anything important about how you choose or book home services that we haven't covered?",
+      "reportedAnswer": "One thing is that I care more about the final bill than the booking price. A low visit charge doesn't mean much to me if the real cost only comes out once the technician is standing in my house. If the app showed a rough range for the full repair before I booked, I'd trust it more.\n\nThe other is that local people have an edge for me. The guard's AC guy or the society electrician are right there, I can pay in cash, and they come back if something goes wrong. For an app to beat that, it has to be either clearly cheaper or clearly more reliable, and with the washing machine it wasn't either.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 21,
+      "question": "Would you be willing to try a short home-services prototype later, using a real household task?",
+      "reportedAnswer": "Sure, I can try it, as long as it doesn't take too long. The bathroom mould would be a good real task, since I need to sort it out anyway. I'd just want to see the full cost clearly before agreeing to anything, and weekday evenings after 7 or Sunday afternoons work best for me.",
+      "reportedOn": "2026-12-11"
+    }
+  ],
+  "reportedBookings": [
+    {
+      "service": "Washing-machine repair",
+      "completion": "Self-reported completed",
+      "when": "July 2026",
+      "datePrecision": "Month and year supplied; exact day unknown",
+      "trigger": "Drum stopped spinning during the monsoon; respondent considered it urgent because drying clothes was already difficult",
+      "redoWarrantyRefundStatus": "Self-reported new paid visit and replacement part, with no refund; no warranty visit through the app used",
+      "warrantyComment": "Respondent thinks they might have been able to use a later warranty visit. Eligibility, reason and any later problem have not yet been established; do not assume a failed repair from this comment alone.",
+      "subsequentUcBookings": "Respondent explicitly reports none since this visit"
+    },
+    {
+      "service": "Home cleaning",
+      "completion": "Included by respondent in the completed-service count",
+      "when": "March, tentatively recalled, before July 2026",
+      "datePrecision": "Uncertain month; exact date not supplied",
+      "redoWarrantyRefundStatus": "Unknown",
+      "interpretationLimit": "Earlier usage history only; not the selected recent reference booking."
+    },
+    {
+      "service": "Men's haircut at home",
+      "completion": "Self-reported first completed UC service",
+      "when": "During the lockdown years",
+      "datePrecision": "Broad period only; no calendar date or year assigned",
+      "redoWarrantyRefundStatus": "Unknown",
+      "interpretationLimit": "Historical usage, not a claim that this exact service is currently offered. No gender or other personal attribute inferred from the service category."
+    }
+  ],
+  "reportedUsePattern": {
+    "statement": "Mostly uses UC when something urgent comes up",
+    "evidenceLimit": "General self-description, not proof that every booking was urgent or that UC was considered for all other household needs."
+  },
+  "repairJourney": {
+    "trigger": "Machine stopped mid-cycle on a Sunday with wet laundry inside and a blinking error code",
+    "reportedFirstActions": ["Restarted machine", "Checked drain filter", "Looked up the error code online"],
+    "onlineInformationAsRecalled": "Possible motor or belt issue; source and diagnosis unverified",
+    "reportedSkillBoundary": "That was beyond me",
+    "alternativeContacted": "Called the appliance brand's customer care",
+    "brandAvailabilityAsRecalled": "Earliest visit four or five days away",
+    "urgency": "No clean clothes left for the coming week, in addition to the wet load",
+    "preServiceExpectations": [
+      "Restore the machine to working order the same day",
+      "Quickly establish the fault, framed by the respondent's prior online belt/motor possibilities",
+      "Bring common parts to avoid a second visit",
+      "Fair part pricing without unnecessary additions or pressure to replace the machine",
+      "Arrive punctually because the respondent needed to log in for work by 10"
+    ],
+    "expectationCaveat": "These are customer expectations, not verified package commitments, parts availability, technical possibilities or evidence that upselling occurred. The work timing describes this occasion, not an established recurring schedule.",
+    "reportedServiceOutcome": {
+      "arrival": "Almost an hour late, according to the respondent",
+      "householdWorkImpact": "Joined first work call from the balcony while the technician worked on the machine",
+      "technicianDiagnosisAsRecalled": "Snapped belt",
+      "partsAvailability": "Technician reportedly did not have the correct belt at the first visit",
+      "completionSequence": "Returned the next evening to fit the part; machine then worked",
+      "recalledCharge": { "currency": "INR", "estimate": 1800, "approximate": true, "scopeAsReported": "Belt plus labour" },
+      "priceComparison": "Respondent later saw what they considered the same belt online at a lower price",
+      "priceDisclosureAndDecision": {
+        "atBooking": "Recalls seeing only a visit charge of approximately INR 250-300",
+        "repairQuoteTiming": "During the first visit, after the reported fault identification and before the subsequent replacement",
+        "quotePresentation": "Technician showed a rate card on his phone and quoted approximately INR 1,800 total for belt and labour",
+        "customerApproval": "Agreed while feeling little practical choice because the machine contained wet clothes",
+        "payment": "Final amount shown in app after the second visit; respondent paid in the app",
+        "comparisonTiming": "Looked up the belt price online a couple of days after the repair",
+        "evidenceLimits": [
+          "A quote was reportedly given before the repair was completed; this is not evidence of an unannounced charge imposed only afterward.",
+          "Feeling constrained by urgency is the respondent's experience, not evidence of coercion or a threat by the technician.",
+          "The treatment of the separate visit charge and exact final itemisation are not specified. No document or screenshot was requested or collected."
+        ]
+      },
+      "overallAssessment": "Repair worked, but the delay, disruption and perceived high price made the overall experience unsatisfactory",
+      "interpretationLimits": [
+        "The two technician attendances relate to one repair booking, not two qualifying repeat bookings.",
+        "The snapped-belt diagnosis and part equivalence are not independently verified.",
+        "An online part-only price is not necessarily comparable with a total including labour, sourcing, coverage or other services. The record establishes perceived unfairness, not proven overcharging.",
+        "Do not describe the repair itself as unsuccessful: the respondent says the machine initially worked and later remained usable. The later noise and the respondent's explanation are recorded separately."
+      ]
+    },
+    "afterService": {
+      "initialOutcome": "Worked fine for the first few weeks",
+      "laterSymptom": "Rattling during the spin cycle around August",
+      "initialConcern": "Worried the belt might be failing again",
+      "customerExplanation": "Believed machine was no longer level, possibly because it had been moved during repair",
+      "reportedAction": "Adjusted the legs themselves; noise mostly went away",
+      "ucContact": "Did not contact UC",
+      "statedReasonsForSelfHandling": [
+        "Did not want to repeat the disruption of two visits and a missed morning",
+        "Reluctant to incur another visit charge for diagnosis",
+        "Found a YouTube explanation that made a possible levelling check seem manageable",
+        "Uncertain whether the noise would fall under repair warranty or be treated as a new issue"
+      ],
+      "informationSource": "YouTube video; source accuracy and technical applicability unverified",
+      "currentOutcomeAsReported": "Working okay, but somewhat louder than before",
+      "interpretationLimits": [
+        "Levelling and movement during repair are the respondent's explanation, not an independently verified diagnosis or established technician-caused fault.",
+        "The adjustment is retrospective reported behaviour, not endorsed repair guidance or confirmation of appliance safety.",
+        "No warranty claim was attempted. Warranty eligibility and any additional visit charge are unverified; the respondent's expectation of possible cost is not an actual quote or refusal.",
+        "The prior repair experience is explicitly part of the respondent's explanation for not contacting UC about the noise. This does not by itself explain the absence of later qualifying new-service bookings; other household needs still need to be explored.",
+        "A potential remedy for the same earlier repair would not automatically be a qualifying new repeat booking."
+      ]
+    },
+    "ucSequence": ["Opened UC", "Searched washing-machine repair", "Selected not-spinning option for front-load machine", "Booked earliest slot for the next morning"],
+    "interpretationLimits": [
+      "The brand wait is from a reported actual call, not just an anticipated delay, but has not been independently verified.",
+      "The online motor/belt explanation and self-checks are reported history, not a confirmed diagnosis or endorsed repair instructions.",
+      "The account reports successful use of an existing symptom-specific booking option. It does not yet establish a need for additional diagnosis or category-selection assistance.",
+      "The immediate booking driver appears to include urgency and earlier availability; whether later non-return relates to service outcome or subsequent needs remains unknown."
+    ]
+  },
+  "otherHouseholdNeeds": [
+    {
+      "id": "P4_OTHER01",
+      "need": "Bedroom AC not cooling properly",
+      "when": "September 2026, supplied in response to the first-three-months question; exact date unknown",
+      "provider": "Local AC mechanic recommended by building security guard",
+      "choiceSequence": ["Mentioned the AC problem to building security guard", "Received a recommendation for a mechanic who regularly services the building", "Called the mechanic", "Received an approximate phone price for gas top-up and same-evening availability", "Chose the local mechanic after briefly considering UC"],
+      "ucConsideration": "Explicitly considered UC briefly but did not pursue it",
+      "statedReasonsForLocalChoice": [
+        "Did not want another visit charge followed by a larger repair bill after the washing-machine experience",
+        "Perceived price clarity before the visit",
+        "Other people in the building reportedly use the mechanic",
+        "Knew where to find the mechanic if something went wrong",
+        "Same-evening availability"
+      ],
+      "priorExperienceLink": "The respondent explicitly connects the earlier UC repair experience to their later provider choice; this is self-reported attribution, not causal proof.",
+      "visitAndChargeAsRecalled": {
+        "phoneQuote": { "currency": "INR", "lower": 2000, "upper": 2500, "qualification": "Depending on the amount of gas needed; not a fixed guaranteed price" },
+        "arrival": "About 20 minutes late, with an advance message",
+        "work": "Gas top-up and quick wet cleaning of indoor unit, as reported",
+        "finalAmount": { "currency": "INR", "amount": 2300, "withinRecalledRange": true },
+        "payment": "Cash; respondent describes an amount written on paper rather than a formal bill",
+        "aftercareAssurance": "No formal warranty reported; mechanic said to call if cooling stopped again",
+        "customerAssessment": "Accepted this arrangement because the mechanic is frequently present around the building",
+        "evidenceLimits": [
+          "All amounts, work and communication are recalled, not verified. No bill, handwritten note, payment proof or contact information was collected.",
+          "The stated price clarity was a bounded estimate, not exact-price certainty. No comparable UC AC quote is available.",
+          "The callback offer and local presence create perceived accessibility; actual future responsiveness, coverage and technical quality remain untested.",
+          "Do not infer that absence of formal documentation or warranty is universally preferable, or that this repair was necessarily cheaper than a comparable UC service."
+        ]
+      },
+      "workAsReported": "Gas top-up and cleaning",
+      "costPerception": "Less than respondent expected; no numeric quote or like-for-like UC comparison supplied",
+      "outcome": "Reportedly obtained a local service; lasting cooling outcome not yet separately described",
+      "interpretationLimit": "The reported final amount falls within the recalled phone range. No contemporaneous UC AC quote or like-for-like scope is reported. Technical necessity, sustained outcome, local competence and other residents' experiences are unverified. Exact anchor/event dates are needed for precise boundary calculations. No mechanic/guard identity or contact details recorded."
+    },
+    {
+      "id": "P4_OTHER02",
+      "need": "Burnt kitchen plug point following a microwave spark",
+      "when": "October 2026; exact date unknown",
+      "provider": "Society electrician",
+      "action": "Socket reportedly replaced the same day",
+      "outcome": "Reported repair completed; appliance/circuit safety not independently assessed",
+      "interpretationLimit": "A July anchor's 90-day window can end in late September or October depending on its exact date. Do not automatically count this October event as within-window. Historical electrical incident and professional intervention are reported, not DIY guidance or confirmation that all underlying hazards were resolved."
+    },
+    {
+      "id": "P4_OTHER03",
+      "need": "Bathroom-ceiling growth described by respondent as black mould",
+      "when": "For a while; still present at interview, onset not established",
+      "specificEpisodeTiming": "About two weeks before the 11 December interview; this recent search episode falls after the July anchor's 90-day window, while the original onset remains unknown",
+      "triggerForRecentAction": "Noticed the patch spreading near the exhaust fan while showering",
+      "action": "Photographed the patch, searched online for treatment, sought a painter referral through the society electrician, then bought and used another spray when no referral response arrived",
+      "onlineInformationAsRecalled": "Search results attributed the issue to poor ventilation and suggested anti-fungal paint rather than cleaning",
+      "referralOutcome": "Electrician said he would check for a painter; respondent reports receiving no further response",
+      "ucConsideration": {
+        "initialRecall": "Did not initially think of UC; associates it with cleaning and appliance repair rather than painting or mould",
+        "laterRecall": "Thought of UC after the electrician referral did not progress",
+        "anticipatedOffer": "Assumed a large painting job, site visit and high quote",
+        "statedDeterrent": "Prior washing-machine experience made respondent wary of the final price being determined only after someone arrives",
+        "actualAppAction": "Did not open UC to check this service",
+        "evidenceLimit": "This is aided recollection in response to an explicit UC question. Availability, scope, price and assessment requirements were not checked; do not present the assumptions as actual UC offerings or infer an actual rejected quote."
+      },
+      "decisionAndPaymentResponsibility": {
+        "usualHouseholdArrangement": "Respondent and flatmate split smaller cleaning/repair costs; consider structural issues the landlord's responsibility",
+        "ceilingIssueStatus": "Respondent sees responsibility for this concern as unclear",
+        "landlordContacted": false,
+        "reasonForNotContacting": "Describes landlord as slow to respond and anticipates being blamed for not using the exhaust fan",
+        "possibleNextArrangement": "Thinks respondent and flatmate would probably pay if acting soon; no firm agreement or booking is reported",
+        "evidenceLimit": "These are perceived household arrangements and anticipated landlord reactions, not verified legal duties, an actual refusal or an established cause of the ceiling problem."
+      },
+      "privacy": "Photograph was described but not requested, received or stored. No electrician/painter identity or contact details collected.",
+      "outcome": "Unresolved ongoing concern",
+      "interpretationLimit": "Identity, cause, extent and safety implications are unverified. The search-result explanation and proposed paint remedy are not an established diagnosis or endorsed treatment. Do not infer that paint or spraying resolves the underlying problem, recommend mixing products, or ask the respondent to inspect/disturb it. Decision/payment responsibility is perceived as unclear; the landlord has not been contacted. Later UC consideration was reported only after an explicit probe, without an actual app check. This recent episode cannot be used as direct evidence of a missed booking inside the July anchor's first 90 days."
+    }
+  ],
+  "closingReflections": {
+    "costPriority": "Final bill matters more than the initial visit charge",
+    "statedConcern": "Only learning the fuller cost once a technician is already at home",
+    "priceRangeCounterfactual": "Says a rough full-repair range before booking would increase trust",
+    "localProviderAdvantagesAsPerceived": ["Nearby and easy to reach", "Cash payment", "Expectation that they will return if needed"],
+    "statedThresholdForChoosingAnApp": "Would need to be clearly cheaper or more reliable than local options; respondent feels the washing-machine experience did not meet that threshold",
+    "interpretationLimits": [
+      "The range preference is hypothetical. No experiment establishes that a range would produce a booking, a qualifying repeat or higher trust in practice.",
+      "Repair diagnosis, actual scope and data availability can limit pre-visit estimates. Do not invent a price range, promise a fixed final bill or change pricing/discounts to satisfy this preference.",
+      "Local responsiveness is a stated belief; no actual follow-up test of the AC mechanic is reported. Cash preference is not a claim that all UC payment methods are unavailable or inferior.",
+      "No like-for-like local quote for the same washing-machine repair was supplied. The account establishes perceived value/reliability concerns, not objectively higher UC prices or proven overcharging."
+    ]
+  },
+  "householdContext": {
+    "serviceCity": "Bengaluru",
+    "dwellingType": "Shared flat",
+    "tenure": "Rented",
+    "locationPrivacy": "Volunteered neighbourhood not retained; no address, flatmate identity or contact details recorded",
+    "responsibilityCaveat": "Respondent describes sharing small costs with a flatmate and considering structural work a landlord responsibility; ceiling responsibility remains disputed/unclear in their view. No legal or contractual determination has been made. Appliance ownership is not established."
+  },
+  "firstDiscovery": {
+    "awarenessSource": "A flatmate who talked about using the platform",
+    "flatmateServiceAsRecalled": "Possibly a massage; respondent uncertain",
+    "rememberedBrand": "UrbanClap",
+    "activationContext": "Wanted a haircut during lockdown and recalls salons being shut",
+    "reportedAction": "Downloaded the app and booked an at-home haircut",
+    "interpretationLimits": [
+      "Remembered brand and timing are the respondent's recollection, not a verified company rebranding timeline or statement about local restrictions.",
+      "The flatmate's possible massage is not the respondent's booking and must not be added to their lifetime count.",
+      "Past flatmate context does not establish current household composition or service location. No flatmate identity recorded."
+    ]
+  },
+  "followUpTestingConsent": {
+    "status": "Willing, with a short-session condition and a stated cost-transparency expectation",
+    "preferredTiming": "Weekday evenings after 7 or Sunday afternoons",
+    "candidateRealTask": "Unresolved bathroom-ceiling concern described as mould",
+    "statedExpectation": "Wants the full cost clear before agreeing to work",
+    "scheduledAt": null,
+    "testCompleted": false,
+    "contactDetailsCollected": false,
+    "scopeCaveats": [
+      "No test has been scheduled or conducted. Before testing, explain that the prototype will not book or charge and cannot verify a full treatment price.",
+      "Do not fabricate an estimate or promise cost certainty to meet the participant's expectation; the task's cause, scope, responsibilities and actual service offerings are unverified.",
+      "The interview/test must not request personal documents, photos of the property, inspection or cleaning actions. It is not a technical diagnosis, mould-remediation instruction or safety assessment."
+    ]
+  },
+  "researcherSynthesis": {
+    "author": "AI assistant interpreting the relayed interview; not independent verification",
+    "sampleSize": "One respondent; no prevalence or causal claims",
+    "nonReturnAccount": "The July repair is a mature self-reported non-return anchor. A new AC need arose in September and the respondent explicitly considered UC, but chose a locally recommended mechanic after linking the prior UC experience to unwanted diagnostic fees, further cost uncertainty and disruption.",
+    "serviceOutcomeDistinction": "The washing machine worked after replacement. Dissatisfaction concerned lateness, a second attendance, work disruption and perceived price/value, not a claim that the main repair never worked.",
+    "pricingDistinction": "The UC repair quote was shown before replacement, but after the technician had arrived. The local AC quote was an approximate phone range, with the reported final charge inside it. These different jobs and quote scopes are not a valid objective price comparison.",
+    "alternativeProviderFinding": "Building referrals, nearby availability, a prior phone estimate and perceived ability to find the provider later were valued despite lack of formal warranty documentation. Actual future accountability was not tested.",
+    "laterTaskFinding": "The recent ceiling episode involves failed referral progress, unverified assumptions about UC scope/cost, and unclear renter/landlord responsibility. It occurs after the July anchor's first 90 days and must not be treated as the direct missed-repeat event in that window.",
+    "challengeToCurrentPrototype": "The respondent could select an existing symptom-specific repair option. Their stated concern is the total commitment before an uncertain onsite quote, plus reliability and local alternatives, not simply inability to name a service or diagnose a problem.",
+    "nextResearchNeed": "Add satisfied mature non-returners to distinguish prior-experience-driven avoidance from no subsequent need, successful alternatives or other customer-side barriers. Do not generalise from this one dissatisfied non-returner."
+  },
+  "referenceCandidate": {
+    "service": "Washing-machine repair",
+    "month": "2026-07",
+    "isFirstCompletedCoreBookingInMonth": "Yes; respondent says it was the only July UC service",
+    "windowAssessment": "Any July completion is more than 90 days before 11 December 2026 and within the preceding six months. No exact completion date invented.",
+    "classificationBlockers": "None for the interview grouping based on the supplied account. Exact dates and transaction records are unverified; do not treat this as a measured company retention outcome.",
+    "cohortCaveat": "This July reference differs from the reference months used for other interviewees. Interview group comparisons are not a measured single-month company retention rate."
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "batchId": "reddit-pilot-01",
+  "receivedOn": "2026-12-11",
+  "provenance": "Three user-supplied discussion transcripts, received in chat. Direct Reddit access did not yield post content. Transcripts, identities, timestamps and allegations have not been independently verified.",
+  "preparedBy": "AI assistant. These interpretations are NOT human-labelled golden-set answers.",
+  "unitOfAnalysis": "A selected de-identified account within a thread. Multiple excerpts from the same account are grouped; they are not independent respondents. These are selected excerpts, not a verbatim archive of every comment.",
+  "selectionRule": "Retain first-person UC service accounts, positive counterexamples and material updates. Keep product after-sales, unspecified-category and competitor/worker-policy accounts as separate context. Do not use ads, vote counts, repeated OP replies, insults, unverified policy/compensation claims or chemical-use instructions as evidence of repeat bookings.",
+  "counts": { "threadsReceived": 3, "selectedAccountRecords": 18, "engineIncludedRecords": 14, "contextOnlyRecords": 4, "engineIncludedThreads": 1, "verified90DayOutcomes": 0, "humanGoldenLabels": 0 },
+  "limitations": [
+    "All 14 engine records come from one user-selected bathroom-cleaning discussion; they are clustered, not 14 independently sampled sources or a representative sample.",
+    "Reported service experiences are allegations/accounts, not independently established facts. Positive comments and follow-up updates must be retained.",
+    "The supplied relative timestamps are not converted into calendar dates. Collection date is not booking or posting date.",
+    "Subreddit and profile flair do not establish the customer's service city. City remains Unknown.",
+    "Repeated use, stopping intent and coarse frequency statements do not establish a dated eligible anchor and qualifying completed repeat within 90 days.",
+    "Silent non-returners and people without a subsequent service need are absent. The sample does not establish that decision uncertainty caused non-return or validate nook.",
+    "No interview, consented participant study, human golden-set evaluation, representative prevalence estimate or causal retention measurement has occurred."
+  ],
+  "threads": {
+    "RDT001": "https://www.reddit.com/r/india/comments/1url7s1/review_urban_company_ro_m1_experiance_check_it/",
+    "RDT002": "https://www.reddit.com/r/chennaicity/comments/1wutlrh/do_not_book_urban_company_bathroom_cleaning/",
+    "RDT003": "https://www.reddit.com/r/NewDelhi/comments/1ugu482/my_experience_with_urban_companysnabbit_maid/"
+  },
+  "records": [
+    {
+      "id": "RDT001_A01", "threadId": "RDT001", "locator": "Original post plus same author's later service update", "includeInEngine": false,
+      "scope": "Product after-sales and warranty context, not an established core-booking anchor or qualifying repeat", "category": "RO product warranty service", "household": "Unknown", "repeatStatus": "Unknown",
+      "excerpts": [
+        "Before they would even book a service appointment, they required me to spend over 30 minutes on a live video call performing multiple troubleshooting steps:",
+        "Instead of arranging a technician visit, I felt like I was being investigated and expected to act as their technician.",
+        "After some struggle, finally they sent technician then it all fixed.",
+        "Only problem with them is they take subtaintial time to create a visit thats too much. But all good otherwise.",
+        "All came in warranty, only one part was damaged"
+      ],
+      "observation": "Author reports burdensome access to a technician, then eventual repair under warranty. Initial suspicion of hidden charges is not an observed charge. Later update materially narrows the complaint.",
+      "uncertainty": "No eligible completed core-service anchor, later paid booking, repeat interval or repair date is established. Warranty repair is excluded from the repeat numerator."
+    },
+    {
+      "id": "RDT001_A02", "threadId": "RDT001", "locator": "Comment about refusing a live video call", "includeInEngine": false,
+      "scope": "RO after-sales context", "category": "RO product support", "household": "Unknown", "repeatStatus": "Unknown",
+      "excerpts": ["My machine also stopped working yesterday. They were asking for video call but I was adamant on not joining video call so at the end they asked me to upload a video of machine on Whatsapp."],
+      "observation": "A second account reports an asynchronous-video workaround instead of a live support call.",
+      "uncertainty": "Technician attendance, resolution, coverage and subsequent bookings are not reported. This is not a research recommendation to collect videos or personal documents."
+    },
+    {
+      "id": "RDT002_A01", "threadId": "RDT002", "locator": "Bathroom-cleaning original post and same author's later refusal-to-book statement", "includeInEngine": true,
+      "scope": "Reported UC service experience", "category": "Bathroom cleaning", "household": "Rented home, explicitly stated", "repeatStatus": "Unknown",
+      "excerpts": [
+        "So i booked urban company bathroom intense cleaning.. Rs 500 for one bathroom.. the guy cleaned ok but he damaged the floor tiles.. he literally broke the corner of the tiles..",
+        "I complained to UC.. They are also saying\" we will fix it with white cement or we will refund with rs 165\"",
+        "It's a rented house..Naalaiku house owner kita nan enna solluven..",
+        "It's like we can't even hold them accountable for their mistakes.",
+        "Good for u then.. But i am never booking in UC again"
+      ],
+      "observation": "Reported concern extends beyond cleaning quality to property damage, redress and responsibility to a landlord. The later statement expresses an intention not to book again.",
+      "uncertainty": "Damage cause and outcome are unverified; an offered refund is not an accepted or completed refund. Future intent is not an observed 90-day non-return outcome."
+    },
+    {
+      "id": "RDT002_A02", "threadId": "RDT002", "locator": "Comment beginning 'They did a great job'", "includeInEngine": true,
+      "scope": "Positive counterexample", "category": "Bathroom cleaning, inferred from reply context", "household": "Unknown", "repeatStatus": "Unknown",
+      "excerpts": ["They did a great job at mine ."],
+      "observation": "A commenter reports a good result, countering a universal negative-service conclusion.",
+      "uncertainty": "Category is contextual rather than explicit in this comment. No repeat behaviour or dates are supplied."
+    },
+    {
+      "id": "RDT002_A03", "threadId": "RDT002", "locator": "First-time fridge-cleaning account", "includeInEngine": true,
+      "scope": "Reported UC service and recovery experience", "category": "Fridge cleaning", "household": "Unknown", "repeatStatus": "Unknown",
+      "excerpts": [
+        "I booked them for a fridge cleaning service after much hesitation. It was my first time booking with them. I really thought the guy did a great job and even complimented him.",
+        "Only after an hour or so i noticed he broke the freezer panel. Now the whole fridge is full of mists and when I complained they just gave me a refund of 100/-",
+        "they said I can book another free visit from them for repair inspection but I get this message that all the professionals are busy and I can't book any."
+      ],
+      "observation": "Initial satisfaction reportedly changed after later discovery of damage. Recovery was offered but reportedly unavailable to book.",
+      "uncertainty": "A refund is reported but transaction classification is unknown; the proposed free inspection is not a completed repeat and should not be counted as one. No dates establish the target metric."
+    },
+    {
+      "id": "RDT002_A04", "threadId": "RDT002", "locator": "Comment about a 2024 booking followed by stopping use", "includeInEngine": true,
+      "scope": "Reported stopping behaviour, timing incomplete", "category": "Bathroom cleaning, inferred from reply context", "household": "Unknown", "repeatStatus": "Unknown",
+      "excerpts": ["I once booked in 2024.", "He didn’t even use any liquid. That’s when I stopped using urban company completely."],
+      "observation": "The commenter explicitly reports stopping use after perceived poor execution. This is stronger than future intent but still lacks a dated metric anchor.",
+      "uncertainty": "No complete booking history or exact anchor date is supplied. Unsafe chemical-use advice from the original comment is not retained as a recommendation."
+    },
+    {
+      "id": "RDT002_A05", "threadId": "RDT002", "locator": "Oven-repair account describing unsuccessful attempts and local-provider preference", "includeInEngine": true,
+      "scope": "Reported UC repair and support experience", "category": "Oven repair", "household": "Unknown", "repeatStatus": "Unknown",
+      "excerpts": [
+        "I had a oven which stopped working, and I booked an expert in oven repair through UC.",
+        "I tried calling UC support and they werent helpful at all. I decided then that I will never use UC services no matter how cheap they are. The best is to give to a local vendors who have setup shop."
+      ],
+      "observation": "The account describes unresolved repair/support and a preference for an identifiable local shop. In the supplied full comment, multiple visits concern the same repair attempt, not established new service purchases.",
+      "uncertainty": "A stated local-provider preference is not proof that a later local booking occurred. Never-use language does not establish a 90-day outcome. Do not count repair attempts as independent repeat bookings."
+    },
+    {
+      "id": "RDT002_A06", "threadId": "RDT002", "locator": "Comment reporting cleaning 3-4 times per year", "includeInEngine": true,
+      "scope": "Positive repeat-use account", "category": "Cleaning", "household": "Unknown", "repeatStatus": "Unknown",
+      "excerpts": ["i have urban company cleaning services over , atleast 3-4 times a year , they do some extraordinary work"],
+      "observation": "Reports recurring cleaning use and positive outcomes.",
+      "uncertainty": "Annual frequency cannot establish any specific 90-day interval. Speculation elsewhere in this comment about tile quality or intent is not treated as a verified explanation."
+    },
+    {
+      "id": "RDT002_A07", "threadId": "RDT002", "locator": "Comment reporting three bookings and good cleaning", "includeInEngine": true,
+      "scope": "Positive repeat-use account", "category": "Cleaning", "household": "Unknown", "repeatStatus": "Unknown",
+      "excerpts": ["Enaku super ah paninanga. I've booked thrice so far. Even the bucket and mugs shined so well"],
+      "observation": "Reports three bookings and satisfaction with the result.",
+      "uncertainty": "Intervals, completed-booking details and anchor dates are unknown. Profile flair is not evidence of service location."
+    },
+    {
+      "id": "RDT002_A08", "threadId": "RDT002", "locator": "Comment beginning 'opposite here'", "includeInEngine": true,
+      "scope": "Positive counterexample", "category": "Unknown", "household": "Unknown", "repeatStatus": "Unknown",
+      "excerpts": ["opposite here\n\nam super satisfied with their service"],
+      "observation": "States satisfaction, but provides no service or frequency detail.",
+      "uncertainty": "Do not equate satisfaction with a completed repeat booking. Category and date are not explicit."
+    },
+    {
+      "id": "RDT002_A09", "threadId": "RDT002", "locator": "Comment describing yearly cleaning for several years", "includeInEngine": true,
+      "scope": "Positive repeat-use account with a long natural cadence", "category": "Bathroom cleaning", "household": "Unknown", "repeatStatus": "Unknown",
+      "excerpts": ["I've had really good experiences with bathroom cleaning on UC.", "we've been using them for a yearly cleaning for a few years now and have met some extremely knowledgeable, professional guys."],
+      "observation": "A satisfied returning customer describes annual use. This challenges the assumption that low short-window repeat necessarily means dissatisfaction.",
+      "uncertainty": "Annual cleaning does not establish absence of other-category bookings within 90 days. The person cannot be labelled a 90-day non-returner from this account."
+    },
+    {
+      "id": "RDT002_A10", "threadId": "RDT002", "locator": "Comment describing two bathrooms cleaned successfully", "includeInEngine": true,
+      "scope": "Positive counterexample", "category": "Bathroom cleaning", "household": "Unknown", "repeatStatus": "Unknown",
+      "excerpts": ["It’s person specific. I had one guy come and clean 2 baths and it went well"],
+      "observation": "Reports a successful service and interprets variation as professional-specific.",
+      "uncertainty": "Professional-specific variability is the commenter's interpretation, not measured evidence. No subsequent booking is stated."
+    },
+    {
+      "id": "RDT002_A11", "threadId": "RDT002", "locator": "Comment identifying as a regular UC user without a specific experience", "includeInEngine": false,
+      "scope": "Insufficiently specified usage context", "category": "Unknown", "household": "Unknown", "repeatStatus": "Unknown",
+      "excerpts": ["Hi user I'm a regular UC user. Totally get it. But what is the other way to fix."],
+      "observation": "Reports regular use but no concrete completed service, outcome or interval.",
+      "uncertainty": "Not included in the main engine batch because the remaining commentary speculates about damage cause rather than reporting a specific customer experience."
+    },
+    {
+      "id": "RDT002_A12", "threadId": "RDT002", "locator": "Comment comparing bathroom cleaning with drain-block removal", "includeInEngine": true,
+      "scope": "Mixed cross-category account", "category": "Bathroom cleaning and drain unblocking", "household": "Unknown", "repeatStatus": "Unknown",
+      "excerpts": ["I had awesome experience with bathroom cleaning but for drain block removal that guy came and did nothing just said open this and check that’s it he made sure not to make his hands dirty"],
+      "observation": "The same account reports satisfaction in one category and dissatisfaction in another. Category-specific expectations may matter more than a single overall brand-satisfaction label.",
+      "uncertainty": "Service order, completion status and time between them are unknown. Chemical instructions in subsequent replies are not retained or endorsed."
+    },
+    {
+      "id": "RDT002_A13", "threadId": "RDT002", "locator": "Comment reporting almost-monthly bathroom and whole-house cleaning", "includeInEngine": true,
+      "scope": "Positive frequent-use account", "category": "Bathroom and whole-house cleaning", "household": "Unknown", "repeatStatus": "Unknown",
+      "excerpts": ["We use bathroom cleaning & whole house cleaning through UC almost every month...havent faced a problem so far."],
+      "observation": "Reports frequent, satisfactory use. Useful as a contrast to the annual-use account, not as a verified cohort record.",
+      "uncertainty": "A self-reported cadence is compatible with short-window repeats, but does not supply a dated anchor, verified completion, or exclusion status."
+    },
+    {
+      "id": "RDT002_A14", "threadId": "RDT002", "locator": "Comment reporting a single booking and surface erosion", "includeInEngine": true,
+      "scope": "Reported UC damage concern", "category": "Bathroom cleaning, inferred from described WC and reply context", "household": "Unknown", "repeatStatus": "Unknown",
+      "excerpts": ["I booked once and that guy poured acid way too much or idk what he poured .. The porcelain in the WC eroded and it still looks kinda abnormal."],
+      "observation": "Reports a visible change after cleaning, while explicitly being unsure which substance was used.",
+      "uncertainty": "Do not treat chemical identity or causation as established. No repair outcome, refund or later booking is described."
+    },
+    {
+      "id": "RDT002_A15", "threadId": "RDT002", "locator": "Comment reporting more than a dozen bookings and comparing accountability with local alternatives", "includeInEngine": true,
+      "scope": "Positive repeat use with acknowledged downside risk", "category": "Bathroom cleaning", "household": "Unknown", "repeatStatus": "Unknown",
+      "excerpts": ["i have booked bathroom cleaning from UC more than a dozen times, never faced any negative issue. but what u caution is right, if they break something, accountability would be a headache.", "at least with UC as a company we can escalate and ask for some monies."],
+      "observation": "Reports repeated satisfactory use while recognising possible redress friction; perceives a company escalation route as an advantage over informal alternatives.",
+      "uncertainty": "This does not verify an entitlement to compensation or a particular refund policy. Booking intervals are not supplied."
+    },
+    {
+      "id": "RDT003_A01", "threadId": "RDT003", "locator": "Original post about a worker booked from Snabbit", "includeInEngine": false,
+      "scope": "Competitor quick-housekeeping and worker-management context; outside chosen metric evidence and solution levers", "category": "Snabbit quick-service housekeeping", "household": "Unknown", "repeatStatus": "Unknown",
+      "excerpts": ["I spoke to my maid I called from snabbit , and what she described was honestly heartbreaking.", "after finishing a booking they aren’t allowed to simply go home and rest if they’re still on shift.", "So instead of resting at home between jobs, many of them end up sitting in parks or public places for hours, waiting for the next assignment."],
+      "observation": "The body identifies Snabbit, despite the broader title. Worker conditions are second-hand allegations with conflicting unverified replies. Do not attribute these policies to Urban Company.",
+      "uncertainty": "No eligible UC core booking or repeat behaviour is established. Changing worker management/earnings is prohibited by the assignment. InstaHelp is excluded as an anchor; later qualifying bookings in any category may still count, so housekeeping is not categorically irrelevant to all parts of the metric."
+    }
+  ],
+  "initialHypotheses": [
+    { "id": "H01", "statement": "Some customers may judge a service by confidence in the final outcome and access to recovery, not only how the job looked at departure.", "supportIds": ["RDT002_A01", "RDT002_A03", "RDT002_A05"], "counterOrBoundaryIds": ["RDT002_A02", "RDT002_A15"], "status": "Needs primary research; provider quality, compensation policy and availability are not customer-side levers." },
+    { "id": "H02", "statement": "Natural service cadence and intervening household needs may help distinguish short-window returners from satisfied customers with infrequent use.", "supportIds": ["RDT002_A06", "RDT002_A09", "RDT002_A13"], "counterOrBoundaryIds": [], "status": "Cadence contrast only. Need timelines of all categories before classifying 90-day behaviour." },
+    { "id": "H03", "statement": "Confidence may transfer unevenly between categories, even for the same customer.", "supportIds": ["RDT002_A12"], "counterOrBoundaryIds": [], "status": "Single account; insufficient to establish a recurring opportunity." }
+  ],
+  "nextEvidenceGap": "A concrete timeline from a satisfied core-service customer whose anchor is old enough to observe 90 days: subsequent household needs, first action, alternatives considered and actual completed outcomes. This gap must not be filled with invented interviews."
+}

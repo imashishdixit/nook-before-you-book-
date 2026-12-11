@@ -1,0 +1,360 @@
+{
+  "respondentId": "P1",
+  "recordStartedOn": "2026-12-11",
+  "interviewStatus": "Completed through user-relayed responses",
+  "interviewCompletedOn": "2026-12-11",
+  "source": "Responses relayed by the user from an interview; no recording or documents collected.",
+  "householdContext": {
+    "serviceCity": "Pune",
+    "dwellingType": "Flat",
+    "locationConsistency": "Respondent reports using UC only at the same home",
+    "privacy": "The volunteered neighbourhood was omitted from research notes; no address or contact details recorded."
+  },
+  "consent": {
+    "anonymousNotes": true,
+    "anonymousQuotesInAssignment": true,
+    "reportedAnswer": "yes",
+    "reportedOn": "2026-12-11"
+  },
+  "eligibility": "Self-reported completed core services within the last six months; consent recorded. Recent geyser repair was a new paid job, not a warranty or redo visit.",
+  "repeatGroup": "Returned within 90 days (self-reported): first completed November core booking was bathroom cleaning, followed approximately three weeks later by a new paid geyser repair. Not independently verified transaction data.",
+  "totalCompletedUcBookings": {
+    "estimate": 8,
+    "approximate": true,
+    "reportedPeriod": "Lifetime use, approximately two years",
+    "uncertainty": "Respondent's revised estimate is about eight; not an exact count. Retain this estimate rather than calculate a different total from loosely recalled examples.",
+    "recentPeriodEstimate": { "count": 6, "period": "Past year or so" }
+  },
+  "answers": [
+    {
+      "questionNumber": 2,
+      "question": "What was the most recent service you had completed through Urban Company, and roughly when was it?",
+      "reportedAnswer": "The most recent one was a geyser service, about three weeks ago. It had started acting up once the mornings got cold. Before that I'd booked a bathroom deep clean around Diwali, so it's not my first time using them.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 3,
+      "question": "Roughly how many services have you had completed through Urban Company in total?",
+      "reportedAnswer": "Hmm, let me think... probably around six in total over the last year or so. The geyser and the bathroom deep clean, an AC service back in the summer, a kitchen deep clean, and a couple of home salon bookings. I've lost count a little, to be honest.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 4,
+      "question": "For the bathroom deep clean, approximately which month and year was it completed?",
+      "reportedAnswer": "That was early November this year, so November 2026. It was just before Diwali, when we were doing the whole pre-festival cleaning",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 5,
+      "question": "How did you first hear about Urban Company?",
+      "reportedAnswer": "I think a friend told me about it, maybe two years ago. I needed a plumber urgently and she said, \"just book on Urban Company.\" I'd seen their ads before, but that was the first time I actually tried it.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 6,
+      "question": "Does your estimate of about six completed bookings include that first plumber visit, or were you counting only the past year?",
+      "reportedAnswer": "No, the six was only the past year or so. The plumber visit was about two years ago, so it wasn't in that count. If I add it and a couple of other small things from back then, the total is probably more like eight.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 7,
+      "question": "For the pre-Diwali bathroom cleaning, can you walk me through what you did from deciding it needed cleaning to booking the service?",
+      "reportedAnswer": "So Diwali was coming up and my mother-in-law was visiting, and the bathroom tiles had that yellowish stain and soap scum that wouldn't come off with normal scrubbing. I tried a bottle of acid cleaner from the store first and it barely helped. Then I thought, why waste my weekend on this?\n\nI opened the Urban Company app because I already had it from the plumber booking. I searched \"bathroom cleaning,\" read a few reviews, and checked the price, which was around ₹500 to ₹600 if I remember right. I picked a slot two days later in the morning, paid on the app, and that was it. The whole thing took maybe ten minutes.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 8,
+      "question": "Before the cleaner arrived, what did you expect them to do for the visit to feel worthwhile?",
+      "reportedAnswer": "Mainly I wanted the stains gone, especially the tiles and the corners around the taps. I also expected them to arrive on time with their own equipment, so I wouldn't have to hunt for buckets and brushes. And I hoped they wouldn't leave water and a mess all over the floor. If the bathroom looked properly cleaned, I'd have been happy with that.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 9,
+      "question": "How did the actual service compare with those expectations?",
+      "reportedAnswer": "Mostly it met them. The cleaner came about 15 minutes late but called me first, so I wasn't bothered. He brought his own machine and supplies and worked for roughly an hour and a half. The tiles looked much better and the taps were shining.\n\nOne patch near the drain was still a bit yellow, and he said it was an old stain that wouldn't fully come off. The floor was also quite wet when he left, though he did wipe most of it. Overall I thought it was decent value, and that's why I booked them again for the geyser",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 10,
+      "question": "What happened with the bathroom in the days after the cleaning, if anything?",
+      "reportedAnswer": "Nothing dramatic. It stayed clean through Diwali and my mother-in-law even commented on it, which was nice. After about a week or so, a bit of the stain near the drain seemed to come back faintly, and some water marks showed up on the glass. I just wiped those myself, and I didn't feel the need to complain or call support.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 11,
+      "question": "When the geyser started acting up, what was the first thing you did?",
+      "reportedAnswer": "The water was taking forever to heat up and then going lukewarm halfway through my bath, so the first thing I did was check the switch and the thermostat setting, in case it was something silly. Nothing was wrong there. I turned it off for a day and tried again, and it was the same.\n\nThen I asked my husband if he knew a local mechanic, but he said he didn't. So I just opened the Urban Company app again.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 12,
+      "question": "What did you check or do in the UC app before confirming the geyser booking?",
+      "reportedAnswer": "I searched \"geyser repair\" and it showed a couple of options: a basic inspection and a full service. I read the descriptions to see what was included, then checked the ratings and a few recent reviews, mostly looking for anything about technicians being late or upselling parts. I also looked at the visit charge, which was around ₹300 or so, and whether it was adjusted if I went ahead with the repair.\n\nI picked the inspection since I didn't know what was actually wrong, chose a slot for the next evening, and confirmed. I also remember checking my saved address was right.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 13,
+      "question": "How did the geyser inspection turn out?",
+      "reportedAnswer": "The technician came the next evening, right on time. He opened the geyser and said the heating element was covered in scale and had basically worn out. He quoted around ₹1,200 for a new element plus labour, and the visit charge got adjusted against that, which was good.\n\nI hesitated for a minute because it felt like a lot, but he showed me the old part, and he explained it clearly. I said okay, he replaced it in about 40 minutes, and the hot water was back to normal that night. That's what I meant earlier by the geyser \"service\".",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 14,
+      "question": "Were the bathroom cleaning and geyser repair both new paid jobs, or did either involve a redo, warranty claim, or refund?",
+      "reportedAnswer": "Both were new paid jobs. I didn't ask for a redo on the bathroom, even with that patch near the drain, and I didn't ask for a refund. The geyser repair was also a normal paid booking. I think the new heating element came with some kind of warranty, but I haven't needed it so far.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 15,
+      "question": "Was the bathroom cleaning your first completed UC service in November, or had another service been completed earlier that month?",
+      "reportedAnswer": "The bathroom cleaning was my first one in November. The kitchen deep clean was a few weeks before that, in October, when we started the Diwali prep. The geyser repair was the next one, around three weeks after the bathroom. Nothing else happened in between.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 16,
+      "question": "Apart from the geyser, what else around the home needed attention after the bathroom cleaning, including anything you handled yourself or put off?",
+      "reportedAnswer": "A few small things. One kitchen tap had been dripping for a while, and I fixed it myself by tightening it and changing the washer after watching a YouTube video. The curtains needed washing after Diwali, so I did that at home.\n\nI'm still putting off the balcony. It has a lot of dust and some bird droppings, and I keep telling myself I'll book a cleaning for it, but I haven't done it yet.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 17,
+      "question": "The last time you thought about getting the balcony cleaned, what did you do next?",
+      "reportedAnswer": "It was maybe a week ago. I looked at the balcony and thought, okay, I should really get this done. I opened the Urban Company app and searched for balcony cleaning, but I only found the general \"deep cleaning\" packages, and it wasn't clear if a balcony was included, so I didn't book anything.\n\nI closed the app, planned to ask my husband if we should just do it ourselves this weekend, and then forgot about it. It's still on my list.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 18,
+      "question": "What did you look at, if anything, to check whether one of those packages covered the balcony?",
+      "reportedAnswer": "I opened one of the full home deep-cleaning packages and scrolled through the \"what's included\" list. It mentioned the bedroom, living room, kitchen and bathrooms, but I didn't see the balcony anywhere. I think I also skimmed the \"not included\" section, but I didn't read it properly.\n\nI didn't call support or chat with anyone, so I honestly don't know if it's covered. I just assumed it probably wasn't and left it.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 19,
+      "question": "What made you decide to leave it for later rather than check further?",
+      "reportedAnswer": "Honestly, it didn't feel urgent. The balcony isn't something guests see, and I'd just spent money on the bathroom and the geyser, so I didn't feel like spending more right away. The packages also looked expensive for a single area, and I didn't want to book a full deep clean for just that.\n\nOn top of that, I didn't feel like chatting with support just to ask one question. It's easy to push it back when nobody's waiting on it.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 20,
+      "question": "Which city were these Urban Company services carried out in?",
+      "reportedAnswer": "All of them were in Pune. I live in a flat in [neighbourhood omitted] and I've used Urban Company only at this address, so every service was done there.",
+      "reportedOn": "2026-12-11",
+      "redactionNote": "Neighbourhood volunteered by respondent was not retained. This stored answer is a redacted transcript, not an unaltered verbatim quote."
+    },
+    {
+      "questionNumber": 21,
+      "question": "Is there anything important about how you choose or book home services that we haven't covered?",
+      "reportedAnswer": "Yeah, one thing. I trust the app mainly because the price is fixed and shown upfront, and I can see the reviews. With a local mechanic, I never know whether I'm being overcharged. If the app clearly told me what's included, like with the balcony, I'd probably book more often.\n\nAlso, who actually turns up matters a lot to me. If it's a polite, professional person, I'll rebook without thinking. If someone rude shows up, I'd probably stop using it.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 22,
+      "question": "Would you be willing to try a short home-services prototype later, using a real household task?",
+      "reportedAnswer": "Sure, I'd be okay with that, as long as it's short and doesn't need any personal documents, like you said at the start. The balcony could be my real task, if that works. Just let me know the timing beforehand, since weekends are easier for me than weekdays.",
+      "reportedOn": "2026-12-11"
+    }
+  ],
+  "reportedBookings": [
+    {
+      "service": "Geyser inspection followed by heating-element replacement during the visit",
+      "completion": "Self-reported completed in response to the question",
+      "when": "About three weeks before the interview",
+      "datePrecision": "Approximate relative date; no exact date assigned",
+      "trigger": "Started acting up once the mornings got cold",
+      "redoWarrantyRefundStatus": "Self-reported normal new paid booking, not a redo or warranty claim; no refund reported",
+      "futurePartWarranty": "Respondent thinks the replacement part has a warranty, not used. This does not make the completed repair a warranty-claim visit."
+    },
+    {
+      "service": "Bathroom deep clean",
+      "completion": "Self-reported completed",
+      "when": "Early November 2026, just before Diwali and before the geyser service",
+      "datePrecision": "Month and year confirmed; early-month approximation, exact day unknown",
+      "trigger": "Pre-festival household cleaning",
+      "redoWarrantyRefundStatus": "Self-reported new paid job; no redo or refund requested"
+    },
+    {
+      "service": "AC service",
+      "completion": "Self-reported in completed-service count",
+      "when": "Back in the summer",
+      "datePrecision": "Season only; year and date not explicitly confirmed",
+      "trigger": "Unknown",
+      "redoWarrantyRefundStatus": "Unknown"
+    },
+    {
+      "service": "Kitchen deep clean",
+      "completion": "Self-reported in completed-service count",
+      "when": "October 2026, a few weeks before the bathroom cleaning",
+      "datePrecision": "Month and sequence confirmed; exact day unknown",
+      "trigger": "Beginning Diwali preparation",
+      "redoWarrantyRefundStatus": "Unknown"
+    },
+    {
+      "service": "Home salon",
+      "completion": "A couple of bookings included in completed-service count",
+      "approximateCount": 2,
+      "when": "Within the respondent's approximate last-year account; no specific timing supplied",
+      "datePrecision": "Unknown",
+      "trigger": "Unknown",
+      "redoWarrantyRefundStatus": "Unknown"
+    }
+  ],
+  "otherHouseholdNeeds": [
+    {
+      "id": "P1_OTHER01",
+      "need": "Dripping kitchen tap",
+      "timing": "Reported among tasks after the bathroom clean; the dripping had existed for a while, precise onset unknown",
+      "action": "Watched a YouTube video and reports tightening the tap and changing a washer",
+      "outcome": "Self-reported fixed without a service booking",
+      "interpretationLimit": "Reported retrospective DIY behaviour, not endorsed repair instructions. Do not assume this was a missed UC booking or an unmet need."
+    },
+    {
+      "id": "P1_OTHER02",
+      "need": "Curtain washing after Diwali",
+      "timing": "After Diwali; exact date unknown",
+      "action": "Washed at home",
+      "outcome": "Self-reported completed without a service booking",
+      "interpretationLimit": "No dissatisfaction with doing it themselves or wish to outsource has been reported."
+    },
+    {
+      "id": "P1_OTHER03",
+      "need": "Balcony cleaning: dust and bird droppings",
+      "timing": "Outstanding at interview; attempted search maybe one week earlier, exact date unknown",
+      "action": "Opened UC, searched for balcony cleaning, reports finding general deep-cleaning packages but not understanding whether balcony work was included; did not book",
+      "outcome": "Deferred, unresolved",
+      "reportedBarrier": "Unclear whether the packages found included the balcony",
+      "packageChecks": {
+        "packageType": "One full-home deep-cleaning package",
+        "includedListRecalled": ["Bedroom", "Living room", "Kitchen", "Bathrooms"],
+        "missingFromRecall": "Did not see balcony listed",
+        "exclusionsRead": "Thinks they skimmed the not-included section, but did not read it properly",
+        "supportContact": "Did not call or chat to clarify",
+        "coverageConclusion": "Respondent explicitly does not know whether balcony is covered; assumed probably not",
+        "evidenceLimit": "These are reported recollections of one package, not verified catalog contents or proof that balcony cleaning is unavailable."
+      },
+      "afterLeavingApp": "Planned to discuss doing it themselves with husband over the weekend, then forgot; task remains on the list",
+      "statedReasonsForDeferral": [
+        "Low perceived urgency",
+        "Balcony not visible to guests",
+        "Recent spending on bathroom cleaning and geyser repair reduced willingness to spend immediately",
+        "Packages appeared expensive for a single area; did not want a full deep clean just for the balcony",
+        "Did not want the effort of chatting with support for one question",
+        "No other person waiting for the task to be completed"
+      ],
+      "decisionInterpretation": "This is a multi-factor deferral, not a demonstrated information-only conversion problem. Clarifying coverage may not overcome low urgency, spending priorities or perceived package mismatch. No price change, discount, manufactured urgency or unnecessary full-home booking should be inferred as an authorised solution.",
+      "interpretationLimit": "Scope uncertainty preceded forgetting in this reported sequence. Do not reduce the account to a reminder problem. Catalog availability, actual inclusions, pricing and what details were inspected remain unverified. Do not assume UC offers the requested work.",
+      "metricCaveat": "P1 already reports a qualifying repeat after the November anchor. An additional balcony booking would not increase the binary 90-day return outcome for that same anchor. The relevance of this barrier to first-repeat non-returners needs separate evidence."
+    }
+  ],
+  "closingReflections": {
+    "statedTrustFactors": ["Perceived upfront/fixed pricing", "Visible reviews", "Polite and professional conduct"],
+    "statedLocalProviderConcern": "Uncertainty about being overcharged",
+    "scopeClarityCounterfactual": "Says clearer inclusions might lead them to book more often",
+    "professionalConductCounterfactual": "Says polite/professional conduct would encourage rebooking and rudeness might stop use",
+    "interpretationLimits": [
+      "Pricing certainty is the respondent's perception, not verified platform policy. Their geyser account includes a separately quoted repair approved after inspection.",
+      "Predicted additional bookings from clearer scope are hypothetical, not observed conversion or retention uplift. Their earlier low urgency, spending priorities and package-size concerns still apply.",
+      "No actual rude-professional incident has been reported. Whether rebooking refers to the platform or the same individual professional remains unspecified.",
+      "Do not turn courtesy/skill concerns into changes to professional management or earnings, which are outside the assignment's allowed levers."
+    ]
+  },
+  "followUpTestingConsent": {
+    "status": "Willing, subject to stated conditions",
+    "conditions": ["Short session", "No personal documents", "Timing communicated in advance"],
+    "preferredTiming": "Weekends rather than weekdays",
+    "candidateRealTask": "Unresolved balcony cleaning decision",
+    "scheduledAt": null,
+    "testCompleted": false,
+    "contactDetailsCollected": false,
+    "scopeCaveat": "No test has been scheduled or conducted. The current prototype does not verify UC package inclusions, availability or prices; do not claim it can confirm balcony coverage."
+  },
+  "researcherSynthesis": {
+    "author": "AI assistant interpreting the relayed interview; not independent verification",
+    "sampleSize": "One respondent; no prevalence or causal claims",
+    "returnAccount": "The respondent links a satisfactory bathroom clean to subsequent UC use for a distinct geyser problem. Their actual sequence also includes unsuccessful self-checks and an unavailable household referral to a local mechanic.",
+    "withinCustomerContrast": "The same respondent used UC for repair, handled tap repair and curtain washing themselves, and deferred balcony cleaning. These are different responses to different needs, not interchangeable conversion failures.",
+    "potentialOpportunity": "Balcony package-fit uncertainty arose during a real search, but low urgency, recent expenditure, perceived full-home-package cost and support-contact effort also contributed to deferral.",
+    "metricCaution": "The balcony is an additional-booking opportunity after P1 already returned within 90 days. Solving it would not change their binary return outcome for the November anchor; first-repeat non-returner evidence is still needed.",
+    "challengeToCurrentPrototype": "P1 used existing descriptions to select a geyser inspection and understood the need for cleaning. Their unresolved question was about actual service inclusions and fit, which a general troubleshooting assistant cannot verify from its current inputs.",
+    "nextResearchNeed": "Compare with a mature non-returner, ideally including a satisfied customer, and check whether a similar barrier actually occurred before a first qualifying repeat."
+  },
+  "firstDiscovery": {
+    "priorAwareness": "Had seen Urban Company advertisements",
+    "reportedActivation": "Friend recommended Urban Company during an urgent plumbing need",
+    "firstReportedService": "Plumber",
+    "timing": "Maybe two years before the interview; respondent uncertain",
+    "interpretation": "Advertising awareness preceded use; a friend's recommendation during an urgent need is the reported immediate trigger for first trial."
+  },
+  "referenceJourney": {
+    "needTriggers": ["Upcoming Diwali", "Family visitor expected", "Yellowish tile stains and soap scum persisted after normal scrubbing"],
+    "priorAction": "Tried a store-bought acid cleaner and reported little improvement. This is reported behaviour, not endorsed cleaning guidance.",
+    "decisionQuote": "why waste my weekend on this?",
+    "preServiceExpectations": ["Remove stains, especially on tiles and around taps", "Arrive on time", "Bring equipment so the customer does not need to find buckets and brushes", "Avoid leaving water or a mess behind", "A visibly properly cleaned bathroom"],
+    "reportedServiceOutcome": {
+      "arrival": "About 15 minutes late; called beforehand; respondent says this did not bother them",
+      "equipment": "Brought own machine and supplies",
+      "duration": "Roughly an hour and a half",
+      "positiveOutcome": "Tiles looked much better and taps were shining",
+      "remainingIssues": ["A yellow patch near the drain remained", "Floor was quite wet at departure, although mostly wiped"],
+      "professionalExplanation": "Professional reportedly attributed the remaining patch to an old stain; not independently verified",
+      "overallAssessment": "Mostly met expectations; decent value",
+      "reportedLinkToLaterUse": "Overall I thought it was decent value, and that's why I booked them again for the geyser",
+      "interpretationLimit": "This is the respondent's explanation of their later choice, not an independently demonstrated causal effect on retention. Minor imperfections did not prevent their reported satisfaction."
+    },
+    "afterService": {
+      "initialPeriod": "Stayed clean through Diwali; visiting family member commented positively",
+      "laterObservation": "After about a week, respondent perceived faint return of the drain-area stain and water marks on glass",
+      "response": "Wiped the marks themselves",
+      "supportSought": false,
+      "reportedReason": "Did not feel the need to complain or call support",
+      "interpretationLimit": "Do not label the returning marks as an unresolved complaint or unmet support need. The respondent describes self-managing them without seeking help."
+    },
+    "reportedChoiceSequence": ["Opened the already-installed UC app", "Searched for bathroom cleaning", "Read a few reviews", "Checked price", "Selected a morning slot two days later", "Paid in the app"],
+    "recalledPrice": { "currency": "INR", "lower": 500, "upper": 600, "approximate": true, "note": "Respondent recall, not verified pricing or a proposed pricing change" },
+    "recalledBookingTimeMinutes": { "estimate": 10, "approximate": true },
+    "interpretation": "The account currently indicates an already-recognised need, unsuccessful self-cleaning and a wish to save personal time. It does not yet establish uncertainty about which service to choose or friction in the booking flow."
+  },
+  "geyserJourney": {
+    "reportedSymptoms": ["Water taking a long time to heat", "Water becoming lukewarm during a bath"],
+    "reportedFirstActions": ["Checked the switch and thermostat setting", "Turned the appliance off for a day and tried again; symptoms persisted", "Asked husband whether he knew a local mechanic", "Opened UC after husband said he did not know one"],
+    "safetyNote": "These are retrospective self-reported actions, not endorsed troubleshooting instructions. The respondent's assessment that nothing was wrong with the settings is not independently verified.",
+    "alternativeConsidered": "A local mechanic known through the household's personal network",
+    "reportedAlternativeOutcome": "Husband did not know a local mechanic",
+    "inAppDecision": {
+      "search": "geyser repair",
+      "optionsRecalled": ["Basic inspection", "Full service"],
+      "checks": ["Descriptions of what was included", "Ratings and recent reviews, especially lateness or upselling parts", "Approximate visit charge", "Whether visit charge would be adjusted against a repair", "Accuracy of saved address, without supplying the address"],
+      "selectedOption": "Inspection",
+      "selectionReason": "Didn't know what was actually wrong",
+      "recalledVisitCharge": { "currency": "INR", "estimate": 300, "approximate": true, "note": "Respondent recall, not verified current pricing" },
+      "feeAdjustmentPolicy": "Respondent later reports that the visit charge was adjusted against the repair; this is not independently verified or a claim about general UC policy",
+      "slot": "Next evening",
+      "privacy": "No address or booking document was requested or recorded",
+      "interpretationLimit": "The respondent reports resolving inspection-versus-service choice using existing descriptions. Uncertainty about the fault does not by itself establish a missing decision feature. Review checks indicate concern about lateness and upselling, not proof those occurred."
+    },
+    "reportedVisitOutcome": {
+      "arrival": "Next evening, on time",
+      "technicianExplanation": "Heating element reportedly covered in scale and worn out; technical diagnosis not independently verified",
+      "quotedAmount": { "currency": "INR", "estimate": 1200, "approximate": true, "scopeAsReported": "A new element plus labour; wording does not establish whether labour was included in or additional to the amount" },
+      "visitChargeAdjustment": "Reportedly adjusted against repair",
+      "decisionMoment": "Hesitated over the cost, then agreed after seeing the old part and hearing the explanation",
+      "repair": "Technician reportedly replaced the element in about 40 minutes",
+      "customerObservedOutcome": "Hot water back to normal that night",
+      "interpretationLimit": "A clear explanation and visible part reportedly helped the customer approve work. This does not verify the technical necessity or fairness of the charge, and does not establish an unmet need for extra AI advice. Inspection and repair in this account are one visit, not two repeat bookings."
+    },
+    "interpretationLimit": "The account supports a sequence of self-checks, an attempted household referral and then UC. It does not yet establish that finding the right service category was difficult, or prove how the choice would change if a trusted local mechanic were available."
+  },
+  "referenceCandidate": {
+    "service": "Bathroom deep clean",
+    "month": "2026-11",
+    "isFirstCompletedCoreBookingInMonth": "Yes, according to the respondent",
+    "subsequentReportedService": "Geyser service about three weeks before the 11 December interview",
+    "intervalAssessment": "Respondent explicitly reports the geyser repair approximately three weeks after the bathroom cleaning, with no intervening UC service. This supports a self-reported qualifying repeat within 90 days; no exact calendar dates assigned.",
+    "classificationBlockers": "None for a provisional interview grouping based on self-report. Exact dates and transactions remain unverified. This is not a company retention-rate measurement.",
+    "exclusionCheck": "Bathroom: no redo/refund requested. Geyser: ordinary new paid repair; any warranty on the newly fitted part has not been claimed."
+  },
+  "researcherNotes": [
+    "Use the early-November bathroom cleaning as the self-reported monthly anchor, not the most recent geyser visit or first-ever plumber booking.",
+    "A qualifying repeat can be observed before the full 90-day window elapses. Do not label this person as right-censored solely because the November anchor is recent.",
+    "The respondent reports about three weeks between the two November visits. Keep the approximate timing as supplied rather than inventing exact completion dates."
+  ]
+}

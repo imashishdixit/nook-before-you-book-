@@ -1,0 +1,356 @@
+{
+  "respondentId": "P3",
+  "recordStartedOn": "2026-12-11",
+  "interviewStatus": "Completed through user-relayed responses",
+  "interviewCompletedOn": "2026-12-11",
+  "source": "Responses relayed by the user from a newly recruited consenting person; no recording or documents collected.",
+  "consent": {
+    "anonymousNotes": true,
+    "anonymousQuotesInAssignment": true,
+    "reportedAnswer": "yes",
+    "reportedOn": "2026-12-11"
+  },
+  "eligibility": "Self-reported completed kitchen chimney cleaning in November 2026 meets the recent-core-service screening condition.",
+  "repeatGroup": "Returned within 90 days (self-reported): first and only completed September UC service was the new paid pest-control visit, followed seven or eight weeks later by the new paid November chimney cleaning. Not independently verified transaction data.",
+  "totalCompletedUcBookings": {
+    "estimate": 10,
+    "approximate": true,
+    "reportedPeriod": "Lifetime use beginning roughly two and a half years before the interview",
+    "uncertainty": "Respondent is not certain of the exact count. Do not calculate a more precise total from loosely recalled category examples."
+  },
+  "answers": [
+    {
+      "questionNumber": 2,
+      "question": "What was the most recent service you had completed through Urban Company, and roughly which month and year was it?",
+      "reportedAnswer": "It was a kitchen chimney cleaning, in November 2026, around the middle of the month. I remember because the chimney had gotten so greasy that it wasn't pulling smoke at all.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 3,
+      "question": "Before the chimney cleaning, what was your previous completed Urban Company service, if any, and roughly when?",
+      "reportedAnswer": "Before that it was a pest control service for cockroaches in the kitchen, in late September 2026. That was roughly seven or eight weeks before the chimney cleaning. I'd had a few other bookings before that too, but this was the one right before the chimney.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 4,
+      "question": "Were the pest control and chimney cleaning both new paid jobs, or did either involve a redo, warranty claim, or refund?",
+      "reportedAnswer": "Both were new paid jobs. For the pest control I remember it came with a warranty period, but I never claimed it. I saw one or two roaches again after a few weeks, but nothing like before, so I didn't bother. The chimney cleaning was a plain paid booking, with no redo and no refund.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 5,
+      "question": "Roughly how many services have you had completed through Urban Company since you first started using it?",
+      "reportedAnswer": "I'd say about ten, since I started roughly two and a half years ago. It's mostly been appliance and repair stuff, like AC servicing a couple of times, an electrician, two pest control bookings, a few cleanings and the chimney. I'm not completely sure of the exact number, but it's around ten.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 6,
+      "question": "Was the pest control your first completed UC service in September, or had another service been completed earlier that month?",
+      "reportedAnswer": "The pest control was my first one that month, and the only one in September. The service before that was an AC servicing back in June, before the monsoon. After the pest control, the chimney cleaning in November was my next booking.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 7,
+      "question": "How did you first hear about Urban Company?",
+      "reportedAnswer": "I saw it on a hoarding while commuting, an ad about getting an AC serviced at home, and I think I also got a promo message on my phone around that time. My AC needed servicing and I'd been dreading calling random shops, so I downloaded the app that evening and tried it.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 8,
+      "question": "Can you walk me through what happened from noticing the cockroaches to booking the September pest-control visit?",
+      "reportedAnswer": "One night I went to the kitchen for water, switched on the light, and saw several roaches near the sink, which was pretty gross. I'd been ignoring a few for weeks, but that was the moment I decided to act.\n\nI first sprayed a store-bought spray and put down some gel, but they kept coming back in a few days. So I opened the app, searched \"pest control,\" and compared the cockroach treatment options. I picked the gel-based one, because I didn't want strong fumes in the kitchen, and booked a slot for the coming Saturday morning.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 9,
+      "question": "What were you expecting from that pest-control visit?",
+      "reportedAnswer": "I wanted the roaches gone, or at least cut down a lot, without a strong chemical smell lingering in the kitchen. I expected the technician to look at the likely hiding spots, like under the sink, behind the stove and in the cabinet corners, instead of just spraying around randomly.\n\nI also wanted to know what I should do afterwards, such as how long to avoid cleaning those areas and whether to keep food covered. A small guarantee would've been a bonus.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 10,
+      "question": "How did the actual visit compare with those expectations?",
+      "reportedAnswer": "It was better than I expected in some ways. The technician actually checked the hiding spots with a torch, under the sink, behind the gas stove and inside the cabinet hinges, and put small dots of gel in those places. There was almost no smell, which was a relief.\n\nHe told me not to wipe those spots for a few days and to keep food covered, and he mentioned the warranty period. The roaches dropped a lot within a week. The only letdown was that a couple came back after a few weeks, like I said earlier, so it wasn't a complete fix.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 11,
+      "question": "When you noticed the cockroaches again, what did you do next?",
+      "reportedAnswer": "Honestly, not much. I squashed the one I saw and checked under the sink, and there didn't seem to be a whole bunch of them like before. I thought about opening the app to claim the warranty, but it felt like a hassle to book another visit for just two roaches.\n\nSo I bought a small tube of gel from the shop and put a few dots in the same places the technician had used. Since then I've hardly seen any, so I left it at that.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 12,
+      "question": "What felt like a hassle about arranging another visit?",
+      "reportedAnswer": "Mostly the effort around it. For the first visit, I had to empty all the kitchen cabinets so he could reach the corners, and then put everything back. Doing that again for two roaches felt like too much.\n\nI'd also have to be at home for the slot, which means a Saturday morning or working from home on a weekday. And I wasn't sure how the warranty worked in the app, whether I had to raise a complaint, upload photos or wait for someone to call me. Buying a ₹100 tube of gel seemed quicker than figuring all that out.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 13,
+      "question": "For the November chimney cleaning, how did you decide who to book?",
+      "reportedAnswer": "I considered two options. One was the chimney brand's own service centre, since it's a Faber chimney. I called them, and they quoted a visit charge plus cleaning that came out higher, and the earliest slot was almost a week away.\n\nThe other was Urban Company. The price was listed upfront, I could book a slot two days later, and the pest-control visit had gone fairly well, so I trusted them a bit more. I didn't choose the technician himself, because the app assigns one. I just checked that the service had good ratings and booked it.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 14,
+      "question": "How did the chimney-cleaning visit turn out?",
+      "reportedAnswer": "It turned out well. The technician took off the filters and soaked them in a hot degreasing solution, then scrubbed the inside of the hood. The filters came out looking almost new, and the suction was much stronger when he switched it on.\n\nIt took about an hour and a half, and there was a fair bit of greasy water around the sink that he mostly cleaned up. He also told me to wash the filters myself once a month so it doesn't get that bad again. It's still working fine three or four weeks later.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 15,
+      "question": "Apart from the chimney, what other household jobs needed attention after the September pest-control visit?",
+      "reportedAnswer": "A few things. The bedroom door lock got stiff and kept jamming, so I sprayed some WD-40 on it and it's fine now. The inverter battery needed distilled water topped up, which I did myself from a YouTube video.\n\nThe bigger one I've been putting off is a damp patch on the bedroom wall from the monsoon seepage. The paint has started bubbling and peeling a little. I know it needs proper waterproofing, but I haven't done anything about it yet.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 16,
+      "question": "The last time you thought about getting the damp patch dealt with, what did you do next?",
+      "reportedAnswer": "That was maybe two weeks ago, when a bit of the paint flaked onto my bed. I took a couple of photos of the wall and sent them to my landlord on WhatsApp, because I'm renting and I figured seepage is his responsibility.\n\nHe replied saying he'd send his own painter \"after the winter, once it's fully dry.\" So I'm waiting on him for now. I did briefly check if Urban Company does waterproofing, but since the landlord said he'd handle it, I didn't go further.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 17,
+      "question": "Which city were these Urban Company services carried out in?",
+      "reportedAnswer": "Bengaluru. I rent a 2BHK flat in [neighbourhood omitted], and all my Urban Company services were done there.",
+      "reportedOn": "2026-12-11",
+      "redactionNote": "Volunteered neighbourhood omitted. This is a redacted transcript, not an unaltered verbatim quote; no address recorded."
+    },
+    {
+      "questionNumber": 18,
+      "question": "Is there anything important about how you choose or book home services that we haven't covered?",
+      "reportedAnswer": "Being a tenant changes a lot for me. Before booking anything, I first ask myself whether it's my job or the landlord's. Small things like pest control or the chimney, I just book myself. Anything bigger, like the seepage or plumbing in the walls, I leave to him, even if it takes longer.\n\nThe other thing is knowing what I have to do before and after. If the app had told me upfront to empty the cabinets for pest control, or explained how to use the warranty in simple steps, I'd have been more willing to book a follow-up instead of handling it myself.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 19,
+      "question": "When and how did you first find out that the kitchen cabinets needed to be emptied?",
+      "reportedAnswer": "Only when the technician arrived that Saturday morning. He walked into the kitchen, looked at the cabinets and said, \"Sir, all of this needs to come out first.\" I hadn't seen that anywhere in the app, or maybe I missed it.\n\nSo I spent around half an hour pulling out utensils, spice jars and groceries and piling them on the dining table while he started on the area behind the stove. It was a bit chaotic, and putting everything back afterwards took even longer.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 20,
+      "question": "Would you be willing to try a short home-services prototype later, using a real household task?",
+      "reportedAnswer": "Yeah, I'm open to it. The damp patch is probably the most real task I have right now, especially if my landlord keeps delaying it. If that doesn't fit, the leftover roaches would work too. Saturday mornings are best for me, since I'm at the office on weekdays.",
+      "reportedOn": "2026-12-11"
+    }
+  ],
+  "reportedBookings": [
+    {
+      "service": "Kitchen chimney cleaning",
+      "completion": "Self-reported completed",
+      "when": "Around the middle of November 2026",
+      "datePrecision": "Month and year supplied; approximate part of month, not an exact day",
+      "trigger": "Reported heavy grease and loss of effective smoke extraction",
+      "redoWarrantyRefundStatus": "Self-reported plain new paid booking, with no redo or refund",
+      "interpretationLimit": "Retrospective customer account, not a technical diagnosis or present safety assessment. The observation window for this booking is under 90 days."
+    },
+    {
+      "service": "Kitchen cockroach pest control",
+      "completion": "Self-reported previous completed service",
+      "when": "Late September 2026; approximately seven or eight weeks before the chimney cleaning",
+      "datePrecision": "Month/year and approximate interval supplied; exact day unknown",
+      "redoWarrantyRefundStatus": "Self-reported new paid job with a warranty period that was not claimed; no redo or refund reported",
+      "warrantyDistinction": "Warranty coverage attached to a new paid service does not make that original booking a warranty-claim visit.",
+      "reportedAfterService": "Saw one or two cockroaches after a few weeks, but considered this much less than before and did not pursue the warranty",
+      "interpretationLimit": "No warranty claim or unmet support request was reported. Do not turn the remaining pest sightings into a verified treatment failure, safety assessment or dissatisfaction claim."
+    },
+    {
+      "service": "AC servicing",
+      "completion": "Self-reported service immediately before the September pest-control visit",
+      "when": "June, before the monsoon, in the sequence preceding September 2026",
+      "datePrecision": "Month and sequence supplied; no exact date or independently confirmed year",
+      "redoWarrantyRefundStatus": "Unknown",
+      "interpretationLimit": "June-to-September timing is too imprecise to classify a separate 90-day outcome or establish whether this earlier visit lies within the six-month screening window. Do not switch anchors to force the intended recruitment group."
+    }
+  ],
+  "broaderBookingHistory": {
+    "categoriesRecalled": ["AC servicing a couple of times", "An electrician", "Two pest-control bookings", "A few cleanings", "Kitchen chimney cleaning"],
+    "predominantUseAsReported": "Mostly appliance and repair work",
+    "evidenceLimit": "These are approximate lifetime examples, not individually dated or verified additional transactions. The September pest visit and November chimney visit are already recorded above and must not be counted twice."
+  },
+  "pestControlJourney": {
+    "earlierAwareness": "Had noticed a few cockroaches for weeks but had not acted",
+    "triggerToAct": "Seeing several near the kitchen sink at night",
+    "reportedPriorActions": "Tried a store-bought spray and gel; reports cockroaches returned within a few days",
+    "bookingSequence": ["Opened UC", "Searched pest control", "Compared cockroach-treatment options", "Chose a gel-based option", "Booked the coming Saturday morning"],
+    "methodPreference": "Wanted to avoid strong fumes in the kitchen",
+    "preServiceExpectations": [
+      "Eliminate or substantially reduce the cockroaches",
+      "Avoid a lingering strong chemical smell",
+      "Professional checks likely hiding spots rather than applying treatment indiscriminately",
+      "Explain post-treatment care, including cleaning restrictions and food-covering precautions",
+      "Some guarantee would be an additional benefit, not stated as an essential condition"
+    ],
+    "expectationCaveat": "These are customer expectations, not verified treatment requirements, package promises, warranty terms or pesticide-safety instructions.",
+    "reportedServiceOutcome": {
+      "professionalActions": "Checked likely hiding places with a torch and applied gel in selected places, according to the respondent",
+      "odour": "Almost no smell, which the respondent appreciated",
+      "handoverInformation": "Reportedly advised against wiping treated spots for a few days, advised covering food and mentioned warranty coverage",
+      "initialResult": "Large reduction in cockroaches within about a week",
+      "laterResult": "A couple reappeared after a few weeks",
+      "overallAssessment": "Better than expected in some respects, but not a complete fix",
+      "interpretationLimits": [
+        "Do not describe aftercare information as absent: the respondent reports receiving it.",
+        "Treatment details and instructions are recalled professional actions/advice, not safety guidance endorsed by this research. Lack of smell does not establish product safety.",
+        "The respondent had expected elimination or substantial reduction. The recurrence disappointed them, but does not independently establish a failed guarantee or a reason for non-return; a later paid chimney booking is already reported."
+      ]
+    },
+    "responseToRecurrence": {
+      "reportedAssessment": "Saw very few cockroaches compared with the initial problem",
+      "consideredAction": "Thought about opening UC to claim the warranty",
+      "claimAttempted": "No app opening or actual claim attempt reported; earlier answer explicitly says warranty was not claimed",
+      "reasonForNotClaiming": "Another visit felt like too much hassle for a small remaining problem",
+      "anticipatedVisitBurden": {
+        "priorPreparationExperienced": "Emptied kitchen cabinets for access at the first visit, then put contents back",
+        "preparationDisclosure": {
+          "firstLearned": "When the technician arrived on Saturday morning, according to the respondent",
+          "professionalRequest": "Sir, all of this needs to come out first.",
+          "preVisitAppAwareness": "Had not seen the instruction in the app; acknowledges it may have been missed",
+          "customerWork": "Moved utensils, spice jars and groceries to the dining table while the technician began work elsewhere in the kitchen",
+          "recalledUnpackingDuration": "Around half an hour",
+          "restorationDuration": "Reportedly even longer than unpacking; no precise duration provided",
+          "experience": "A bit chaotic",
+          "evidenceLimit": "This establishes late awareness and reported preparation/restoration effort in this case, not verified omission from the listing or proof that all cabinets universally need emptying. Do not turn the reported sequence into pesticide-safety instructions."
+        },
+        "repeatPreparationAssumed": "Expected to repeat that effort for the remaining small pest issue; actual repeat-visit preparation requirements are unverified",
+        "presenceConstraint": "Would need to be home during a slot, typically Saturday morning or while working from home",
+        "claimProcessUncertainty": "Did not know whether claiming required a complaint, photos or waiting for a call; none of these steps were actually attempted or confirmed",
+        "alternativeAsPerceived": "Buying a gel tube, recalled as INR 100, felt quicker than working out the process",
+        "interpretationLimit": "Reported cost is a recollection, not a pricing recommendation. Do not infer that price incentives, professional-policy changes or collecting photos would be an appropriate or permitted solution."
+      },
+      "actualAction": "Bought a gel product and reports applying it in locations used by the technician",
+      "reportedLaterOutcome": "Hardly any subsequent sightings; took no further action",
+      "interpretationLimits": [
+        "This is anticipated appointment burden, not evidence of a rejected claim, difficult actual claim interface or unavailable warranty appointment.",
+        "The residual need was assessed as small by the respondent. Do not equate not claiming warranty with total dissatisfaction or platform churn.",
+        "The self-treatment is reported history, not endorsed pesticide guidance. Compatibility with earlier treatment, safety and causal effectiveness are unverified.",
+        "A warranty visit would not count as a qualifying repeat in the business metric."
+      ]
+    },
+    "interpretationLimits": [
+      "The spray and gel use is retrospective reported behaviour, not endorsed pesticide guidance. Product compatibility, safety and effectiveness are unverified.",
+      "Preference for avoiding fumes is not proof that the chosen treatment was safer or free of exposure risks.",
+      "The account describes a threshold to act, unsuccessful self-treatment and selection from existing app options; no booking or category-selection difficulty has yet been reported."
+    ]
+  },
+  "chimneyJourney": {
+    "brandAsReported": "Faber",
+    "alternativesConsidered": ["Chimney brand service centre", "Urban Company"],
+    "brandContact": "Respondent says they called the brand service centre",
+    "brandOfferAsRecalled": "Visit charge plus cleaning cost was higher than UC; earliest slot almost a week away",
+    "ucOfferAsRecalled": "Listed upfront price and a slot two days later",
+    "statedReasonsForUcChoice": ["Lower compared total as recalled", "Earlier available slot", "Some added trust from the fairly good pest-control experience", "Good service ratings"],
+    "professionalSelection": "Did not choose an individual technician; reports that UC assigned one",
+    "reportedServiceOutcome": {
+      "professionalWorkAsRecalled": "Removed and cleaned the filters with a hot degreasing solution and scrubbed the hood interior",
+      "observedResult": "Filters looked almost new and suction seemed much stronger",
+      "duration": "About an hour and a half",
+      "cleanup": "Greasy water around the sink, mostly cleaned by the technician",
+      "technicianAdvice": "Wash filters monthly, as recalled by the respondent",
+      "laterOutcome": "Still working fine three or four weeks later",
+      "overallAssessment": "Turned out well",
+      "interpretationLimit": "These are reported outcomes and professional actions/advice, not verified performance measurements or cleaning instructions endorsed by the research. Monthly washing suitability depends on the actual equipment and manufacturer guidance, which have not been checked. No failure to provide aftercare information has been reported."
+    },
+    "interpretationLimits": [
+      "This account includes an actual reported call and quote, unlike an untested expectation that a brand provider would be slower. Neither quote nor availability was independently verified.",
+      "No exact prices, like-for-like scope or size of the difference are supplied. Do not generalise that UC is always cheaper or faster.",
+      "The respondent explicitly links earlier experience to trust, but price and timing also contributed. This is not a causal retention experiment or evidence that a new AI feature was needed.",
+      "Service ratings and platform selection are not the same as choosing a particular professional. No technician identity or contact information was collected."
+    ]
+  },
+  "otherHouseholdNeeds": [
+    {
+      "id": "P3_OTHER01",
+      "need": "Stiff, jamming bedroom door lock",
+      "when": "Reported among tasks after September pest control; exact date unknown",
+      "action": "Applied a lubricant themselves",
+      "outcome": "Respondent says it is fine now",
+      "interpretationLimit": "Reported self-management, not endorsed repair guidance or evidence of an unmet paid-service need."
+    },
+    {
+      "id": "P3_OTHER02",
+      "need": "Inverter battery maintenance",
+      "when": "Reported among tasks after September pest control; exact date unknown",
+      "action": "Reports topping up distilled water after watching a YouTube video",
+      "outcome": "Self-reported task performed; no separate performance or safety outcome described",
+      "interpretationLimit": "Retrospective reported behaviour, not endorsed battery-maintenance instructions. Battery type, suitability of the action and electrical/chemical safety have not been assessed."
+    },
+    {
+      "id": "P3_OTHER03",
+      "need": "Damp bedroom-wall patch with bubbling and peeling paint",
+      "when": "Attributed by respondent to monsoon seepage; still outstanding at interview",
+      "customerInterpretation": "Believes proper waterproofing is needed",
+      "specificEpisode": "About two weeks earlier, noticed paint flaking onto the bed",
+      "actionsTaken": ["Photographed the wall and sent images to the landlord through WhatsApp", "Briefly checked whether UC offered waterproofing", "Stopped pursuing UC after landlord said he would arrange his own painter"],
+      "landlordReplyAsRecalled": "Would send his own painter after winter, once the wall is fully dry",
+      "responsibilityBelief": "Respondent rents and considers seepage the landlord's responsibility",
+      "outcome": "Waiting for the landlord's arrangement; no remedial work completed",
+      "privacy": "The photographs and WhatsApp exchange were described, not requested, received or stored. No landlord name, contact information or address collected.",
+      "interpretationLimit": "Moisture source, appropriate remedy and safety of waiting are unverified; the landlord's proposed timing is not expert guidance endorsed by this research. Legal/contractual responsibility is not established. The outcome of the brief UC availability check is unknown. Waiting for a property decision-maker is not equivalent to forgetting or a demonstrated customer-controlled booking opportunity."
+    }
+  ],
+  "householdContext": {
+    "tenure": "Rented home, explicitly stated",
+    "dwellingType": "2BHK flat, as volunteered by respondent",
+    "serviceCity": "Bengaluru",
+    "locationConsistency": "Respondent reports all UC services at the same rented home",
+    "locationPrivacy": "Volunteered neighbourhood not retained; no address or contact details recorded",
+    "decisionBoundary": "Respondent considers building seepage a landlord responsibility and is waiting for the landlord's chosen provider; this is a reported arrangement, not legal advice"
+  },
+  "closingReflections": {
+    "decisionAuthorityRule": "Respondent first considers whether a job belongs to them or the landlord: self-arranges smaller tasks such as pest control/chimney cleaning; leaves seepage and concealed plumbing to the landlord even if slower",
+    "informationPreference": "Wants to know preparation and aftercare responsibilities before committing",
+    "followUpCounterfactual": "Says upfront cabinet-preparation information and simpler warranty instructions would have made a follow-up more appealing than self-treatment",
+    "interpretationLimits": [
+      "This is the respondent's responsibility rule, not legal or tenancy-contract advice. A customer-facing tool cannot override landlord decision rights.",
+      "The respondent says they first learned the preparation requirement on arrival, but acknowledges they may have missed app instructions. Late awareness is reported; actual absence from the app remains unverified.",
+      "Predicted willingness to book a follow-up is hypothetical. The previously stated small residual problem, preparation workload, presence constraints and perceived simpler alternative still apply.",
+      "Warranty follow-ups are excluded from the target repeat-booking numerator. Better warranty use may provide user value but is not itself a direct increase in qualifying 90-day repeats."
+    ]
+  },
+  "firstDiscovery": {
+    "awarenessSources": ["An outdoor hoarding advertising at-home AC servicing", "Possibly a promotional phone message around the same time"],
+    "activationContext": "AC needed servicing; respondent had been dreading calling unfamiliar shops",
+    "reportedAction": "Downloaded the app that evening and tried it",
+    "firstServiceContext": "AC servicing",
+    "interpretationLimits": [
+      "The promotional message is recalled uncertainly; no offer amount, discount redemption or causal promotional effect is established.",
+      "Avoiding calls to unfamiliar shops is an anticipated sourcing burden, not evidence that those shops were contacted or performed badly.",
+      "The first-use AC episode is not necessarily the more recent June servicing already recorded; do not merge them or assign an exact first-booking date."
+    ]
+  },
+  "followUpTestingConsent": {
+    "status": "Willing",
+    "preferredTiming": "Saturday mornings; at the office on weekdays",
+    "candidateRealTasks": ["Damp-wall issue if landlord continues delaying", "Remaining cockroach concern as an alternative"],
+    "scheduledAt": null,
+    "testCompleted": false,
+    "contactDetailsCollected": false,
+    "scopeCaveats": [
+      "No test has been scheduled or conducted. A candidate task is not evidence of prototype use or benefit.",
+      "The damp issue involves an unverified cause and landlord decision-making. Do not promise a diagnosis, legal responsibility determination, verified waterproofing availability or authority to commission work.",
+      "The residual pest concern may be a warranty follow-up, which is excluded from the target repeat numerator. Do not suggest unverified pesticide instructions or unnecessary new paid treatment."
+    ]
+  },
+  "researcherSynthesis": {
+    "author": "AI assistant interpreting the relayed interview; not independent verification",
+    "sampleSize": "One respondent; no prevalence or causal claims",
+    "returnAccount": "For a distinct chimney need, the respondent reports comparing an actual brand-service quote and availability with UC. Earlier availability, recalled lower cost, service ratings and some trust from the prior pest visit contributed to the UC choice.",
+    "preparationFinding": "The respondent says they learned about emptying cabinets only when the technician arrived and spent about half an hour unpacking, with longer restoration afterward. This is late awareness and experienced household effort; app omission is unverified.",
+    "followUpFinding": "For a small recurrence, anticipated repeat preparation, being home and uncertainty about claim steps outweighed perceived benefit. The respondent self-treated instead. A warranty visit would not be a qualifying repeat.",
+    "decisionAuthorityFinding": "The damp-wall job is awaiting a landlord-chosen provider, not simply forgotten. It may be outside the respondent's direct commissioning authority; legal responsibility is not established.",
+    "challengeToCurrentPrototype": "The account does not establish a need for general diagnosis or service-category selection. Preparation expectations, appointment effort and responsibility boundaries are more directly evidenced, but their effect on a first qualifying repeat requires other participants.",
+    "metricCaution": "P3 already returned within 90 days of the September anchor. Neither an excluded warranty visit nor a later landlord-controlled task can be counted as a new lift in that anchor's binary outcome.",
+    "nextResearchNeed": "The three completed interviews so far are all self-reported returners. Recruit mature non-returners rather than drawing a return-versus-non-return conclusion from these accounts alone."
+  },
+  "referenceCandidate": {
+    "service": "Kitchen cockroach pest control",
+    "month": "2026-09",
+    "isFirstCompletedCoreBookingInMonth": "Yes; respondent says pest control was their first and only September UC service",
+    "subsequentReportedService": "Kitchen chimney cleaning in mid-November",
+    "intervalAssessment": "Reported seven-to-eight-week interval is within 90 days; a qualifying return may be observed before the full window ends.",
+    "classificationBlockers": "None for the September-anchor interview grouping based on self-report. Exact dates and transaction history remain unverified; attached warranty coverage was not a claimed warranty visit.",
+    "cohortCaveat": "This September reference differs from the October and November references used in the other interviews. These purposively sampled interview groups are not one measured monthly company cohort."
+  }
+}

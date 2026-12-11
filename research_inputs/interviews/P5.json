@@ -1,0 +1,363 @@
+{
+  "respondentId": "P5",
+  "recordStartedOn": "2026-12-11",
+  "interviewStatus": "Completed through user-relayed responses",
+  "interviewCompletedOn": "2026-12-11",
+  "source": "Responses relayed by the user from an interview; no recording or documents collected.",
+  "consent": {
+    "anonymousNotes": true,
+    "anonymousQuotesInAssignment": true,
+    "reportedAnswer": "yes",
+    "reportedOn": "2026-12-11"
+  },
+  "eligibility": "Self-reported new paid carpenter service in August 2026, with no refund, falls within the preceding six months and has more than 90 days of observation by 11 December.",
+  "repeatGroup": "No repeat within 90 days (self-reported): original paid carpenter visit was the only completed August UC service, with no later completed service reported. The free corrective revisit was cancelled and is excluded. Full observation window has elapsed; transaction history is not independently verified.",
+  "totalCompletedUcBookings": {
+    "estimate": 4,
+    "approximate": true,
+    "reportedPeriod": "Lifetime use spread over about three years",
+    "uncertainty": "Respondent says maybe four and recalls four service episodes; retain as an estimate rather than a verified transaction count."
+  },
+  "answers": [
+    {
+      "questionNumber": 2,
+      "question": "What was the most recent service you had completed through Urban Company, and roughly which month and year was it?",
+      "reportedAnswer": "It was a carpenter visit, to assemble a bed and a study table I'd bought online. That was in August 2026, right after I moved into a new place. I haven't used Urban Company since.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 3,
+      "question": "Was the carpenter visit a new service, or did it involve a redo, warranty claim, or refund?",
+      "reportedAnswer": "t was a new paid service. There was a small issue afterwards, though. One of the study table drawers wasn't aligned properly and kept getting stuck, so I raised a complaint in the app a few days later. They offered a free revisit, but the slots didn't suit me and I ended up cancelling it. I didn't get any refund.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 4,
+      "question": "Was the carpenter visit your first completed UC service in August, or had another service been completed earlier that month?",
+      "reportedAnswer": "It was the only one in August. For the move itself I used a packers-and-movers company my office suggested, not Urban Company. Before the carpenter, my last Urban Company booking was quite a while back, a bathroom cleaning at my old flat in early 2025.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 5,
+      "question": "Roughly how many services have you had completed through Urban Company since you first started using it?",
+      "reportedAnswer": "Maybe four, spread over about three years. There was a kitchen cleaning and a bathroom cleaning at my old flat, a fan installation once, and then the carpenter visit in August. I only use it every now and then, when a specific job comes up.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 6,
+      "question": "How did you first hear about Urban Company?",
+      "reportedAnswer": "Through a Google search, actually. I'd just moved to Bengaluru and wanted my kitchen cleaned, so I searched \"kitchen deep cleaning near me\". Urban Company showed up at the top with lots of reviews, so I clicked through, installed the app and booked from there.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 7,
+      "question": "Can you walk me through how you arranged the assembly of the bed and study table?",
+      "reportedAnswer": "I'd ordered both online, and they arrived in big flat boxes a couple of days after I moved in. The seller offered free assembly, but when I tried to book it, the earliest date was about a week away, and I was sleeping on a mattress on the floor.\n\nSo I opened Urban Company and found the furniture assembly service under carpenters. I chose \"bed assembly\" and \"table assembly\" separately, and the price added up to around ₹1,000. I booked a slot for the next afternoon and noted in the instructions that the bed was a queen-size with a storage box.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 8,
+      "question": "What were you expecting from that carpenter visit?",
+      "reportedAnswer": "I expected both pieces to be fully assembled in one visit, sturdy and properly aligned, so I could start using them that night. I assumed the carpenter would bring his own drill and tools, since I only had a small screwdriver set.\n\nI also hoped he'd take the cardboard and packaging away, or at least flatten it, because my new flat was already full of boxes from the move.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 9,
+      "question": "How did the actual visit compare with those expectations?",
+      "reportedAnswer": "Half of it went well. The carpenter came on time with a drill and all his tools, and the bed was done properly in about an hour. It's solid and the storage box opens smoothly.\n\nThe study table felt rushed. He said he had another booking after mine and finished it in around 20 minutes, and that's the one with the drawer that keeps getting stuck. He also left all the cardboard and plastic behind, saying packaging removal wasn't part of the service. So I spent the evening flattening boxes and wrestling with that drawer.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 10,
+      "question": "Can you walk me through what happened when you tried to get the drawer fixed through UC?",
+      "reportedAnswer": "About three or four days after the visit, I went into my bookings in the app, opened the carpenter booking and tapped on the help option. I picked something like \"issue with service quality,\" wrote that the drawer was misaligned and getting stuck, and attached a short video of it.\n\nThe next day I got a message saying they could arrange a free revisit. But the slots offered were only on weekday mornings in the following week, when I'm in the office. I couldn't find a way to request an evening or weekend slot, so I cancelled the revisit and decided to deal with it myself.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 11,
+      "question": "What happened with the drawer after you cancelled the revisit?",
+      "reportedAnswer": "I tried fixing it myself one weekend. I pulled the drawer out, looked at the assembly manual and noticed one of the side rails was screwed in slightly crooked. I loosened it with my screwdriver set and tightened it again.\n\nIt's better now, but not perfect. It still catches a little near the end, so I just push it a bit harder. I've gotten used to it, and it's not worth booking someone again for that.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 12,
+      "question": "In the three months after the August assembly, what other household jobs needed attention?",
+      "reportedAnswer": "Quite a few, since the flat was new to me. I needed curtain rods and a TV mount put up, which meant drilling into the walls. The building's handyman did both in one go for a fixed price.\n\nIn October the bathroom flush started running constantly, and the landlord sent his plumber because it was an existing fitting. The thing I still haven't done is put mosquito mesh on the bedroom windows. The mosquitoes get really bad in the evenings, so for now I just use a liquid repellent.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 13,
+      "question": "How did you decide to use the building's handyman for the curtain rods and TV mount?",
+      "reportedAnswer": "Mostly because of timing. After the drawer revisit only offered weekday mornings, I wanted someone who could come when I was actually home. The handyman lives in the building, so I just asked him at the gate and he came on a Sunday evening.\n\nI did check Urban Company first. Curtain rods and the TV mount were listed as separate services, each with its own charge, and I'd have had to buy the screws and wall plugs myself. He did both jobs in one visit for one price and brought everything he needed, so it was an easy choice.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 14,
+      "question": "What information did you see about screws and wall plugs when you checked UC?",
+      "reportedAnswer": "I don't remember the exact wording, but in the curtain rod service there was a line under \"what's excluded\" or a note saying hardware and materials weren't included. I think it said something like the customer has to provide the rods, brackets and screws.\n\nFor the TV mount it mentioned that the wall bracket had to be provided by me, and I wasn't sure if that included the wall plugs too. I didn't ask support to clarify. It just felt like more things to buy and figure out, so I closed the app.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 15,
+      "question": "The last time you thought about getting mosquito mesh installed, what did you do next?",
+      "reportedAnswer": "That was last week, after a bad night when I kept waking up with bites. In the morning I measured the bedroom windows with a tape and searched online for mesh options. I found DIY velcro mesh kits on a shopping site, and also a few local vendors on Google who do custom sliding mesh.\n\nI called one vendor, and he said he'd need to come and measure first and then give a quote, with installation taking another week. I added a DIY kit to my cart while deciding, and it's still sitting there.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 16,
+      "question": "What has kept you from going ahead with either the DIY kit or the local vendor?",
+      "reportedAnswer": "With the DIY kit, I'm not sure it'll stick properly on my window frames, and I've read reviews saying the velcro peels off after a few weeks. I don't want to waste money on something that won't last, especially after the drawer experience taught me I'm not great at fixing things myself.\n\nWith the vendor, it's the two visits and not knowing the price until he measures. It's a rented flat too, so I'm hesitant to spend a lot on custom mesh I can't take with me. Since the repellent works okay for now, it keeps getting pushed back.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 17,
+      "question": "Which city was the August carpenter visit carried out in?",
+      "reportedAnswer": "Bengaluru. In August I moved to a rented 1BHK in [neighbourhood omitted], closer to my office, and the carpenter visit was there.",
+      "reportedOn": "2026-12-11",
+      "redactionNote": "Volunteered neighbourhood omitted. This is a redacted transcript, not an unaltered verbatim quote; no address or workplace identity recorded."
+    },
+    {
+      "questionNumber": 18,
+      "question": "Is there anything important about how you choose or book home services that we haven't covered?",
+      "reportedAnswer": "For me, it's what happens after the visit. Booking the first time was easy, but when something went wrong, fixing it was much harder. If the revisit had come with an evening or weekend slot, I'd probably have stayed with Urban Company for the other jobs too.\n\nThe other thing is materials. I live alone and work full-time, so I don't want to buy screws, brackets or rods separately and figure out what fits. I'd happily pay a bit more if one booking covered the parts and the work, the way the building handyman does.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 19,
+      "question": "Would you be willing to try a short home-services prototype later, using a real household task?",
+      "reportedAnswer": "Yes, I'd be up for it. The mosquito mesh would be a perfect real task, since I genuinely need to get it done. Just keep it short, and schedule it for a weekend or after 7 in the evening, since that's when I'm home.",
+      "reportedOn": "2026-12-11"
+    }
+  ],
+  "reportedBookings": [
+    {
+      "service": "Carpenter visit to assemble a bed and study table",
+      "completion": "Self-reported completed",
+      "when": "August 2026, soon after moving",
+      "datePrecision": "Month and year supplied; exact day unknown",
+      "trigger": "Assembly of furniture purchased online after a move",
+      "redoWarrantyRefundStatus": "Original visit was a new paid service; respondent explicitly reports no refund",
+      "subsequentUcUse": "No later completed service reported. Respondent did use the app to complain and arrange a free corrective revisit, which was then cancelled.",
+      "interpretationLimit": "Two furniture items in one visit are not two bookings. App contact and a cancelled corrective visit are not qualifying completed repeats. Original statement of no subsequent UC use must not be interpreted as no app activity. Overall service satisfaction and any relationship to the furniture seller are not yet established."
+    },
+    {
+      "service": "Bathroom cleaning at former flat",
+      "completion": "Included by respondent in the completed-service count",
+      "when": "Early 2025",
+      "datePrecision": "Approximate part of year; exact month/day unknown",
+      "redoWarrantyRefundStatus": "Unknown",
+      "interpretationLimit": "Earlier platform-use history, not the selected recent anchor. Location of the former flat is not established."
+    },
+    {
+      "service": "Kitchen cleaning at former flat",
+      "completion": "Included by respondent in the completed-service count",
+      "when": "Within the approximate three-year history; exact date not supplied",
+      "firstUseContext": "Identified as the first UC booking, after moving to Bengaluru",
+      "datePrecision": "Unknown",
+      "redoWarrantyRefundStatus": "Unknown"
+    },
+    {
+      "service": "Fan installation",
+      "completion": "One completed service recalled",
+      "when": "Before the August carpenter visit; exact date and location not supplied",
+      "datePrecision": "Unknown",
+      "redoWarrantyRefundStatus": "Unknown"
+    }
+  ],
+  "reportedUsePattern": {
+    "statement": "Uses UC every now and then when a specific job comes up",
+    "interpretationLimit": "A general self-description, not evidence that there were no subsequent household needs or that UC was considered for every need."
+  },
+  "moveRelatedAlternative": {
+    "service": "Packers and movers",
+    "providerSource": "Company suggested through the respondent's office",
+    "providerPlatform": "Explicitly not Urban Company",
+    "timing": "For the move associated with the new home; precise date and relation to anchor completion unknown",
+    "interpretationLimit": "Do not count this as a UC booking or automatically as a post-anchor missed repeat opportunity. No employer or provider identity/contact details collected."
+  },
+  "correctiveFollowUp": {
+    "reportedIssue": "A study-table drawer was misaligned and kept sticking after assembly",
+    "action": "Raised a complaint in the app a few days after the original service",
+    "claimSequence": ["About three or four days after service, opened the carpenter entry in bookings", "Opened help and selected an option recalled as issue with service quality", "Described the drawer problem and attached a short video", "Received an offer of a free revisit the next day"],
+    "responseAsRecalled": "UC offered a free revisit in a message the next day",
+    "offeredTiming": "Weekday mornings in the following week",
+    "customerConstraint": "At the office during those times",
+    "alternativeSlotAttempt": "Could not find a way to request an evening or weekend slot; no separate support request or response about alternative timing is reported",
+    "outcome": "Cancelled the revisit because available slots did not suit the respondent; no refund received",
+    "completion": "No corrective visit completed, according to this account",
+    "schedulingPrecision": "The respondent describes cancelling a revisit, but no accepted appointment date is specified. Do not invent a booked slot or distinguish request cancellation from appointment cancellation beyond the supplied account.",
+    "privacy": "Video upload and app messages were described but not requested, received or stored. No screenshots or personal documents collected.",
+    "subsequentCustomerAction": {
+      "when": "A weekend after cancellation; precise date unknown",
+      "informationUsed": "Furniture assembly manual",
+      "customerAssessment": "One side rail appeared screwed in crookedly",
+      "actionAsReported": "Adjusted the rail with their screwdriver set",
+      "outcome": "Improved but still catches near the end; respondent has adapted to it",
+      "decisionAboutFurtherHelp": "Does not consider another booking worthwhile for the remaining problem",
+      "interpretationLimit": "This is reported self-repair and adaptation, not endorsed repair instructions, a recommendation to force the drawer or an independent safety/causation assessment. Tolerating a residual issue is not the same as complete resolution."
+    },
+    "metricTreatment": "Exclude from the qualifying repeat numerator: the revisit was cancelled and concerned correction of the same job. The original paid service remains a distinct completed anchor candidate.",
+    "interpretationLimit": "This is an actual reported claim and unsuitable offered slots, unlike hypothetical uncertainty about how to claim. The inability to find an alternate-slot option does not establish that none existed. Company support reportedly responded the next day; do not describe it as no response. The drawer improved through reported self-adjustment but remains imperfect. Effects on later new-service choices still need evidence. A customer-side feature cannot manufacture appointment capacity."
+  },
+  "otherHouseholdNeeds": [
+    {
+      "id": "P5_OTHER01",
+      "need": "Install curtain rods and a TV mount",
+      "when": "Supplied as a task in the three months after the August assembly; exact date not stated",
+      "provider": "Building handyman",
+      "choiceSequence": ["Checked the UC listings for curtain rods and TV mounting", "Asked the handyman who lives in the building", "Arranged a Sunday-evening visit"],
+      "ucConsideration": "Explicitly checked UC before choosing the handyman",
+      "ucOfferAsRecalled": "Separate service charges for curtain rods and TV mounting; respondent believed screws and wall plugs would need to be purchased by the customer",
+      "materialInformationAsRecalled": {
+        "curtainRodListing": "Recalls an exclusion/note about hardware or materials, possibly requiring customer-provided rods, brackets and screws; exact wording not remembered",
+        "tvMountListing": "Recalls customer-provided wall bracket",
+        "uncertainDetail": "Was not sure whether wall plugs were included or also customer-supplied",
+        "clarificationAttempt": "Did not ask support",
+        "reaction": "Felt there were more things to buy and work out, then closed the app",
+        "evidenceLimit": "Preserve uncertain recollection as uncertain. Do not quote this as verified UC policy, assert all mounting hardware was excluded, or assume which items the customer already owned. No hardware-selection or drilling advice is being provided."
+      },
+      "statedChoiceReasons": ["A time when the respondent could be home", "Previous corrective revisit had only offered weekday mornings", "Both jobs together for one quoted price", "Handyman brought needed supplies"],
+      "priorityAsStated": "Mostly timing",
+      "outcome": "Reports both jobs completed together for a fixed price",
+      "interpretationLimit": "Quoted amounts, comparable scope and listing wording are unverified. Some customer-supplied material information was recalled, while wall-plug coverage was explicitly uncertain. Separate UC charges do not establish that two visits would be required. Unsuited warranty slots do not prove that new-service UC slots were unsuitable; no actual new-job slot comparison was reported. The handyman's skill/safety is unverified. No provider identity, residence details or drilling instructions collected."
+    },
+    {
+      "id": "P5_OTHER02",
+      "need": "Bathroom flush running continuously",
+      "when": "October 2026; exact date unknown",
+      "provider": "Plumber sent by landlord",
+      "decisionContext": "Respondent says landlord arranged it because it was an existing fitting",
+      "outcome": "Professional attendance reported; final repair result not separately described",
+      "interpretationLimit": "This is a reported landlord arrangement, not a legal determination of responsibility or evidence that the respondent rejected UC. Exact dates are needed for precise 90-day boundary calculations."
+    },
+    {
+      "id": "P5_OTHER03",
+      "need": "Mosquito mesh for bedroom windows",
+      "when": "Still outstanding at interview; onset/date of consideration unknown",
+      "recentDecisionEpisode": {
+        "when": "Last week, relative to the 11 December interview; no exact date supplied",
+        "trigger": "Reported disturbed sleep and waking with bites; no medical cause assessed",
+        "actions": ["Measured bedroom windows", "Searched online for mesh options", "Found DIY hook-and-loop mesh kits on an unspecified shopping site", "Found local custom-sliding-mesh vendors through Google", "Called one vendor", "Added a DIY kit to an online cart without completing the purchase"],
+        "vendorResponseAsRecalled": "Would need to measure first, then quote, with installation another week later",
+        "currentStatus": "Still deciding; kit remains in cart and no installation reported",
+        "statedBarriers": {
+          "diy": ["Uncertain fit/adhesion on the window frames", "Reviews described peeling after a few weeks", "Concern about wasting money", "Reduced confidence in own repair skills after the drawer experience"],
+          "vendor": ["Expected two visits", "Price only after measurement", "Reluctance to invest in custom mesh perceived as non-portable in a rented flat"],
+          "interimAlternative": "Repellent feels adequate for now, making further postponement acceptable"
+        },
+        "evidenceLimits": [
+          "This is a multi-factor deferral, not a demonstrated information-only or reminder problem. Fit, durability, effort, uncertainty and rental investment considerations all appear in the account.",
+          "Review claims, actual product adhesion, skill level, portability and repellent protection are unverified. Do not turn the account into a technical product recommendation or a conclusion that a particular method is unsafe or ineffective.",
+          "No quote amount, visit fee, actual product suitability or UC service availability has been established. No dimensions, vendor contact details, images or personal documents collected.",
+          "This recent episode appears later than the August anchor's first 90 days. Original need onset and precise dates remain unknown; do not use this current cart as proof of a missed within-window UC repeat."
+        ]
+      },
+      "currentResponse": "Uses a liquid repellent while mesh remains uninstalled",
+      "outcome": "Desired installation not completed",
+      "interpretationLimit": "Local-vendor and DIY options were explored, but no UC search or consideration is reported for this task. Multiple stated barriers and an acceptable interim option explain postponement without proving that a new paid service is necessary. Repellent use, measuring and possible DIY installation are reported behaviours, not endorsed exposure or installation guidance."
+    }
+  ],
+  "householdContext": {
+    "moveContext": "Moved into a new place around August 2026",
+    "dwellingType": "1BHK flat, as volunteered by respondent",
+    "tenure": "Rented flat, explicitly stated",
+    "householdType": "Lives alone, explicitly stated",
+    "workContext": "Works full-time; earlier described being in the office during offered weekday-morning revisit slots",
+    "serviceCity": "Bengaluru",
+    "moveReasonAsReported": "Closer to the office",
+    "locationPrivacy": "Volunteered neighbourhood not retained; no address, employer identity or contact details recorded"
+  },
+  "assemblyJourney": {
+    "trigger": "Bed and study table arrived flat-packed shortly after the move; respondent was sleeping on a mattress on the floor",
+    "alternativeConsidered": "Free assembly offered by the furniture seller",
+    "alternativeAttempt": "Tried to arrange seller assembly; recalls earliest available date about a week away",
+    "ucSequence": ["Opened UC", "Found furniture assembly under carpenters", "Selected bed assembly and table assembly", "Saw combined price of about INR 1,000", "Booked a slot for the next afternoon", "Added a note that the bed was queen-size with storage"],
+    "recalledPrice": { "currency": "INR", "estimate": 1000, "approximate": true, "scopeAsReported": "Combined bed and table assembly" },
+    "preServiceExpectations": [
+      "Complete assembly of both pieces in one visit",
+      "Sturdy construction and proper alignment",
+      "Furniture usable that night",
+      "Carpenter brings drill and tools beyond the respondent's small screwdriver set",
+      "Hoped packaging would be removed or at least flattened, given existing moving boxes"
+    ],
+    "expectationCaveat": "The packaging request was expressed as a hope, not a verified package inclusion or a promise from the provider. Tools, finish standards and readiness expectations are the respondent's account, not independently checked service terms.",
+    "reportedServiceOutcome": {
+      "arrivalAndTools": "On time with a drill and tools",
+      "bed": "Assembled in about an hour; respondent reports solid construction and smooth storage-box movement",
+      "table": "Assembled in around 20 minutes; respondent felt this was rushed and reports a sticking drawer",
+      "professionalStatement": "Carpenter reportedly said another booking followed this one",
+      "packaging": "Cardboard and plastic left behind; carpenter reportedly said removal was not included",
+      "customerWorkAfterVisit": "Spent the evening flattening boxes and trying to deal with the drawer",
+      "overallAssessment": "Half of it went well",
+      "interpretationLimits": [
+        "A perceived rushed table assembly and a reported drawer issue do not independently establish the defect's technical cause or exclude a furniture-manufacturing issue.",
+        "Another booking was mentioned, but actual professional workload and its causal role are unverified. Changing professional scheduling/management is outside the allowed solution levers.",
+        "The respondent hoped for packaging removal; the carpenter said it was not included. Listing scope and prior disclosure are unverified, so do not describe this as a confirmed broken promise.",
+        "The bed outcome was positive and the table outcome problematic; do not flatten this into an entirely failed or entirely satisfactory visit."
+      ]
+    },
+    "interpretationLimits": [
+      "Reported seller availability came from an attempted booking, not merely an assumption, but the offer and dates have not been independently verified.",
+      "The respondent chose a paid option despite a free alternative, in the context of an earlier slot and immediate need. Do not assume lowest monetary price always drove the choice.",
+      "Two service selections were described within one visit and combined price. Internal transaction IDs are unverified; do not automatically count the two items as a qualifying repeat.",
+      "The account reports finding matching service options and adding a job detail in the app. No category-selection difficulty is established by this episode."
+    ]
+  },
+  "closingReflections": {
+    "experienceContrast": "Describes initial booking as easy but correcting a problem as much harder",
+    "revisitCounterfactual": "Says an evening/weekend corrective slot might have kept later jobs with UC",
+    "coordinationPreference": "Does not want to separately source hardware and determine compatibility while living alone and working full-time",
+    "statedWillingnessToPay": "Would be willing to pay somewhat more for parts and work together; no amount supplied",
+    "referenceAlternative": "Building handyman who brought supplies and handled both installation jobs",
+    "interpretationLimits": [
+      "The counterfactual is not observed retention uplift or proof that slot availability alone determined later choices. A completed warranty correction would itself remain excluded from the primary metric.",
+      "Willingness to pay is a statement, not a price experiment or verified purchase at a premium. Do not invent a willingness-to-pay amount.",
+      "Materials-plus-work is a desired outcome, not verified existing UC scope. A customer-side prototype cannot promise bundled supplies, new pricing or additional professional availability without actual support.",
+      "The evidence suggests coordination effort and recovery fit matter to this respondent; it does not establish that a generic chatbot or diagnostic assistant would solve those constraints."
+    ]
+  },
+  "firstDiscovery": {
+    "channel": "Google search",
+    "queryAsRecalled": "kitchen deep cleaning near me",
+    "context": "Had moved to Bengaluru and wanted kitchen cleaning",
+    "selectionCues": "UC appeared near the top with many reviews, according to the respondent",
+    "reportedAction": "Clicked through, installed the app and booked kitchen cleaning",
+    "interpretationLimits": [
+      "Organic versus paid search placement is unknown. Do not claim verified search ranking or advertising attribution.",
+      "Many reviews is the respondent's recollection, not a verified count or quality measure.",
+      "Bengaluru is established for the first-use move; the city of the August 2026 anchor has not yet been separately confirmed."
+    ]
+  },
+  "followUpTestingConsent": {
+    "status": "Willing, subject to a short session",
+    "preferredTiming": "Weekends or evenings after 7, when home",
+    "candidateRealTask": "Unresolved mosquito-mesh decision",
+    "scheduledAt": null,
+    "testCompleted": false,
+    "contactDetailsCollected": false,
+    "scopeCaveats": [
+      "No test has been scheduled or conducted. The participant's interest is not evidence that the prototype meets the task.",
+      "Do not promise verified UC mesh availability, a product's fit/durability, an accurate installation quote or a combined materials-and-labour offering. The current prototype cannot verify these.",
+      "Testing must not involve procuring materials, booking/contacting providers on the participant's behalf, requesting personal documents or directing physical installation work."
+    ]
+  },
+  "researcherSynthesis": {
+    "author": "AI assistant interpreting the relayed interview; not independent verification",
+    "sampleSize": "One respondent; no prevalence or causal claims",
+    "nonReturnAccount": "The August assembly is a mature self-reported non-return anchor. Subsequent curtain-rod/TV-mount work was given to a building handyman after an actual UC check. The respondent links this choice mainly to fitting home availability, with material coordination also important.",
+    "serviceOutcomeDistinction": "Bed assembly was satisfactory; table drawer remained imperfect. The platform responded to the actual complaint with a free revisit, but offered times did not fit the respondent's office schedule. The corrective request was cancelled and would not count as a qualifying repeat even if completed.",
+    "customerWorkFinding": "The respondent describes wanting to outsource coordination as well as execution: hardware selection/procurement and arranging an additional attendance are material burdens while living alone and working full-time.",
+    "comparisonLimits": "Separate UC line-item fees do not prove separate visits, listing material requirements are partly uncertain, and ordinary new-job UC slot availability was not explicitly checked. A local price premium or like-for-like saving was not demonstrated.",
+    "laterTaskFinding": "The current mesh decision is deferred because of perceived DIY fit/durability risks, limited self-confidence, a two-visit quote process and rental investment considerations. This recent episode appears outside the August anchor's first 90 days and cannot by itself explain the measured non-return period.",
+    "challengeToCurrentPrototype": "The respondent found matching furniture and installation categories. The evidenced needs concern service scope, materials, recovery timing and coordination, not simply naming a household problem or receiving generic diagnosis.",
+    "nextResearchNeed": "A satisfied mature non-returner is still especially valuable: the two completed non-return accounts so far include negative or mixed prior experiences. Do not generalise that poor experience is the only reason people do not return."
+  },
+  "referenceCandidate": {
+    "service": "Carpentry / furniture assembly",
+    "month": "2026-08",
+    "isFirstCompletedCoreBookingInMonth": "Yes; respondent says it was the only August UC service",
+    "windowAssessment": "Any August completion has a full 90-day observation window by 11 December 2026 and is within the preceding six months; no exact day assigned.",
+    "classificationBlockers": "None for interview grouping based on the supplied history. Exact dates and transactions are unverified; do not treat the purposive sample as a measured company retention cohort.",
+    "cohortCaveat": "Interview references span different months and purposively selected users; their group counts are not a measured company retention rate."
+  }
+}

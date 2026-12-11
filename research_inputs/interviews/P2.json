@@ -1,0 +1,414 @@
+{
+  "respondentId": "P2",
+  "recordStartedOn": "2026-12-11",
+  "interviewStatus": "Completed through user-relayed responses",
+  "interviewCompletedOn": "2026-12-11",
+  "source": "Responses relayed by the user from an interview; no recording or documents collected.",
+  "consent": {
+    "anonymousNotes": true,
+    "anonymousQuotesInAssignment": true,
+    "reportedAnswer": "yes",
+    "reportedOn": "2026-12-11"
+  },
+  "eligibility": "Self-reported completed sofa cleaning about two weeks before the interview meets the recent-core-service screening condition.",
+  "repeatGroup": "Returned within 90 days (self-reported): first and only completed October UC service was the paid purifier visit, followed by a new paid sofa cleaning in late November. Neither visit involved a redo, warranty claim or refund, according to the respondent. Not independently verified transaction data.",
+  "totalCompletedUcBookings": {
+    "lowerEstimate": 4,
+    "upperEstimate": 5,
+    "approximate": true,
+    "reportedPeriod": "Lifetime use, beginning about a year before the interview",
+    "uncertainty": "Respondent recalls four service types and may be forgetting one additional small job; do not invent a fifth booking."
+  },
+  "answers": [
+    {
+      "questionNumber": 2,
+      "question": "What was the most recent service you had completed through Urban Company, and roughly when was it?",
+      "reportedAnswer": "The most recent one was a sofa cleaning, about two weeks ago, in the last week of November. I'd also had my water purifier serviced through them a month or two before that.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 3,
+      "question": "Roughly how many services have you had completed through Urban Company since you first started using it?",
+      "reportedAnswer": "Around four or five, I think. I started about a year ago with a kitchen deep clean after we moved into our new flat. Since then I've done a salon service at home once, the water purifier service, and the sofa cleaning. I might be forgetting one small thing, but it's roughly that.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 4,
+      "question": "Approximately which month and year was the water purifier service completed?",
+      "reportedAnswer": "I think it was October 2026, probably the first half of the month. The water had started tasting a little off, so I got the purifier serviced.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 5,
+      "question": "Were the purifier service and sofa cleaning both new paid jobs, or did either involve a redo, warranty claim, or refund?",
+      "reportedAnswer": "Both were new paid jobs. The purifier service was a normal paid visit, and I paid for the sofa cleaning the same way. I didn't need a redo, a warranty claim or a refund for either one.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 6,
+      "question": "Was the purifier service your first completed UC service in October, or had another service been completed earlier that month?",
+      "reportedAnswer": "The purifier service was my first one in October, and it was the only one that month. My home salon booking was a couple of months earlier, around August, and the next one after the purifier was the sofa cleaning in November.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 7,
+      "question": "How did you first hear about Urban Company?",
+      "reportedAnswer": "When we moved into the new flat, my colleague at work told me to use Urban Company for the first cleaning, since it would be hard to find a reliable agency in a new area. I'd seen their ads on Instagram before that, but I only downloaded the app because of her.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 8,
+      "question": "Can you walk me through what happened from noticing the water tasted different to booking the purifier service?",
+      "reportedAnswer": "I first noticed it on a weekday morning. The water had a slight smell and the taste was a bit flat. I checked the purifier and saw that the filter indicator was blinking, and I realised I hadn't changed the filters since we moved in, so it had been about a year.\n\nI thought of calling the company that sold it, but I had to look for the number and expected a long wait. So I opened the Urban Company app, searched \"water purifier service,\" and chose the standard service for my brand. I picked a slot for that Saturday and paid. It took five minutes or so.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 9,
+      "question": "What were you expecting from that purifier service?",
+      "reportedAnswer": "I mostly wanted the water to taste normal again and the blinking light to go away. I expected the technician to replace the filters, clean the unit, and tell me how often I should do this. I also wanted him to come with the right parts, so I wouldn't have to buy anything separately and wait for a second visit.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 10,
+      "question": "How did the actual visit compare with those expectations?",
+      "reportedAnswer": "It went pretty well. The technician arrived within the slot, replaced the filters and cleaned the tank, and told me to service it about every six months. The water tasted normal again by the next day and the light stopped blinking.\n\nThe only thing that annoyed me was that one of the filters was an extra charge on top of the service price. I'd assumed the parts were included, but it wasn't a huge amount, so I paid and moved on.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 11,
+      "question": "How did you first find out that the filter would cost extra?",
+      "reportedAnswer": "The technician told me during the visit. After opening the unit, he said one filter was too worn to reuse and needed replacing, and that it was charged separately. He showed me the price on his phone, a few hundred rupees if I remember right, before changing it.\n\nI hadn't seen it on the booking page. Maybe it was written somewhere in the details, but I didn't scroll that far, so it was a small surprise.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 12,
+      "question": "What happened in the weeks after the purifier service, if anything?",
+      "reportedAnswer": "Nothing bad happened. The water has been fine since, with no smell and no blinking light. I set a reminder on my phone for about six months later, so I don't forget again.\n\nAfter Diwali I noticed the sofa looked dull and had some stains from the festival guests, and that's what led me to book the sofa cleaning in November.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 13,
+      "question": "When you noticed the sofa needed cleaning, what did you do before booking the service?",
+      "reportedAnswer": "First I tried a damp cloth with a bit of dish soap on the stain, which only made a bigger patch. Then I sprinkled baking soda overnight, because a Instagram reel said it removes smells, and vacuumed it the next morning. The smell reduced a little, but the stain was still there.\n\nAfter that I checked how much a professional would cost. I asked my sister, who has a similar fabric sofa, and she said to just book it. That's when I opened the app.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 14,
+      "question": "What did you check in the UC app before confirming the sofa-cleaning booking?",
+      "reportedAnswer": "The first thing I did was work out the pricing, because it's by the number of seats. Mine is a 5-seater, so I selected that to see the total. Then I compared the two methods listed, the dry vacuum clean and the wet shampoo one. I went for the shampoo because of the stain.\n\nSince I have a toddler, I looked for anything about the chemicals being safe and how long the sofa takes to dry. The description said it would be dry in a few hours, which was good enough. I also checked the before-and-after photos in the package, and then picked a Sunday morning slot so I'd be at home.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 15,
+      "question": "How did the sofa-cleaning visit and the rest of that day go?",
+      "reportedAnswer": "Two technicians came, right at the start of the slot, which I liked. They vacuumed the sofa first, then did the shampoo and used a suction machine to pull the water out. It took about two hours. The juice stain faded a lot but didn't vanish completely, and the smell was gone.\n\nThe sofa was still a bit damp in the evening, so my toddler wasn't allowed to sit on it until the next morning, and he wasn't happy about that. The technicians also left some water marks on the floor, and I wiped them up myself. I was fairly satisfied overall.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 16,
+      "question": "How did you decide when your family could use the sofa again?",
+      "reportedAnswer": "I just pressed my hand on the seat and the back cushions to check. Around evening, the middle still felt cool and slightly damp, so I told everyone to stay off it. I switched on the ceiling fan and opened the window a bit to help it dry.\n\nThe technician had mentioned it could take up to 6 to 8 hours, so I took that as the rule. The next morning I pressed it again, and it was completely dry with no smell. After that I let my toddler back on, and he was happy again.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 17,
+      "question": "Apart from the sofa, what other household jobs needed attention after the purifier service?",
+      "reportedAnswer": "A couple of things. The bedroom ceiling fan started making a clicking noise, and I got it fixed by the local electrician in our building, since he's always there and charges very little. One of the kitchen cabinet hinges had also come loose, and my husband tightened that over a weekend.\n\nSomething I've kept postponing is the bedroom curtains, which are really dusty. I keep meaning to take them to the laundry, but I haven't gotten around to it.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 18,
+      "question": "The last time you thought about getting the curtains cleaned, what did you do next?",
+      "reportedAnswer": "That was about ten days ago. I was opening the curtains in the morning and a cloud of dust came off them, so I decided I'd do it that weekend. I took one panel down to see how heavy it was and realised it's a thick fabric that probably can't go in my washing machine.\n\nI called the laundry shop downstairs to ask for a price, but they said they'd need to see the curtains first. I put the panel back up and haven't done anything since.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 19,
+      "question": "What made you decide to leave the curtain cleaning for later after that call?",
+      "reportedAnswer": "It felt like too many steps. I'd have to take down every curtain, carry them to the shop so they could look at them, wait for a quote, and then come back for them again. With a toddler at home and work during the week, I didn't have the energy for that.\n\nI also didn't think to look in the Urban Company app, to be honest. I didn't know if they did curtain cleaning at home, so I put it off, and it's still on my list.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 20,
+      "question": "Which city were these Urban Company services carried out in?",
+      "reportedAnswer": "Bengaluru. We live in a flat [neighbourhood omitted], and all my Urban Company bookings were at this address.",
+      "reportedOn": "2026-12-11",
+      "redactionNote": "Volunteered neighbourhood omitted from research notes. This is a redacted transcript, not an unaltered verbatim quote. No address was recorded."
+    },
+    {
+      "questionNumber": 21,
+      "question": "Is there anything important about how you choose or book home services that we haven't covered?",
+      "reportedAnswer": "One thing is timing. With a toddler and work, I need a slot that fits around nap time and my calls. When the app only shows slots that are inconvenient, I tend to put the booking off.\n\nI also like knowing who is coming, like the technician's name and a photo, and getting a call before they arrive. Because I'm at home with my child, that makes me feel much safer. A small thing, but if the app offered a bundle like curtains plus sofa plus balcony, I'd probably book it in one go.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 22,
+      "question": "Can you describe the most recent time you postponed a booking because the available slots didn't fit?",
+      "reportedAnswer": "It was actually the sofa cleaning. I first tried to book for that Saturday, but the only slots left were very early, around 8 AM, or after 5 PM. The early one clashed with my toddler's morning routine, and the late one was too close to his nap and dinner time.\n\nSo I closed the app without booking and decided to look again later. I checked the next day and Sunday morning had opened up, so I booked that one. It delayed things by about a week, but it worked out.",
+      "reportedOn": "2026-12-11"
+    },
+    {
+      "questionNumber": 23,
+      "question": "Would you be willing to try a short home-services prototype later, using a real household task?",
+      "reportedAnswer": "Yes, I'd be happy to. I could use the curtain cleaning as my real task, since I've been putting it off for a while. I'd just need it to be short and scheduled around my toddler's nap, so evenings or weekends would be best for me.",
+      "reportedOn": "2026-12-11"
+    }
+  ],
+  "reportedBookings": [
+    {
+      "service": "Sofa cleaning",
+      "completion": "Self-reported completed in response to the question",
+      "when": "About two weeks before interview, in the last week of November",
+      "datePrecision": "Approximate relative timing and month; no exact day assigned",
+      "trigger": "After Diwali, noticed dullness and stains attributed to festival guests",
+      "redoWarrantyRefundStatus": "Self-reported new paid job; no redo, warranty claim or refund"
+    },
+    {
+      "service": "Water purifier service",
+      "completion": "Self-reported serviced through UC",
+      "when": "October 2026, probably the first half of the month",
+      "datePrecision": "Recalled month/year and approximate part of month; exact day unknown",
+      "trigger": "Water had started tasting a little off",
+      "safetyNote": "This is a retrospective report of a perceived taste change, not a diagnosis or assessment of water safety.",
+      "redoWarrantyRefundStatus": "Self-reported new paid visit; no redo, warranty claim or refund"
+    },
+    {
+      "service": "Kitchen deep clean",
+      "completion": "Self-reported first completed UC service",
+      "when": "About a year before the interview, after moving into a new flat",
+      "datePrecision": "Approximate relative timing; exact date unknown",
+      "trigger": "Move into a new flat",
+      "redoWarrantyRefundStatus": "Unknown"
+    },
+    {
+      "service": "Home salon",
+      "completion": "One self-reported service after the initial kitchen clean",
+      "when": "Around August, a couple of months before the October 2026 purifier service",
+      "datePrecision": "Approximate month within the reported 2026 sequence; exact day unknown",
+      "redoWarrantyRefundStatus": "Unknown"
+    }
+  ],
+  "firstDiscovery": {
+    "priorAwareness": "Had seen UC advertisements on Instagram",
+    "reportedActivation": "Colleague recommended UC for the initial cleaning after a move; respondent says this prompted the app download",
+    "context": "Unfamiliar area and concern about finding a reliable cleaning agency",
+    "firstReportedService": "Kitchen deep clean after moving into the flat",
+    "interpretationLimit": "Advertising awareness preceded use, but the respondent attributes downloading the app to a colleague's recommendation. This is a recalled acquisition account, not independently measured attribution. No colleague identity or employer details recorded."
+  },
+  "purifierJourney": {
+    "noticed": "Weekday morning",
+    "preServiceExpectations": [
+      "Water tastes normal again",
+      "Blinking indicator stops",
+      "Technician replaces filters and cleans the unit",
+      "Technician explains how often the maintenance should be done",
+      "Correct parts available at the visit, avoiding a separate purchase and second appointment"
+    ],
+    "expectationCaveat": "These are the respondent's desired outcomes and understanding of service scope, not verified package inclusions or a technical recommendation that all filters required replacement.",
+    "reportedServiceOutcome": {
+      "arrival": "Within the selected slot",
+      "work": "Filters replaced and tank cleaned, according to the respondent",
+      "technicianAdvice": "Service about every six months, as recalled by the respondent",
+      "observedResult": "Water tasted normal by the next day and indicator stopped blinking",
+      "overallAssessment": "Went pretty well",
+      "friction": "One filter cost extra beyond the service price; respondent had assumed parts were included",
+      "responseToCharge": "Annoyed, but considered the extra amount not huge, paid and moved on",
+      "extraChargeDisclosure": {
+        "when": "During the visit, after opening the unit but before changing the filter",
+        "technicianExplanation": "One filter reportedly too worn to reuse and charged separately; technical necessity unverified",
+        "pricePresentation": "Shown on the technician's phone",
+        "recalledAmount": "A few hundred rupees; exact amount not recalled",
+        "preBookingAwareness": "Respondent had not noticed the charge on the booking page and acknowledges it may have been in details they did not scroll through",
+        "evidenceLimit": "Price was reportedly communicated before replacement. The record does not establish that the listing omitted it, that it was a surprise after work was done, or that the charge was improper."
+      },
+      "interpretationLimits": [
+        "The charge was reportedly explained before replacement. Exact amount, actual advertised inclusions and technical necessity are not independently verified; do not describe it as concealed or improper.",
+        "The six-month interval is reported technician advice, not a verified manufacturer requirement or a recommendation made by this research.",
+        "Taste and indicator changes are the respondent's observed outcome, not independent confirmation of water safety.",
+        "An annoyance did not prevent the reported later sofa-cleaning booking; do not equate imperfect satisfaction with churn."
+      ]
+    },
+    "reportedSignals": ["Slight smell and flat taste in the water", "Blinking filter indicator", "Recollection that filters had not been changed since moving in about a year earlier"],
+    "alternativeConsidered": "Calling the company that sold the purifier",
+    "reportedReasonForNotChoosingAlternative": "Would need to look up the number and expected a long wait",
+    "alternativeContacted": "No actual call or response from the seller has been reported",
+    "choiceSequence": ["Opened existing UC app", "Searched water purifier service", "Selected standard service for the purifier brand", "Selected a Saturday slot", "Paid"],
+    "recalledBookingTimeMinutes": { "estimate": 5, "approximate": true },
+    "afterService": {
+      "reportedOutcome": "No subsequent smell or blinking indicator; respondent says water has been fine",
+      "maintenancePlanning": "Set a reminder on their own phone for about six months later",
+      "nextDistinctNeed": "Noticed sofa dullness and stains after Diwali, leading to November sofa cleaning",
+      "interpretationLimits": [
+        "The phone reminder is an existing user-initiated workaround, not evidence of a missing reminder feature or a UC-driven retention intervention.",
+        "The chosen interval follows the technician advice as reported; this research does not validate or recommend the interval.",
+        "The subsequent sofa booking followed a different household need, not a reported purifier failure, redo or warranty claim."
+      ]
+    },
+    "interpretationLimits": [
+      "Expected seller delay is a belief, not an observed wait time or confirmed lack of availability.",
+      "The respondent reports recognising the relevant category and selecting an existing brand-specific option. No service-selection difficulty has yet been reported.",
+      "Taste, smell, filter indicator and elapsed time are reported signals, not a technical diagnosis, proof of water safety or maintenance advice."
+    ]
+  },
+  "sofaJourney": {
+    "trigger": "Post-Diwali dullness and stains, reported as occurring after festival guests",
+    "reportedPriorActions": [
+      "Tried a damp cloth and dish soap; reports the patch became larger",
+      "Followed an Instagram reel suggesting baking soda overnight, then vacuumed the following morning; reports some smell reduction but persistent stain",
+      "Checked potential professional cost; information source not yet specified",
+      "Asked a sister with a similar fabric sofa; sister encouraged booking",
+      "Opened the UC app"
+    ],
+    "inAppDecision": {
+      "priceCheck": "Selected five seats to see the total under the recalled per-seat pricing structure",
+      "optionsCompared": ["Dry vacuum cleaning", "Wet shampoo cleaning"],
+      "selectedOption": "Wet shampoo, because of the stain",
+      "householdConsiderations": "Looked for chemical-safety information and drying duration because a toddler is present",
+      "dryingExpectation": "Recalls the description saying a few hours; considered that acceptable",
+      "otherCheck": "Viewed before-and-after package photos",
+      "slotChoice": "Sunday morning so the respondent could be home",
+      "evidenceLimits": [
+        "Pricing, methods and advertised drying duration are recalled listing details, not independently verified platform claims.",
+        "The respondent looked for chemical-safety information but has not stated what information was found. Do not claim any product or method is child-safe.",
+        "The reported method choice was made using existing options. The reported visit outcome is recorded separately; it does not independently verify package scope or chemical safety."
+      ]
+    },
+    "slotSelectionEpisode": {
+      "initialPreference": "Saturday",
+      "slotsRecalled": ["Around 8 AM", "After 5 PM"],
+      "reportedConflicts": ["Morning household/toddler routine", "Nap and dinner timing"],
+      "initialAction": "Closed app without booking",
+      "nextAction": "Checked again the next day; reports a Sunday morning slot became available and booked it",
+      "outcome": "Recovered booking, subsequently completed",
+      "reportedDelay": "About a week, according to the respondent; the exact relationship between the initial attempt, the Saturday and the booked Sunday is not established",
+      "interpretationLimits": [
+        "This is a concrete scheduling constraint and temporary exit, not evidence of an indefinitely abandoned booking or 90-day non-return.",
+        "Do not convert Saturday versus Sunday into a precise one-day or seven-day delay; retain the respondent's approximate account and timing uncertainty.",
+        "Slot availability is reported, not independently checked. A customer-side feature cannot manufacture availability or alter professional dispatch."
+      ]
+    },
+    "reportedServiceOutcome": {
+      "arrival": "Two technicians arrived at the beginning of the chosen slot",
+      "workAsRecalled": "Vacuuming, shampooing and suction extraction",
+      "duration": "About two hours",
+      "cleaningResult": "Juice stain faded substantially but remained partly visible; smell was gone",
+      "afterDeparture": "Sofa still somewhat damp in the evening; household kept toddler off it until the next morning",
+      "additionalCustomerWork": "Wiped up water marks left on the floor",
+      "overallAssessment": "Fairly satisfied overall",
+      "returnToUseDecision": {
+        "professionalInformation": "Technician reportedly said drying could take up to 6-8 hours",
+        "customerObservations": "Pressed seat and back cushions; middle felt cool and damp in the evening; next morning felt dry with no smell",
+        "customerActions": "Kept household off the sofa, used ceiling fan and opened window somewhat, then allowed use the next morning",
+        "interpretationLimit": "The respondent did receive drying guidance and used it alongside personal observations. Do not claim no handover information was provided or that an additional AI judgement was needed. These actions and the 6-8-hour interval are reported history, not endorsed instructions or proof of material/chemical safety."
+      },
+      "interpretationLimits": [
+        "The listing was recalled as saying a few hours; the technician reportedly specified up to 6-8 hours. Exact completion time, drying duration, environmental/material conditions and listing wording are unverified. This does not establish a broken promise or absent aftercare guidance.",
+        "Restricting use until the next morning is a household action, not a verified drying duration or safety assessment. No child health effect was reported.",
+        "The respondent remains fairly satisfied; do not label the inconvenience as churn or a failed service without further evidence.",
+        "This sofa visit is already the qualifying repeat after the October anchor. Changes to post-sofa care would not retroactively increase that anchor's binary return outcome."
+      ]
+    },
+    "evidenceLimits": [
+      "These are retrospective self-reported actions and outcomes, not endorsed fabric-care instructions or verified technical effects.",
+      "The sister's quoted advice was to book; the respondent did not explicitly say that this advice named UC.",
+      "This sequence suggests escalation after unsuccessful self-cleaning and social reassurance. It does not yet establish service-package confusion, a need for AI advice or that the existing app failed."
+    ]
+  },
+  "otherHouseholdNeeds": [
+    {
+      "id": "P2_OTHER01",
+      "need": "Bedroom ceiling fan making a clicking noise",
+      "when": "After purifier service; exact date unknown",
+      "action": "Used a local electrician in the building",
+      "statedChoiceReasons": ["Perceived ready availability in the building", "Low charges"],
+      "outcome": "Self-reported fixed",
+      "interpretationLimit": "No dissatisfaction with UC or evidence of considering UC for this job has been reported. A successful local-provider choice is not automatically an unmet customer need. No electrician identity or contact details recorded."
+    },
+    {
+      "id": "P2_OTHER02",
+      "need": "Loose kitchen cabinet hinge",
+      "when": "A weekend after the purifier service; exact date unknown",
+      "action": "Husband tightened the hinge",
+      "outcome": "Reportedly handled within the household",
+      "interpretationLimit": "Retrospective reported behaviour, not repair guidance or proof of a missed service booking."
+    },
+    {
+      "id": "P2_OTHER03",
+      "need": "Dusty bedroom curtains",
+      "when": "A specific attempt about ten days before the interview; still outstanding",
+      "intendedAction": "Take curtains to the laundry",
+      "actualSequence": [
+        "Noticed dust when opening the curtains in the morning",
+        "Intended to deal with cleaning that weekend",
+        "Took down one panel and judged the fabric heavy and possibly unsuitable for the household washing machine",
+        "Called the nearby laundry shop for a price",
+        "Laundry said it needed to see the curtains first",
+        "Put the panel back up and took no further action"
+      ],
+      "quoteStatus": "No price supplied in the account; assessment requested before quoting",
+      "statedReasonsForDeferral": [
+        "Anticipated multiple steps: remove curtains, carry them to the shop for inspection, wait for a quote and collect them again",
+        "Low available energy while managing weekday work and a toddler",
+        "Did not think to search UC and did not know whether at-home curtain cleaning was offered"
+      ],
+      "ucConsideration": "Not searched or contacted for this task",
+      "outcome": "Postponed; not yet done",
+      "interpretationLimit": "The burdensome workflow is the respondent's anticipation, not a confirmed requirement to transport every curtain or proof that pickup is unavailable. UC availability, at-home coverage, pricing and suitability for the fabric are unverified. Do not promise the service exists or classify this as a lost UC booking. The respondent's washing-machine suitability judgement is not verified care guidance.",
+      "metricCaveat": "P2 already reports a qualifying return after the October purifier anchor. Resolving this later curtain task would not change the binary return outcome for that anchor; relevance to first-repeat non-returners remains to be investigated."
+    }
+  ],
+  "closingReflections": {
+    "timingConstraint": "Wants service slots that fit around a toddler's nap and work calls",
+    "generalReportedBehaviour": "Tends to postpone when displayed slots are inconvenient; the concrete example supplied was a sofa-cleaning attempt followed by a successful booking after checking again the next day",
+    "reassuranceFactors": ["Knowing the technician's name and seeing a photo", "Receiving a call before arrival"],
+    "perceivedBenefit": "Feels safer when at home with the child",
+    "bundleCounterfactual": "Says a curtains-plus-sofa-plus-balcony bundle might prompt booking together",
+    "interpretationLimits": [
+      "The specific slot-friction episode ended in a completed sofa booking. It supports scheduling effort and delay, not a claim that this customer failed to return within 90 days.",
+      "Name/photo and pre-arrival contact are stated reassurance factors, not proof that current UC features lack them or that any visit was unsafe. No technician identity or image was collected.",
+      "The bundle statement is hypothetical, not observed purchasing behaviour or proof of service availability, demand or price acceptance.",
+      "Do not translate the bundle suggestion into discounts, changed pricing or professional-management/supply changes prohibited by the assignment. A customer-side solution cannot promise compatible slots or a combined visit without verified capability."
+    ]
+  },
+  "followUpTestingConsent": {
+    "status": "Willing, subject to stated conditions",
+    "conditions": ["Short session", "Timing arranged around toddler's nap"],
+    "preferredTiming": "Evenings or weekends",
+    "candidateRealTask": "Unresolved curtain cleaning decision",
+    "scheduledAt": null,
+    "testCompleted": false,
+    "contactDetailsCollected": false,
+    "scopeCaveat": "No test has been scheduled or conducted. Current prototype does not verify curtain-cleaning availability, prices or collection arrangements. A real-task test must not assume those capabilities."
+  },
+  "researcherSynthesis": {
+    "author": "AI assistant interpreting the relayed interview; not independent verification",
+    "sampleSize": "One respondent; no prevalence or causal claims",
+    "returnAccount": "A new household need after Diwali led to a sofa booking following the October purifier service. Failed self-cleaning, family encouragement and existing app familiarity preceded the booking.",
+    "toleratedFriction": "An extra filter charge was explained before replacement and accepted despite the initial surprise. Sofa dampness required household adjustments, but the respondent remained fairly satisfied.",
+    "existingWorkarounds": "Uses a phone reminder for future purifier maintenance, a readily available low-cost building electrician, household help for a hinge, and self-observation after cleaning. These are not automatically unmet needs or lost UC bookings.",
+    "potentialOpportunity": "Curtain cleaning remains deferred after a laundry quote inquiry because of anticipated preparation/transport/quotation effort and limited household capacity. UC was not considered for this task; actual service coverage is unknown.",
+    "schedulingFinding": "A concrete slot conflict caused a temporary exit followed by a successful booking after checking again. This is evidence of effort and delay, not established long-term abandonment.",
+    "metricCaution": "The curtain task and post-sofa inconveniences occur after the qualifying October-anchor repeat. Solving them would not change that anchor's binary 90-day return outcome. Need comparable first-repeat non-returner evidence.",
+    "challengeToCurrentPrototype": "The respondent selected existing purifier/sofa options and received usable technician advice. The deferred task is about service logistics and coverage, not demonstrated difficulty diagnosing a household issue.",
+    "nextResearchNeed": "Recruit mature non-returners to compare subsequent needs, actual alternatives and reasons for not completing a first repeat. Preserve this respondent as a returner rather than relabel them to meet a quota."
+  },
+  "referenceCandidate": {
+    "service": "Water purifier service",
+    "month": "2026-10",
+    "isFirstCompletedCoreBookingInMonth": "Yes; respondent says it was their first and only UC service in October",
+    "subsequentReportedService": "Sofa cleaning in the last week of November",
+    "intervalAssessment": "First-half October to late November is consistent with a repeat within 90 days. Exact completion dates remain approximate.",
+    "classificationBlockers": "None for interview grouping based on the supplied account. Exact dates and transaction history are unverified; this is not a measured company retention outcome.",
+    "cohortCaveat": "The proposed October reference differs from P1's November reference. Interview group comparisons are purposive research, not a measured retention rate for one monthly company cohort."
+  },
+  "householdContext": {
+    "dwellingType": "Flat",
+    "householdType": "Includes a toddler; remaining household composition not established",
+    "childPrivacy": "No child name, exact age, health details or identifying information requested or recorded",
+    "moveContext": "Moved into the flat about a year before the interview",
+    "serviceCity": "Bengaluru",
+    "locationConsistency": "Respondent reports all UC bookings at the same home",
+    "locationPrivacy": "Volunteered neighbourhood not retained; no address or contact details recorded",
+    "ownershipOrTenure": "Unknown; new flat does not establish ownership"
+  }
+}

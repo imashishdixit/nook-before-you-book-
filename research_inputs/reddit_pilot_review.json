@@ -1,0 +1,51 @@
+{
+  "runId": "a3fcc02d-3aef-4830-a0bc-d43485b39dcc",
+  "reviewer": "AI assistant checking Gemini output against the user-pasted transcripts and assignment constraints",
+  "reviewStatus": "Assistant-reviewed; awaiting human review. Not a human-labelled golden-set evaluation.",
+  "rawOutputPreserved": "reddit_pilot_gemini_run.json",
+  "humanGoldenLabels": 0,
+  "humanAgreementScore": null,
+  "corrections": [
+    {
+      "id": "CORR01",
+      "decision": "Reject unsupported 90-day classifications",
+      "sourceIds": ["RDT002_A04", "RDT002_A05", "RDT002_A06", "RDT002_A07", "RDT002_A09", "RDT002_A13", "RDT002_A15"],
+      "originalOutput": "Gemini classified two accounts as No repeat within 90d and five as Returned within 90d despite acknowledging missing dates or inferred timing.",
+      "example": { "sourceId": "RDT002_A09", "originalLabel": "Returned within 90d", "quote": "we've been using them for a yearly cleaning for a few years now" },
+      "whyRejected": "Lifetime booking counts, annual frequency, monthly cadence and never-again language do not establish a dated eligible anchor and qualifying completed repeat or mature non-repeat window. The annual account is particularly clear counterevidence to equating any repeat use with a 90-day repeat.",
+      "correctedReturnStatus": "Unknown",
+      "retainInstead": "Keep separately reported frequency, positive/negative experience and stopping behaviour/intent with their uncertainties. Do not calculate the business rate from this batch.",
+      "impact": "All 14 engine records have unverified target-metric outcomes after assistant review. This is not an accuracy score or seven human-labelled disagreements."
+    },
+    {
+      "id": "CORR02",
+      "decision": "Reject an opportunity requiring prohibited operational changes",
+      "sourceIds": ["RDT002_A03", "RDT002_A05", "RDT002_A12"],
+      "originalOutput": "Category-specific qualification checks and specialized tool verification before dispatching professionals.",
+      "originalOpportunity": "Specialized Service Skill Verification",
+      "originalCustomerControl": "Partial",
+      "whyRejected": "Qualification verification, professional tools and dispatch are professional-management or supply-side operations. The assignment restricts the solution to the customer side.",
+      "correctedCustomerControl": "Outside scope",
+      "retainInstead": "Investigate the customer's scope expectations and basis for choosing a provider; do not assume these can solve actual skill or availability problems.",
+      "impact": "Do not select this engine-proposed operational solution for the MVP. The other compensation/repair opportunity is also only partly customer-controllable: explanation is customer-facing, but payout policy and repair fulfilment are not."
+    },
+    {
+      "id": "CORR03",
+      "decision": "Correct unverified causal and permanence claims",
+      "sourceIds": ["RDT002_A14"],
+      "originalOutput": "Single booking resulted in permanent fixture damage due to chemical misuse.",
+      "sourceEvidence": "I booked once and that guy poured acid way too much or idk what he poured .. The porcelain in the WC eroded and it still looks kinda abnormal.",
+      "whyRejected": "The commenter explicitly says they do not know what was poured. A retrospective comment cannot establish the substance, cause or permanence of damage.",
+      "correctedInterpretation": "The commenter reports a visible change to the WC after cleaning and uncertainty about the substance used. Cause, substance and permanence are unverified.",
+      "impact": "Retain the perceived property-risk concern without presenting an allegation or a guessed technical explanation as a verified fact. Do not endorse chemical-use instructions from other comments."
+    }
+  ],
+  "additionalReviewNotes": [
+    "The model summary locates services in Chennai, but city was Unknown in every input. The subreddit is not proof of service location; remove the city assertion from findings.",
+    "The model's hypothesis that customers may exaggerate or expect replacements is not evidence. Damage causation remains uncertain; interview probes should not presume blame in either direction.",
+    "The model describes a local-provider switch where the account supplies preference/intent, not a verified later transaction. Keep that distinction.",
+    "The model missed a useful contrast between positive annual and almost-monthly cleaning accounts. Investigate need cadence and intervening needs across all service categories.",
+    "This batch does not validate nook's assumption that customers struggle to choose a service. It more directly surfaces outcome confidence, recovery access, varying cadence and possible category-specific trust."
+  ],
+  "nextHumanTask": "Speak to one satisfied UC customer whose completed core booking was 3-6 months ago. Ask what household jobs came up afterwards and how they handled each. Collect anonymous notes, not documents or contact details. This is a pilot conversation, not the full required interview study."
+}
