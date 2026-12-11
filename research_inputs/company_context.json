@@ -1,0 +1,80 @@
+{
+  "collectedOn": "2026-12-11",
+  "collectedBy": "AI assistant, from public Urban Company investor-relations documents linked at https://www.urbancompany.com/investor-relations",
+  "documents": [
+    {
+      "id": "IR01",
+      "title": "Urban Company Shareholders' Letter and Results, Q2 FY27",
+      "url": "https://uc-investor-reports.s3.ap-southeast-1.amazonaws.com/Urban_Company_Shareholders%27_Letter_and_Results_Q2_FY27.pdf",
+      "pages": 41
+    },
+    {
+      "id": "IR02",
+      "title": "Q2 FY27 Earnings Conference Call Transcript",
+      "url": "https://uc-investor-reports.s3.ap-southeast-1.amazonaws.com/Q2%20FY27%20Earnings%20Conference%20Call%20Transcript.pdf",
+      "pages": 16
+    }
+  ],
+  "notRetrieved": [
+    { "title": "Company Corporate Overview, Oct 2026", "url": "https://uc-investor-reports.s3.ap-southeast-1.amazonaws.com/Company_Corporate_Overview_Oct_2026.pdf", "reason": "Download returned an empty server reply on two attempts." }
+  ],
+  "brief84PercentClaim": {
+    "claimInBrief": "About 84% of Urban Company's net transaction value comes from repeat customers.",
+    "status": "Not found in IR01 or IR02. The only '84%' in IR01 is International (ex KSA) YoY growth for one quarter, which is unrelated.",
+    "nextStep": "Check the IPO prospectus (DRHP/RHP) or the corporate overview before using this figure on a slide. Until then, attribute it to the assignment brief, not to a verified UC document."
+  },
+  "verifiedExcerpts": [
+    {
+      "id": "IRE01", "doc": "IR01",
+      "quote": "This is driven by accelerating new user acquisition (up 46% YoY over this period), compounding repeat behaviour, and densification that is making our services faster, cheaper and better.",
+      "relevance": "Management names repeat behaviour as one of three growth drivers."
+    },
+    {
+      "id": "IRE02", "doc": "IR01",
+      "quote": "The next lever is repeat behaviour: expanding assortment beyond base service SKUs in these cities will be an area of focus in the coming quarters.",
+      "relevance": "Repeat is an explicit stated lever for Tier 2 cities. UC's own planned approach is assortment (supply side), which this project's constraints exclude; our customer-side angle is complementary."
+    },
+    {
+      "id": "IRE03", "doc": "IR01",
+      "quote": "Consumer habits such as booking frequency and time to return evolve gradually. It is too early to quantify Instant's impact on frequency and repeat, and we will share this as the data matures.",
+      "relevance": "UC itself says time-to-return is slow to move, supporting a 90-day metric as hard to shift quickly."
+    },
+    {
+      "id": "IRE04", "doc": "IR01",
+      "quote": "Steady increase in the pace of new user acquisition (3.1 million over the last three quarters, up 46% YoY) and the improvement in NTV retention for trailing twelve month cohorts indicates that the growth is structural.",
+      "relevance": "Cohort NTV retention is the company's published retention view; it is annual NTV, not a 90-day user repeat rate."
+    },
+    {
+      "id": "IRE05", "doc": "IR01",
+      "quote": "Sep'24 100.0% 78.3% 79.9% / Sep'25 100.0% 88.7%",
+      "relevance": "Consolidated services TTM cohort NTV, indexed to acquisition year. Recent cohorts retain ~78-89% of acquisition-year NTV in year 1. This measures spend retained, not the share of customers who return; a cohort can exceed 100% if fewer customers spend more.",
+      "caution": "Do not present as a customer repeat rate."
+    },
+    {
+      "id": "IRE06", "doc": "IR01",
+      "quote": "In micro-markets where InstaHelp runs alongside our core services, roughly 45% of new users to the platform now come through InstaHelp, and a growing number go on to use core services.",
+      "relevance": "InstaHelp is a major entry route. The brief excludes InstaHelp as an anchor, but later InstaHelp bookings still count as a repeat."
+    },
+    {
+      "id": "IRE07", "doc": "IR01",
+      "quote": "Our AI chat agent resolves 90% of customer queries, up from 85% in Q4 FY26.",
+      "relevance": "Support is already heavily AI-led. Interview evidence (P3 warranty steps, P5 revisit slots) suggests resolution quality matters, not only chat containment."
+    },
+    {
+      "id": "IRE08", "doc": "IR02",
+      "quote": "the growth has continued to remain very healthy, and it is driven, in large part, by both new user acquisition as well as our cohorts and repeat base compounding well.",
+      "relevance": "CEO on the call: repeat base is a large part of growth."
+    },
+    {
+      "id": "IRE09", "doc": "IR02",
+      "quote": "that home platform cannot exist without a frequency layer — and that frequency layer is InstaHelp.",
+      "relevance": "Strategic framing: UC sees frequency as central to its home-platform vision."
+    },
+    {
+      "id": "IRE10", "doc": "IR01",
+      "quote": "New users: the count of individuals (basis unique phone numbers) who availed their first ever delivered service on the platform during the relevant period.",
+      "relevance": "UC's definition of a new user. Note the brief's anchor is the first completed core booking in a month, which includes existing customers, not only new users."
+    }
+  ],
+  "limits": "Company documents are business context, not customer evidence. They must not be counted in customer-theme prevalence or used as evidence of why individual customers do or do not return."
+}

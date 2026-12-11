@@ -82,6 +82,20 @@
     "verification": "P2's supplied failing input returned a structured comparison locally after the change. Representative P1/P5 inputs using the coordinator's stated terms were also checked. A local browser run verified personalised no-network briefs, live streamed comparison, counts, saved-input consent behaviour and multiple viewport widths. These are technical checks, not new participant outcomes.",
     "deployment": "No deployment or remote repository update performed. Public behaviour remains unchanged until the user manually uploads and redeploys the updated code."
   },
+  "coordinatorObservationAfterV11": {
+    "date": "2026-12-11",
+    "source": "Coordinator's own use of the deployed v1.1 with a balcony task (job: 'i just want to clean my balcony', priority: 'morning', offer text: 'charging for whole house', decision owner shared/unsure). Not a participant session.",
+    "finding": "The coordinator did not understand the result. The heading was driven by the decision-owner choice rather than the main finding; status labels were technical; no plain conclusion or next action was given. The coordinator asked how the tool helps a customer actually solve the problem.",
+    "productConclusion": "The checker diagnosed but did not resolve. This motivated v2.0."
+  },
+  "v2Iteration": {
+    "version": "booking-fit-2.0",
+    "changes": ["Plain bottom-line verdict at the top", "Book-only-if conditions derived from the customer's own priorities", "Concrete options including waiting", "Ready-to-send provider message", "Side-by-side comparison of up to three offers, e.g. app listing versus local vendor", "Decision-owner and later-timing shown as notes instead of replacing the verdict", "Plain status labels"],
+    "recommendationMethod": "Gemini extracts per-area findings with exact quotes; fixed rules produce the verdict. The AI does not decide for the customer.",
+    "reliability": "Sequential per-offer checks with two retries and back-off; unsupported quotes removed per area instead of rejecting the whole result; heavy mismatch still fails closed; partial failures reported.",
+    "verification": "Live Gemini: the coordinator's balcony inputs returned 'Don't book this as written' with conditions and options; a two-offer mesh comparison (app quote versus local vendor, recalled terms) recommended the local vendor and flagged the app quote's materials and timing conflicts. A local-vendor failure in an earlier run was diagnosed as the model quoting the customer's job and fixed. Browser checks with mocked AI covered the no-offer, comparison, save and responsive flows. These are technical checks, not participant retests.",
+    "retestStatus": "Not yet retested with P1, P2 or P5."
+  },
   "iterationRules": [
     "Preserve these outcomes; do not overwrite them with later successful runs.",
     "Do not convert temporary provider errors or invalid output into successful fabricated analyses.",

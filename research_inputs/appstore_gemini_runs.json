@@ -1,0 +1,805 @@
+[
+  {
+    "id": "05309d9e-5164-46a6-8bf7-9bcb09bf2ac0",
+    "createdAt": "2026-12-11T16:15:59.420Z",
+    "model": "gemini-3.5-flash-lite",
+    "promptVersion": "uc-discovery-1.0",
+    "sources": [
+      {
+        "id": "APS_14877546339",
+        "text": "Platform fee. For the instamaid service, why are you charging platform fee multiple times even when service is booked at once in a pack? While showing in the home screen discounts on pack is shown but it’s mostly cosmetic as in the cart you are adding back the platform fee",
+        "sourceType": "App Store",
+        "url": "https://apps.apple.com/in/app/urban-company-home-services/id1032480595",
+        "category": "Unknown",
+        "city": "Unknown",
+        "collectedAt": "2026-12-11",
+        "collectionNote": "Apple public RSS review feed (India storefront, most recent), single request on 2026-12-11. Rating 3/5, app v7.25, posted 2026-12-05. Username removed. Non-commercial research use; Apple terms restrict reuse."
+      },
+      {
+        "id": "APS_14875220038",
+        "text": "Chor company koi discount nhi deti. Chor company koi discount nhi deti",
+        "sourceType": "App Store",
+        "url": "https://apps.apple.com/in/app/urban-company-home-services/id1032480595",
+        "category": "Unknown",
+        "city": "Unknown",
+        "collectedAt": "2026-12-11",
+        "collectionNote": "Apple public RSS review feed (India storefront, most recent), single request on 2026-12-11. Rating 1/5, app v7.25, posted 2026-12-05. Username removed. Non-commercial research use; Apple terms restrict reuse."
+      },
+      {
+        "id": "APS_14874413710",
+        "text": "Help. She came in time & did the work to my satisfaction.",
+        "sourceType": "App Store",
+        "url": "https://apps.apple.com/in/app/urban-company-home-services/id1032480595",
+        "category": "Unknown",
+        "city": "Unknown",
+        "collectedAt": "2026-12-11",
+        "collectionNote": "Apple public RSS review feed (India storefront, most recent), single request on 2026-12-11. Rating 5/5, app v7.25, posted 2026-12-05. Username removed. Non-commercial research use; Apple terms restrict reuse."
+      },
+      {
+        "id": "APS_14874373320",
+        "text": "Glitch. Such an irritating app .. The app always shows wrong address when booking address is different. And then they dont even pay full refund.. what do they want me to go at wrong address and get the massage done .",
+        "sourceType": "App Store",
+        "url": "https://apps.apple.com/in/app/urban-company-home-services/id1032480595",
+        "category": "Unknown",
+        "city": "Unknown",
+        "collectedAt": "2026-12-11",
+        "collectionNote": "Apple public RSS review feed (India storefront, most recent), single request on 2026-12-11. Rating 1/5, app v7.25, posted 2026-12-05. Username removed. Non-commercial research use; Apple terms restrict reuse."
+      },
+      {
+        "id": "APS_14874176798",
+        "text": "Always top notch services for any category. Urban company is the best, maybe little more transparency in AC category will help build the trust further",
+        "sourceType": "App Store",
+        "url": "https://apps.apple.com/in/app/urban-company-home-services/id1032480595",
+        "category": "Unknown",
+        "city": "Unknown",
+        "collectedAt": "2026-12-11",
+        "collectionNote": "Apple public RSS review feed (India storefront, most recent), single request on 2026-12-11. Rating 5/5, app v7.25, posted 2026-12-05. Username removed. Non-commercial research use; Apple terms restrict reuse."
+      },
+      {
+        "id": "APS_14874142095",
+        "text": "Very quality professional service. Everything was done like a professional, great work, also gave tips for aftercare.",
+        "sourceType": "App Store",
+        "url": "https://apps.apple.com/in/app/urban-company-home-services/id1032480595",
+        "category": "Unknown",
+        "city": "Unknown",
+        "collectedAt": "2026-12-11",
+        "collectionNote": "Apple public RSS review feed (India storefront, most recent), single request on 2026-12-11. Rating 5/5, app v7.25, posted 2026-12-05. Username removed. Non-commercial research use; Apple terms restrict reuse."
+      },
+      {
+        "id": "APS_14874082420",
+        "text": "Hidden charges. very bad at the time of booking you show particular amount and when we confirm you show us increased total amount why this hide and seek game with the customer supposing if other charges are there like govt taxes you should show them the total amount before customer pays the amount, why don’t you be fair in your business and which is highly objectionable",
+        "sourceType": "App Store",
+        "url": "https://apps.apple.com/in/app/urban-company-home-services/id1032480595",
+        "category": "Unknown",
+        "city": "Unknown",
+        "collectedAt": "2026-12-11",
+        "collectionNote": "Apple public RSS review feed (India storefront, most recent), single request on 2026-12-11. Rating 1/5, app v7.25, posted 2026-12-05. Username removed. Non-commercial research use; Apple terms restrict reuse."
+      },
+      {
+        "id": "APS_14870130951",
+        "text": "Regarding helping assistant. In TV installations a guy need a other support I think you guys should send two people for such specific works because we can’t provide assistant to your service man for tv and AC installation..",
+        "sourceType": "App Store",
+        "url": "https://apps.apple.com/in/app/urban-company-home-services/id1032480595",
+        "category": "Unknown",
+        "city": "Unknown",
+        "collectedAt": "2026-12-11",
+        "collectionNote": "Apple public RSS review feed (India storefront, most recent), single request on 2026-12-11. Rating 1/5, app v7.25, posted 2026-12-04. Username removed. Non-commercial research use; Apple terms restrict reuse."
+      },
+      {
+        "id": "APS_14870110831",
+        "text": "Urban Company Services. Urban Company has made managing everyday home upkeep so much easier and more reliable. Whether I’ve booked help for sweeping and mopping, quick electrical fixes, light carpentry, or washing machine repairs, the process has been smooth and convenient. Having dependable home services available under one roof saves a lot of time and stress, and it’s reassuring to have a platform I can turn to whenever small household tasks or repairs pop up",
+        "sourceType": "App Store",
+        "url": "https://apps.apple.com/in/app/urban-company-home-services/id1032480595",
+        "category": "Unknown",
+        "city": "Unknown",
+        "collectedAt": "2026-12-11",
+        "collectionNote": "Apple public RSS review feed (India storefront, most recent), single request on 2026-12-11. Rating 5/5, app v7.25, posted 2026-12-04. Username removed. Non-commercial research use; Apple terms restrict reuse."
+      },
+      {
+        "id": "APS_14869509433",
+        "text": "Please add Cash on delivery option.. Please add cash on delivery option.",
+        "sourceType": "App Store",
+        "url": "https://apps.apple.com/in/app/urban-company-home-services/id1032480595",
+        "category": "Unknown",
+        "city": "Unknown",
+        "collectedAt": "2026-12-11",
+        "collectionNote": "Apple public RSS review feed (India storefront, most recent), single request on 2026-12-11. Rating 2/5, app v7.25, posted 2026-12-03. Username removed. Non-commercial research use; Apple terms restrict reuse."
+      },
+      {
+        "id": "APS_14869273338",
+        "text": "Bathroom cleaning. I was in office, could not see his work he asked me to give the good feedback, after seeing the work it was worst job by urban , it was same like before just sprayed water & he left it’s really worst cleaning",
+        "sourceType": "App Store",
+        "url": "https://apps.apple.com/in/app/urban-company-home-services/id1032480595",
+        "category": "Unknown",
+        "city": "Unknown",
+        "collectedAt": "2026-12-11",
+        "collectionNote": "Apple public RSS review feed (India storefront, most recent), single request on 2026-12-11. Rating 1/5, app v7.25, posted 2026-12-03. Username removed. Non-commercial research use; Apple terms restrict reuse."
+      },
+      {
+        "id": "APS_14869244025",
+        "text": "I don’t understand Hindi. There is no way to change the AI language speaking on phone call. It’s frustrating",
+        "sourceType": "App Store",
+        "url": "https://apps.apple.com/in/app/urban-company-home-services/id1032480595",
+        "category": "Unknown",
+        "city": "Unknown",
+        "collectedAt": "2026-12-11",
+        "collectionNote": "Apple public RSS review feed (India storefront, most recent), single request on 2026-12-11. Rating 1/5, app v7.25, posted 2026-12-03. Username removed. Non-commercial research use; Apple terms restrict reuse."
+      },
+      {
+        "id": "APS_14866920593",
+        "text": "App service good but platform fee is exorbitant. App and service is good but along with GST platform fee is exorbitant costing 20% of total fees",
+        "sourceType": "App Store",
+        "url": "https://apps.apple.com/in/app/urban-company-home-services/id1032480595",
+        "category": "Unknown",
+        "city": "Unknown",
+        "collectedAt": "2026-12-11",
+        "collectionNote": "Apple public RSS review feed (India storefront, most recent), single request on 2026-12-11. Rating 2/5, app v7.25, posted 2026-12-03. Username removed. Non-commercial research use; Apple terms restrict reuse."
+      },
+      {
+        "id": "APS_14865371651",
+        "text": "Didn come. One attendant didn come on time n didn answer cal n msg n didn come only",
+        "sourceType": "App Store",
+        "url": "https://apps.apple.com/in/app/urban-company-home-services/id1032480595",
+        "category": "Unknown",
+        "city": "Unknown",
+        "collectedAt": "2026-12-11",
+        "collectionNote": "Apple public RSS review feed (India storefront, most recent), single request on 2026-12-11. Rating 1/5, app v7.25, posted 2026-12-02. Username removed. Non-commercial research use; Apple terms restrict reuse."
+      },
+      {
+        "id": "APS_14865301293",
+        "text": "Utensil washing. As I was a first time user I am very happy and satisfied with [name removed] work Very good and clean she has washed my utensil and also cleans the floor and kitchen table",
+        "sourceType": "App Store",
+        "url": "https://apps.apple.com/in/app/urban-company-home-services/id1032480595",
+        "category": "Unknown",
+        "city": "Unknown",
+        "collectedAt": "2026-12-11",
+        "collectionNote": "Apple public RSS review feed (India storefront, most recent), single request on 2026-12-11. Rating 5/5, app v7.25, posted 2026-12-02. Username removed. Non-commercial research use; Apple terms restrict reuse."
+      },
+      {
+        "id": "APS_14865228591",
+        "text": "Best service. You are providing very good service at reasonable price👍",
+        "sourceType": "App Store",
+        "url": "https://apps.apple.com/in/app/urban-company-home-services/id1032480595",
+        "category": "Unknown",
+        "city": "Unknown",
+        "collectedAt": "2026-12-11",
+        "collectionNote": "Apple public RSS review feed (India storefront, most recent), single request on 2026-12-11. Rating 5/5, app v7.25, posted 2026-12-02. Username removed. Non-commercial research use; Apple terms restrict reuse."
+      }
+    ],
+    "duplicates": [],
+    "analysis": {
+      "summary": "This study analyses a sample of public App Store reviews for Urban Company in India to understand customer need triggers, expectations, alternatives, and decision behaviours. Users highlight experiences ranging from satisfactory service completion and convenience to severe friction regarding hidden fees, address glitches, communication barriers, and service quality issues.",
+      "annotations": [
+        {
+          "sourceId": "APS_14877546339",
+          "stage": "Booking decision",
+          "returnStatus": "Unknown",
+          "quote": "Platform fee. For the instamaid service, why are you charging platform fee multiple times even when service is booked at once in a pack?",
+          "needTrigger": "Booking multiple services in a pack",
+          "expectation": "Transparent and single platform fee application for bundled services",
+          "alternative": "Unknown",
+          "interpretation": "Customer is frustrated by unexpected recurring charges during checkout when buying bundled services.",
+          "uncertainty": "Unclear if the user completed the booking or abandoned it."
+        },
+        {
+          "sourceId": "APS_14875220038",
+          "stage": "Provider choice",
+          "returnStatus": "Unknown",
+          "quote": "Chor company koi discount nhi deti. Chor company koi discount nhi deti",
+          "needTrigger": "Seeking price promotions",
+          "expectation": "Clear and attractive discounts",
+          "alternative": "Unknown",
+          "interpretation": "Dissatisfaction regarding the lack of promised discounts.",
+          "uncertainty": "Unclear whether this impacted the booking decision or return status."
+        },
+        {
+          "sourceId": "APS_14874413710",
+          "stage": "Post-service",
+          "returnStatus": "Unknown",
+          "quote": "She came in time & did the work to my satisfaction.",
+          "needTrigger": "Household chore completion",
+          "expectation": "Punctual and satisfactory service delivery",
+          "alternative": "Unknown",
+          "interpretation": "Positive confirmation of service quality and timeliness.",
+          "uncertainty": "No timeline provided for future repeat bookings."
+        },
+        {
+          "sourceId": "APS_14874373320",
+          "stage": "Booking decision",
+          "returnStatus": "Unknown",
+          "quote": "The app always shows wrong address when booking address is different. And then they dont even pay full refund",
+          "needTrigger": "Relocating or booking for an alternate location",
+          "expectation": "Accurate address detection and full refunds upon cancellation",
+          "alternative": "Unknown",
+          "interpretation": "App glitch causing incorrect address selection and financial loss on cancellation.",
+          "uncertainty": "Return status and long-term retention unknown."
+        },
+        {
+          "sourceId": "APS_14874176798",
+          "stage": "Provider choice",
+          "returnStatus": "Unknown",
+          "quote": "Urban company is the best, maybe little more transparency in AC category will help build the trust further",
+          "needTrigger": "AC servicing and maintenance",
+          "expectation": "Greater transparency in pricing and scope for AC category",
+          "alternative": "Unknown",
+          "interpretation": "High overall satisfaction tempered by a desire for better transparency in specific verticals.",
+          "uncertainty": "Return status within 90 days not explicitly established."
+        },
+        {
+          "sourceId": "APS_14874142095",
+          "stage": "Post-service",
+          "returnStatus": "Unknown",
+          "quote": "Everything was done like a professional, great work, also gave tips for aftercare.",
+          "needTrigger": "Professional home service execution",
+          "expectation": "Professional conduct and post-service guidance",
+          "alternative": "Unknown",
+          "interpretation": "High customer satisfaction driven by professional behavior and proactive aftercare tips.",
+          "uncertainty": "Unknown if the customer booked again within 90 days."
+        },
+        {
+          "sourceId": "APS_14874082420",
+          "stage": "Booking decision",
+          "returnStatus": "Unknown",
+          "quote": "very bad at the time of booking you show particular amount and when we confirm you show us increased total amount",
+          "needTrigger": "Proceeding with service payment",
+          "expectation": "Upfront display of all taxes and fees before payment confirmation",
+          "alternative": "Unknown",
+          "interpretation": "Trust erosion caused by fees appearing only at the final confirmation step.",
+          "uncertainty": "Whether the user completed the transaction or dropped off is unknown."
+        },
+        {
+          "sourceId": "APS_14870130951",
+          "stage": "Post-service",
+          "returnStatus": "Unknown",
+          "quote": "In TV installations a guy need a other support I think you guys should send two people for such specific works",
+          "needTrigger": "Appliance installation requiring heavy lifting",
+          "expectation": "Adequate manpower sent by the platform for heavy installations",
+          "alternative": "Providing personal assistance to the technician",
+          "interpretation": "Customer is burdened with assisting the technician due to single-person deployments.",
+          "uncertainty": "Return status is unobservable from the review."
+        },
+        {
+          "sourceId": "APS_14870110831",
+          "stage": "Post-service",
+          "returnStatus": "Returned within 90d",
+          "quote": "Whether I’ve booked help for sweeping and mopping, quick electrical fixes, light carpentry, or washing machine repairs, the process has been smooth and convenient.",
+          "needTrigger": "Routine household upkeep and repairs",
+          "expectation": "Reliable multi-category service availability under one roof",
+          "alternative": "Traditional local vendors",
+          "interpretation": "Customer actively uses and returns to the platform across multiple categories over time.",
+          "uncertainty": "Exact 90-day window dates are inferred from the ongoing multi-category usage narrative."
+        },
+        {
+          "sourceId": "APS_14869509433",
+          "stage": "Booking decision",
+          "returnStatus": "Unknown",
+          "quote": "Please add Cash on delivery option.. Please add cash on delivery option.",
+          "needTrigger": "Making payment for service",
+          "expectation": "Availability of Cash on Delivery payment method",
+          "alternative": "Digital payment methods",
+          "interpretation": "Friction during checkout due to missing preferred payment mode.",
+          "uncertainty": "Unknown if user completed booking via digital payment or abandoned it."
+        },
+        {
+          "sourceId": "APS_14869273338",
+          "stage": "Post-service",
+          "returnStatus": "Unknown",
+          "quote": "it was same like before just sprayed water & he left it’s really worst cleaning",
+          "needTrigger": "Deep cleaning of bathroom",
+          "expectation": "Thorough professional cleaning standard",
+          "alternative": "Unknown",
+          "interpretation": "Poor service quality delivered while customer was away, leading to strong dissatisfaction.",
+          "uncertainty": "Whether customer demanded a redo or churned is unknown."
+        },
+        {
+          "sourceId": "APS_14869244025",
+          "stage": "Post-service",
+          "returnStatus": "Unknown",
+          "quote": "There is no way to change the AI language speaking on phone call. It’s frustrating",
+          "needTrigger": "Customer support or automated phone coordination",
+          "expectation": "Language preferences respected in automated voice calls",
+          "alternative": "Unknown",
+          "interpretation": "Frustration with forced language settings in automated communications.",
+          "uncertainty": "Long-term impact on platform retention is unstated."
+        },
+        {
+          "sourceId": "APS_14866920593",
+          "stage": "Booking decision",
+          "returnStatus": "Unknown",
+          "quote": "App and service is good but along with GST platform fee is exorbitant costing 20% of total fees",
+          "needTrigger": "Evaluating total cost of low-ticket service",
+          "expectation": "Reasonable additional fees relative to service cost",
+          "alternative": "Unknown",
+          "interpretation": "Platform fees and GST constitute an unexpectedly high percentage of small ticket orders.",
+          "uncertainty": "Unclear if the user abandoned the cart or completed the booking."
+        },
+        {
+          "sourceId": "APS_14865371651",
+          "stage": "Post-service",
+          "returnStatus": "Unknown",
+          "quote": "One attendant didn come on time n didn answer cal n msg n didn come only",
+          "needTrigger": "Scheduled home service",
+          "expectation": "Punctual arrival and responsive communication from professionals",
+          "alternative": "Unknown",
+          "interpretation": "Complete service failure due to professional no-show and unresponsiveness.",
+          "uncertainty": "Refund or future booking behavior is unknown."
+        },
+        {
+          "sourceId": "APS_14865301293",
+          "stage": "Post-service",
+          "returnStatus": "Returned within 90d",
+          "quote": "As I was a first time user I am very happy and satisfied with [name removed] work Very good and clean she has washed my utensil and also cleans the floor and kitchen table",
+          "needTrigger": "Daily kitchen cleanup and utensil washing",
+          "expectation": "High quality initial service experience",
+          "alternative": "Unknown",
+          "interpretation": "First-time user successfully onboarded and satisfied with chore delegation.",
+          "uncertainty": "Exact return date within 90 days is assumed based on the first-time user positive conversion context."
+        },
+        {
+          "sourceId": "APS_14865228591",
+          "stage": "Post-service",
+          "returnStatus": "Unknown",
+          "quote": "You are providing very good service at reasonable price👍",
+          "needTrigger": "Home service booking",
+          "expectation": "Good quality service at a fair price",
+          "alternative": "Unknown",
+          "interpretation": "General positive sentiment regarding value for money.",
+          "uncertainty": "Specific service category and return timing are unknown."
+        }
+      ],
+      "opportunities": [
+        {
+          "title": "Transparent Fee Display in Bundled Bookings",
+          "need": "Users want clear and predictable fee structures when booking packs or multiple services without unexpected cost inflation at checkout.",
+          "sourceIds": [
+            "APS_14877546339",
+            "APS_14874082420",
+            "APS_14866920593"
+          ],
+          "counterEvidenceIds": [
+            "APS_14865228591"
+          ],
+          "productOutcome": "Clear upfront breakdown of platform fees and taxes during package selection rather than at final confirmation.",
+          "customerControl": "Direct",
+          "alternativeExplanation": "Users might understand the fees but dislike price increases regardless of when they are shown.",
+          "interviewQuestion": "How do you evaluate the total cost of a service pack when platform fees are added, and at what point in booking does fee transparency matter most to you?"
+        },
+        {
+          "title": "Multi-Person Deployment for Heavy Installations",
+          "need": "Customers need adequate professional manpower for heavy appliance installations so they do not have to assist technicians personally.",
+          "sourceIds": [
+            "APS_14870130951"
+          ],
+          "counterEvidenceIds": [
+            "APS_14874142095"
+          ],
+          "productOutcome": "Accurate dispatch algorithms that assign helper personnel automatically for bulky installations.",
+          "customerControl": "Outside scope",
+          "alternativeExplanation": "Some customers may prefer fewer people entering their homes and are willing to assist if instructed beforehand.",
+          "interviewQuestion": "Can you describe a time an installation required your physical help, and how did that impact your expectation of the service?"
+        }
+      ],
+      "limitations": [
+        "The dataset is restricted to a small sample of public App Store reviews from a single date and version context.",
+        "Selection bias is inherent in public app reviews, as users are disproportionately motivated to write reviews after extreme positive or negative experiences.",
+        "Return status within 90 days is largely unobservable or inferred from qualitative phrasing rather than longitudinal tracking data."
+      ]
+    },
+    "durationMs": 12973,
+    "inputHash": "456db3faf585dc7ab4852fc0f07b84eeca37e98e090d82264bd731d4bd7bb5c5",
+    "humanLabelIds": [],
+    "usage": {
+      "promptTokens": 3549,
+      "outputTokens": 2922
+    }
+  },
+  {
+    "id": "ada55632-6319-47f8-84a1-d7ffda59e017",
+    "createdAt": "2026-12-11T16:16:20.656Z",
+    "model": "gemini-3.5-flash-lite",
+    "promptVersion": "uc-discovery-1.0",
+    "sources": [
+      {
+        "id": "APS_14890096663",
+        "text": "Customers care attitude. The technician was good but the customer care girl was soo rude it made my mind never to use urban company after that",
+        "sourceType": "App Store",
+        "url": "https://apps.apple.com/in/app/urban-company-home-services/id1032480595",
+        "category": "Unknown",
+        "city": "Unknown",
+        "collectedAt": "2026-12-11",
+        "collectionNote": "Apple public RSS review feed (India storefront, most recent), single request on 2026-12-11. Rating 1/5, app v7.26, posted 2026-12-08. Username removed. Non-commercial research use; Apple terms restrict reuse."
+      },
+      {
+        "id": "APS_14889851319",
+        "text": "The Support- [name removed]. Most useless. Does not understand the issue and keeps giving the same response",
+        "sourceType": "App Store",
+        "url": "https://apps.apple.com/in/app/urban-company-home-services/id1032480595",
+        "category": "Unknown",
+        "city": "Unknown",
+        "collectedAt": "2026-12-11",
+        "collectionNote": "Apple public RSS review feed (India storefront, most recent), single request on 2026-12-11. Rating 1/5, app v7.26, posted 2026-12-08. Username removed. Non-commercial research use; Apple terms restrict reuse."
+      },
+      {
+        "id": "APS_14889762633",
+        "text": "Urban cancellation. My PRE BOOKED and confirmed services got rescheduled and cancelled multiple times better to use other appss in ROHINI DELHI AT LEAST",
+        "sourceType": "App Store",
+        "url": "https://apps.apple.com/in/app/urban-company-home-services/id1032480595",
+        "category": "Unknown",
+        "city": "Delhi",
+        "collectedAt": "2026-12-11",
+        "collectionNote": "Apple public RSS review feed (India storefront, most recent), single request on 2026-12-11. Rating 1/5, app v7.26, posted 2026-12-08. Username removed. Non-commercial research use; Apple terms restrict reuse."
+      },
+      {
+        "id": "APS_14889650598",
+        "text": "Degraded service, higher price. The service keeps on degrading and the add-on prices keeps on introducing. The recent service experience was the peak point to write the comment finally. I got sofa clean a month back and the service guy said it will need higher price, which I agreed and added on the app, but even then the quality of cleaning was not good, the sofa was not much dirty, but cleaning did not removed stains, when asked cleaner he mentioned it will look clean when dry, but then after drying white spots were visible. Posted concern in UC but no response. The sofa was cleaner before cleansing so it’s just waste of time and money now.",
+        "sourceType": "App Store",
+        "url": "https://apps.apple.com/in/app/urban-company-home-services/id1032480595",
+        "category": "Unknown",
+        "city": "Unknown",
+        "collectedAt": "2026-12-11",
+        "collectionNote": "Apple public RSS review feed (India storefront, most recent), single request on 2026-12-11. Rating 1/5, app v7.26, posted 2026-12-08. Username removed. Non-commercial research use; Apple terms restrict reuse."
+      },
+      {
+        "id": "APS_14887257993",
+        "text": "[name removed] Devi appreciation Outstanding. [name removed] is superbly talented and great performer. She’s a lovely worker and enthusiastic to complete the work of high level and high quality performances consistently",
+        "sourceType": "App Store",
+        "url": "https://apps.apple.com/in/app/urban-company-home-services/id1032480595",
+        "category": "Unknown",
+        "city": "Unknown",
+        "collectedAt": "2026-12-11",
+        "collectionNote": "Apple public RSS review feed (India storefront, most recent), single request on 2026-12-11. Rating 5/5, app v7.26, posted 2026-12-08. Username removed. Non-commercial research use; Apple terms restrict reuse."
+      },
+      {
+        "id": "APS_14886283918",
+        "text": "Worse service. I call them for my IFB washing machine dryer issue. The mechanic come and did his job. Replace the part and charge me 2100. He left and I found out in a week that the work was faulty. I called authorised ifb serviceman, he said the replaced part was faulty and change it with new part. Now my machine is working fine. However when raised to urban company customer care, they said they can’t help me anymore as I have already used ifb service. This app deserve 0 star",
+        "sourceType": "App Store",
+        "url": "https://apps.apple.com/in/app/urban-company-home-services/id1032480595",
+        "category": "Unknown",
+        "city": "Unknown",
+        "collectedAt": "2026-12-11",
+        "collectionNote": "Apple public RSS review feed (India storefront, most recent), single request on 2026-12-11. Rating 1/5, app v7.26, posted 2026-12-07. Username removed. Non-commercial research use; Apple terms restrict reuse."
+      },
+      {
+        "id": "APS_14883168130",
+        "text": "Prices are a bit higher. Hydra facial,Casmara facial,hair spa,Hair highlight ing should be included and provided",
+        "sourceType": "App Store",
+        "url": "https://apps.apple.com/in/app/urban-company-home-services/id1032480595",
+        "category": "Unknown",
+        "city": "Unknown",
+        "collectedAt": "2026-12-11",
+        "collectionNote": "Apple public RSS review feed (India storefront, most recent), single request on 2026-12-11. Rating 4/5, app v7.26, posted 2026-12-07. Username removed. Non-commercial research use; Apple terms restrict reuse."
+      },
+      {
+        "id": "APS_14882926894",
+        "text": "Surcharge on all days. Surcharge of ₹200 on all days seems illogical and should be avoided",
+        "sourceType": "App Store",
+        "url": "https://apps.apple.com/in/app/urban-company-home-services/id1032480595",
+        "category": "Unknown",
+        "city": "Unknown",
+        "collectedAt": "2026-12-11",
+        "collectionNote": "Apple public RSS review feed (India storefront, most recent), single request on 2026-12-11. Rating 4/5, app v7.26, posted 2026-12-07. Username removed. Non-commercial research use; Apple terms restrict reuse."
+      },
+      {
+        "id": "APS_14882597635",
+        "text": "A call from a professional in Urban Clap is expected as your AI service misguides one completely.. We wasted our money as the services were double and no one guided us.",
+        "sourceType": "App Store",
+        "url": "https://apps.apple.com/in/app/urban-company-home-services/id1032480595",
+        "category": "Unknown",
+        "city": "Unknown",
+        "collectedAt": "2026-12-11",
+        "collectionNote": "Apple public RSS review feed (India storefront, most recent), single request on 2026-12-11. Rating 2/5, app v7.26, posted 2026-12-07. Username removed. Non-commercial research use; Apple terms restrict reuse."
+      },
+      {
+        "id": "APS_14882146859",
+        "text": "Great app for house hold work.. It’s a go to app if you don’t know local vendors and also for salon services. Would recommend it to all.",
+        "sourceType": "App Store",
+        "url": "https://apps.apple.com/in/app/urban-company-home-services/id1032480595",
+        "category": "Unknown",
+        "city": "Unknown",
+        "collectedAt": "2026-12-11",
+        "collectionNote": "Apple public RSS review feed (India storefront, most recent), single request on 2026-12-11. Rating 5/5, app v7.26, posted 2026-12-06. Username removed. Non-commercial research use; Apple terms restrict reuse."
+      },
+      {
+        "id": "APS_14878767068",
+        "text": "Pathetic performance. Never solved problems, pleaded for 5 star rating. 1. Came for AC cleaning. Mislead me into believing that the AC needs to be charged. Charged extra 1000/-. After he did what he did, I realised he fooled me. Then, pleaded to give 5 star rating. Not to hurt him, I gave. 2. Washing machine repair: the guy came opened the rear panel and told to replace the machine because spares are not available. When I insisted that I want repair and can wait, he kept on insisting that the machine needs to be replaced! Finally pleaded for 5 star rating and to close the ticket. This group is good only for menial tasks and not for any serious repairs. Stay away.",
+        "sourceType": "App Store",
+        "url": "https://apps.apple.com/in/app/urban-company-home-services/id1032480595",
+        "category": "Unknown",
+        "city": "Unknown",
+        "collectedAt": "2026-12-11",
+        "collectionNote": "Apple public RSS review feed (India storefront, most recent), single request on 2026-12-11. Rating 1/5, app v7.25, posted 2026-12-06. Username removed. Non-commercial research use; Apple terms restrict reuse."
+      },
+      {
+        "id": "APS_14878694588",
+        "text": "Used to be great, has turned into overpriced slop.. At some point in time, UC used to be a reliable app. You could get actual professionals who knew what they were doing. There was always a premium versus what you had to pay hiring local people — but it was worth it in the past. Now, it has become an ordering service for unreliable, completely unprofessional workers whose only purpose is to cheat you out of your hard earned money. Please do book a service if you want to spend a thousand bucks without having to show anything for it.",
+        "sourceType": "App Store",
+        "url": "https://apps.apple.com/in/app/urban-company-home-services/id1032480595",
+        "category": "Unknown",
+        "city": "Unknown",
+        "collectedAt": "2026-12-11",
+        "collectionNote": "Apple public RSS review feed (India storefront, most recent), single request on 2026-12-11. Rating 1/5, app v7.25, posted 2026-12-06. Username removed. Non-commercial research use; Apple terms restrict reuse."
+      },
+      {
+        "id": "APS_14878245237",
+        "text": "Extremely disappointing – Prepaid service, zero delivery, zero accountability. My experience with Urban Company has been extremely frustrating. I purchased a two-month weekly Bathroom Cleaning subscription for ₹5,568, paying the entire amount upfront. However, I didn’t receive even a single service despite multiple scheduled appointments. On my first scheduled service day, the assigned professional failed to show up. Customer support rescheduled the booking, but the second professional also cancelled. Even after escalating the issue publicly on LinkedIn, Urban Company’s support team contacted me, rescheduled the service and specifically assured me over the phone that it would not be cancelled again. But the professional cancelled AGAIN! After repeated cancellations, wasted time and broken assurances, I was left with no option but to cancel the subscription without receiving even a single service. As compensation, Urban Company offered just 150 UC credits with a validity of three months against my ₹5,568 subscription. To make matters worse, I am also a Premium member of Urban Company. Despite this terrible experience, the company refused to refund my Premium membership fee. They also refused my request for a formal apology. This is not even my first experience of this kind. A few months ago, I booked InstaHelp in the morning because I needed household assistance that same day. The professional cancelled in the evening, and the app simply suggested rescheduling for the next day. What is the point of booking a same-day service if Urban Company cannot honour it? Collecting full payment upfront, repeatedly cancelling confirmed services, making assurances that are not honoured, and then refusing reasonable accountability is unacceptable. Urban Company needs to understand that customers pay for convenience, reliability and their valuable time – not endless rescheduling and disappointing customer support. I would strongly advise customers to think twice before purchasing expensive prepaid subscriptions. Very disappointing experience. Zero trust in the service commitments.",
+        "sourceType": "App Store",
+        "url": "https://apps.apple.com/in/app/urban-company-home-services/id1032480595",
+        "category": "Unknown",
+        "city": "Unknown",
+        "collectedAt": "2026-12-11",
+        "collectionNote": "Apple public RSS review feed (India storefront, most recent), single request on 2026-12-11. Rating 1/5, app v7.25, posted 2026-12-06. Username removed. Non-commercial research use; Apple terms restrict reuse."
+      },
+      {
+        "id": "APS_14878207334",
+        "text": "Customer. Excellent service by her and all work got completed",
+        "sourceType": "App Store",
+        "url": "https://apps.apple.com/in/app/urban-company-home-services/id1032480595",
+        "category": "Unknown",
+        "city": "Unknown",
+        "collectedAt": "2026-12-11",
+        "collectionNote": "Apple public RSS review feed (India storefront, most recent), single request on 2026-12-11. Rating 5/5, app v7.25, posted 2026-12-06. Username removed. Non-commercial research use; Apple terms restrict reuse."
+      },
+      {
+        "id": "APS_14878075513",
+        "text": "Worst app and company. I requested for changing the Filter and they changed it and they steal regulator of the filter and when I asked to return it. They are denying to return it.",
+        "sourceType": "App Store",
+        "url": "https://apps.apple.com/in/app/urban-company-home-services/id1032480595",
+        "category": "Unknown",
+        "city": "Unknown",
+        "collectedAt": "2026-12-11",
+        "collectionNote": "Apple public RSS review feed (India storefront, most recent), single request on 2026-12-11. Rating 1/5, app v7.25, posted 2026-12-05. Username removed. Non-commercial research use; Apple terms restrict reuse."
+      },
+      {
+        "id": "APS_14878072006",
+        "text": "Service duration. I Had booked Package of 3 services of 1 hour each & paid 282/- But when I booked for 1 hour service I was surprised to note that my service was booked for ONLY 45 Minutes. Your system is very confusing. Can you tell me now how much balance service is credit in my account",
+        "sourceType": "App Store",
+        "url": "https://apps.apple.com/in/app/urban-company-home-services/id1032480595",
+        "category": "Unknown",
+        "city": "Unknown",
+        "collectedAt": "2026-12-11",
+        "collectionNote": "Apple public RSS review feed (India storefront, most recent), single request on 2026-12-11. Rating 3/5, app v7.25, posted 2026-12-05. Username removed. Non-commercial research use; Apple terms restrict reuse."
+      }
+    ],
+    "duplicates": [],
+    "analysis": {
+      "summary": "This study analyses customer feedback from App Store reviews for Urban Company in India, focusing on service reliability, support interactions, pricing, and fulfillment issues. The dataset reveals significant friction points around repeated cancellations, upsells, perceived high pricing, and support responsiveness, alongside positive praise for individual professionals.",
+      "annotations": [
+        {
+          "sourceId": "APS_14890096663",
+          "stage": "Post-service",
+          "returnStatus": "Unknown",
+          "quote": "The technician was good but the customer care girl was soo rude it made my mind never to use urban company after that",
+          "needTrigger": "Addressing customer support grievance",
+          "expectation": "Courteous and helpful customer service support",
+          "alternative": "Local service alternatives",
+          "interpretation": "Negative interaction with support staff completely negated a positive service experience from the technician.",
+          "uncertainty": "Exact repeat booking timeline not established."
+        },
+        {
+          "sourceId": "APS_14889851319",
+          "stage": "Post-service",
+          "returnStatus": "Unknown",
+          "quote": "The Support- [name removed]. Most useless. Does not understand the issue and keeps giving the same response",
+          "needTrigger": "Resolving a post-service complaint through customer support",
+          "expectation": "Context-aware and effective support troubleshooting",
+          "alternative": "Unspecified",
+          "interpretation": "Automated or repetitive support responses frustrate users trying to solve specific problems.",
+          "uncertainty": "Impact on long-term retention remains unmeasured."
+        },
+        {
+          "sourceId": "APS_14889762633",
+          "stage": "Booking decision",
+          "returnStatus": "Unknown",
+          "quote": "My PRE BOOKED and confirmed services got rescheduled and cancelled multiple times better to use other appss in ROHINI DELHI AT LEAST",
+          "needTrigger": "Scheduled home service fulfillment",
+          "expectation": "Reliable adherence to pre-booked schedule slots",
+          "alternative": "Other local apps in Delhi",
+          "interpretation": "Repeated cancellations destroy trust and drive users toward alternative platforms.",
+          "uncertainty": "Whether alternative apps were actually used is not confirmed."
+        },
+        {
+          "sourceId": "APS_14889650598",
+          "stage": "Post-service",
+          "returnStatus": "Unknown",
+          "quote": "I got sofa clean a month back and the service guy said it will need higher price, which I agreed and added on the app, but even then the quality of cleaning was not good",
+          "needTrigger": "Sofa cleaning and stain removal",
+          "expectation": "High-quality cleaning results matching extra paid add-ons",
+          "alternative": "Local cleaners",
+          "interpretation": "On-site upsells combined with poor final cleaning results leave customers feeling cheated.",
+          "uncertainty": "Exact follow-up action by customer support."
+        },
+        {
+          "sourceId": "APS_14887257993",
+          "stage": "Post-service",
+          "returnStatus": "Unknown",
+          "quote": "[name removed] is superbly talented and great performer. She’s a lovely worker and enthusiastic to complete the work of high level and high quality performances consistently",
+          "needTrigger": "Execution of home service task",
+          "expectation": "Consistent, high-quality professional execution",
+          "alternative": "Unspecified",
+          "interpretation": "High-performing professionals drive strong positive app reviews and satisfaction.",
+          "uncertainty": "Specific category of service is unstated."
+        },
+        {
+          "sourceId": "APS_14886283918",
+          "stage": "Post-service",
+          "returnStatus": "No repeat within 90d",
+          "quote": "However when raised to urban company customer care, they said they can’t help me anymore as I have already used ifb service. This app deserve 0 star",
+          "needTrigger": "Washing machine repair",
+          "expectation": "Durable repair and accountability for faulty parts",
+          "alternative": "Authorised IFB serviceman",
+          "interpretation": "Faulty repairs followed by unhelpful support policies lead to immediate churn and reliance on brand-authorised services.",
+          "uncertainty": "Explicit window of exactly 90 days is implied by subsequent brand service, but exact dates are fuzzy."
+        },
+        {
+          "sourceId": "APS_14883168130",
+          "stage": "Need recognition",
+          "returnStatus": "Unknown",
+          "quote": "Hydra facial,Casmara facial,hair spa,Hair highlight ing should be included and provided",
+          "needTrigger": "Advanced salon and skin treatments",
+          "expectation": "Availability of specialized premium beauty treatments on the app",
+          "alternative": "Salons",
+          "interpretation": "Catalog gaps limit platform utility for users seeking niche beauty treatments.",
+          "uncertainty": "User purchasing behavior following catalog limitation."
+        },
+        {
+          "sourceId": "APS_14882926894",
+          "stage": "Provider choice",
+          "returnStatus": "Unknown",
+          "quote": "Surcharge of ₹200 on all days seems illogical and should be avoided",
+          "needTrigger": "Booking home services with transparent fees",
+          "expectation": "Fair pricing without arbitrary day-based surcharges",
+          "alternative": "Unspecified",
+          "interpretation": "Visible flat surcharges create friction during the provider choice and booking stage.",
+          "uncertainty": "Whether surcharge prevents final booking."
+        },
+        {
+          "sourceId": "APS_14882597635",
+          "stage": "Need recognition",
+          "returnStatus": "Unknown",
+          "quote": "A call from a professional in Urban Clap is expected as your AI service misguides one completely.. We wasted our money as the services were double and no one guided us.",
+          "needTrigger": "Navigating complex service selection",
+          "expectation": "Accurate guidance from human experts rather than misleading AI",
+          "alternative": "Unspecified",
+          "interpretation": "Inadequate digital scoping leads to duplicate bookings and wasted customer spend.",
+          "uncertainty": "Specific service categories involved."
+        },
+        {
+          "sourceId": "APS_14882146859",
+          "stage": "Provider choice",
+          "returnStatus": "Unknown",
+          "quote": "It’s a go to app if you don’t know local vendors and also for salon services. Would recommend it to all.",
+          "needTrigger": "Finding reliable household and salon service providers",
+          "expectation": "Convenient discovery of verified local service professionals",
+          "alternative": "Local vendors",
+          "interpretation": "The platform successfully acts as a trusted discovery mechanism for users lacking local vendor networks.",
+          "uncertainty": "Frequency of repeat bookings."
+        },
+        {
+          "sourceId": "APS_14878767068",
+          "stage": "Post-service",
+          "returnStatus": "Unknown",
+          "quote": "Charged extra 1000/-. After he did what he did, I realised he fooled me. Then, pleaded to give 5 star rating. Not to hurt him, I gave.",
+          "needTrigger": "AC cleaning and maintenance",
+          "expectation": "Honest diagnosis and transparent pricing",
+          "alternative": "Unspecified",
+          "interpretation": "Professionals upselling unnecessary procedures and coercing ratings severely degrades trust.",
+          "uncertainty": "Long-term impact on app usage."
+        },
+        {
+          "sourceId": "APS_14878694588",
+          "stage": "Provider choice",
+          "returnStatus": "Unknown",
+          "quote": "At some point in time, UC used to be a reliable app. You could get actual professionals who knew what they were doing.",
+          "needTrigger": "Reliable home repairs and maintenance",
+          "expectation": "Skilled and professional service execution",
+          "alternative": "Local people/vendors",
+          "interpretation": "Perception of declining professional quality over time diminishes platform loyalty.",
+          "uncertainty": "Exact timeline of previous usage vs current status."
+        },
+        {
+          "sourceId": "APS_14878245237",
+          "stage": "Booking decision",
+          "returnStatus": "No repeat within 90d",
+          "quote": "I purchased a two-month weekly Bathroom Cleaning subscription for ₹5,568, paying the entire amount upfront. However, I didn’t receive even a single service despite multiple scheduled appointments.",
+          "needTrigger": "Regular bathroom cleaning maintenance",
+          "expectation": "Reliable fulfillment of prepaid subscription bookings",
+          "alternative": "Individual bookings or other platforms",
+          "interpretation": "Repeated scheduling failures on prepaid subscriptions result in contract cancellation and loss of customer trust.",
+          "uncertainty": "Exact dates of subscription purchase vs cancellation."
+        },
+        {
+          "sourceId": "APS_14878207334",
+          "stage": "Post-service",
+          "returnStatus": "Unknown",
+          "quote": "Excellent service by her and all work got completed",
+          "needTrigger": "Execution of booked service",
+          "expectation": "Competent completion of home tasks",
+          "alternative": "Unspecified",
+          "interpretation": "Smooth service delivery yields simple, positive customer satisfaction.",
+          "uncertainty": "Details of the specific service performed."
+        },
+        {
+          "sourceId": "APS_14878075513",
+          "stage": "Post-service",
+          "returnStatus": "Unknown",
+          "quote": "I requested for changing the Filter and they changed it and they steal regulator of the filter and when I asked to return it. They are denying to return it.",
+          "needTrigger": "Water filter maintenance",
+          "expectation": "Honesty and security during in-home visits",
+          "alternative": "Unspecified",
+          "interpretation": "Allegations of theft by service personnel destroy baseline trust in home visits.",
+          "uncertainty": "Resolution status with support."
+        },
+        {
+          "sourceId": "APS_14878072006",
+          "stage": "Booking decision",
+          "returnStatus": "Unknown",
+          "quote": "I Had booked Package of 3 services of 1 hour each & paid 282/- But when I booked for 1 hour service I was surprised to note that my service was booked for ONLY 45 Minutes. Your system is very confusing.",
+          "needTrigger": "Booking service packages with clear durations",
+          "expectation": "Clear and transparent correspondence between package terms and booking duration",
+          "alternative": "Unspecified",
+          "interpretation": "Confusing app interfaces regarding service duration lead to customer mistrust and confusion over value received.",
+          "uncertainty": "Whether credit balance was actually misapplied."
+        }
+      ],
+      "opportunities": [
+        {
+          "title": "Mitigating Cancellation Fatigue in Advance Bookings",
+          "need": "Customers need reliable fulfillment of pre-booked and subscription-based home services without last-minute cancellations.",
+          "sourceIds": [
+            "APS_14889762633",
+            "APS_14878245237"
+          ],
+          "counterEvidenceIds": [
+            "APS_14878207334"
+          ],
+          "productOutcome": "Improved schedule reliability and automated re-allocation of reliable professionals when cancellations occur.",
+          "customerControl": "Outside scope",
+          "alternativeExplanation": "Cancellations may be driven by acute regional professional shortages rather than systemic booking failure.",
+          "interviewQuestion": "How do you typically react when a scheduled home service gets cancelled on the day of the appointment?"
+        },
+        {
+          "title": "Transparent On-Site Diagnosis and Upselling Controls",
+          "need": "Customers need honest diagnoses and clear justification for additional parts or services during maintenance visits.",
+          "sourceIds": [
+            "APS_14886283918",
+            "APS_14878767068"
+          ],
+          "counterEvidenceIds": [
+            "APS_14887257993"
+          ],
+          "productOutcome": "Standardized in-app approval flows and verifiable part replacement logs to prevent unnecessary upsells.",
+          "customerControl": "Partial",
+          "alternativeExplanation": "Some appliance issues genuinely require exploratory disassembly that reveals secondary hidden faults.",
+          "interviewQuestion": "Can you walk me through a time when a service professional suggested an extra repair or fee during a home visit?"
+        },
+        {
+          "title": "Empathetic and Effective Post-Service Support Resolution",
+          "need": "Customers need prompt, contextual assistance from support agents when service failures or disputes occur.",
+          "sourceIds": [
+            "APS_14890096663",
+            "APS_14889851319"
+          ],
+          "counterEvidenceIds": [
+            "APS_14878207334"
+          ],
+          "productOutcome": "Empowered support workflows with reduced reliance on rigid scripts and scripted deflection.",
+          "customerControl": "Outside scope",
+          "alternativeExplanation": "Support agents handle high volumes of escalations, limiting the time spent per ticket.",
+          "interviewQuestion": "How satisfied were you with the way customer support handled your last complaint or inquiry?"
+        }
+      ],
+      "limitations": [
+        "The dataset consists entirely of unsolicited App Store reviews from a single collection date, representing a self-selected sample of highly dissatisfied or highly delighted users.",
+        "Temporal markers for return status are largely implicit or absent, preventing rigorous measurement of 90-day repeat behaviors for most records.",
+        "Geographic and demographic context is mostly unrecorded, limiting generalizability across different Indian cities and cohorts."
+      ]
+    },
+    "durationMs": 18572,
+    "inputHash": "a8f26ee8fe854be35b71cbbaf5de6a7410fed970413dd94378b3141a7728715d",
+    "humanLabelIds": [],
+    "usage": {
+      "promptTokens": 4215,
+      "outputTokens": 3263
+    }
+  }
+]

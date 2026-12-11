@@ -9,14 +9,14 @@ import { ProviderError } from "@/lib/gemini";
 import { readRequestJson, RequestError } from "@/lib/server-request";
 
 export const runtime = "nodejs";
-export const maxDuration = 90;
+export const maxDuration = 120;
 const response = (body: unknown, status = 200) =>
   Response.json(body, { status, headers: { "Cache-Control": "no-store" } });
 
 export async function POST(request: Request) {
   try {
     const parsed = bookingInputSchema.safeParse(
-      await readRequestJson(request, 40000),
+      await readRequestJson(request, 60000),
     );
     if (!parsed.success)
       return response(
@@ -28,7 +28,12 @@ export async function POST(request: Request) {
       return response(bookingSafetyResult(input));
     if (
       containsContactDetails(
-        `${input.job}\n${input.priorities}\n${input.city}\n${input.offerText}`,
+        [
+          input.job,
+          input.priorities,
+          input.city,
+          ...input.offers.map((offer) => offer.text),
+        ].join("\n"),
       )
     )
       return response(
@@ -38,8 +43,7 @@ export async function POST(request: Request) {
         },
         400,
       );
-    if (input.offerKind === "none")
-      return response(prepareQuestionsResult(input));
+    if (!input.offers.length) return response(prepareQuestionsResult(input));
     const key = process.env.GEMINI_API_KEY?.trim();
     if (!key)
       return response(

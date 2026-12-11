@@ -1,8 +1,22 @@
 # Urban Company Research Kit
 
-## Current Prototype: Before You Book
+## Current Prototype: Before You Book (v2.0)
 
-Open `/` for **nook. / Before You Book**, the revised customer prototype. `/research` remains the discovery engine. The earlier symptom-guide experiment is preserved at `/care`; it is no longer the main prototype.
+Open `/` for **nook. / Before You Book**. `/research` remains the discovery engine; `/care` holds the earlier symptom-guide experiment.
+
+**What changed in v2.0:** round-one testing showed the checker diagnosed problems but didn't tell people what to do. v2.0 turns it into a decision aid:
+
+1. **Bottom line first** — a plain verdict: *Looks like a fit*, *Ask first*, *Don't book as written*, or *Get a quote first*, with a one-paragraph reason.
+2. **Book only if they confirm** — the specific conditions that must hold before booking, drawn from the customer's own priorities.
+3. **Your options** — concrete next steps: ask for a smaller service, get another quote, ask for a matching slot, or wait. Not booking is presented as a valid outcome.
+4. **Ready-to-send message** — a provider message built from the job, priorities and open questions. Nothing is sent by the app.
+5. **Side-by-side comparison** — up to three offers (e.g. an app listing and a local vendor's quote) checked against the same needs, with the closer fit marked.
+
+**How the recommendation is made:** Gemini reads each offer separately and must quote its exact words for each of up to eight areas. Fixed, inspectable rules then turn those findings into the verdict, conditions and options — the AI does not choose for the customer. Areas the customer's words make decisive (scope and price always; timing, materials, preparation, follow-up, identity and precautions when mentioned) drive the verdict; others are listed as optional questions.
+
+**Reliability changes from round-one failures:** offers are checked one at a time, with up to two retries and back-off for temporary provider errors. A quote not found in the offer (e.g. the model quoting the customer's own job) is removed and that area downgraded, instead of rejecting the whole check; heavy mismatch still fails closed. If one option fails, the others still produce a result and the failure is stated. No-offer questions are generated on the device with no AI call.
+
+**Still out of scope:** it does not search providers, show live slots, guarantee prices or availability, certify safety, or book anything.
 
 The chosen hypothesis is narrower than a general troubleshooting assistant: people with a specific household task may struggle to see whether an offer covers the whole job and what preparation, materials, timing or extra cost remains their responsibility. Six user-relayed exploratory interviews informed this direction; they do not establish prevalence or a causal effect on retention. Particularly relevant evidence is P5's actual installation-provider choice, with supporting scope/readiness examples from P1, P3 and P6. Price competition, unavailable slots and landlord authority cannot be solved by wording alone.
 

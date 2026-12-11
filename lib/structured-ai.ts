@@ -11,7 +11,7 @@ class StructuredFormatError extends ProviderError {
 }
 
 type Options = {
-  maxAttempts?: 1 | 2;
+  maxAttempts?: number;
   onRetry?: (reason: "provider" | "format") => void;
 };
 
@@ -141,7 +141,7 @@ export async function generateStructured<T extends z.ZodType>(
       repairFormat = error instanceof StructuredFormatError;
       options.onRetry?.(repairFormat ? "format" : "provider");
       try {
-        await delay(500, undefined, { signal });
+        await delay(800 * attempt, undefined, { signal });
       } catch {
         throw new ProviderError(
           "The check was interrupted or timed out. Your input is unchanged.",
