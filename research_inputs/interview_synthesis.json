@@ -3,14 +3,14 @@
   "preparedOn": "2026-12-11",
   "preparedBy": "AI assistant; interpretations are separate from the reported answers in each participant file",
   "prototypeUpdate": {
-    "version": "booking-fit-1.0",
+    "version": "booking-fit-1.1",
     "selectedDirection": "Task-to-package fit and readiness check",
     "selectionReason": "A bounded customer-side intervention can distinguish stated scope, exclusions and unknown customer responsibilities without changing price or professional management. Direct non-return support is concentrated in P5; P1/P3/P6 supply relevant but not equivalent scope/preparation examples. This remains a hypothesis, not a proven cause or guaranteed retention lever.",
     "implementation": "Revised root prototype compares user-provided job/conditions with written or recalled provider terms, or prepares clarification questions when terms are absent. No catalog scraping, invented pricing, booking, provider messaging or purchase capability.",
     "availabilityUpdate": "On 11 December the coordinator reported that the previously proposed P1, P2 and P5 candidates were ready at any time. Exact individual sessions are not logged, original consent conditions remain applicable, and this does not override P6's January preference.",
-    "testStatus": "53 automated checks, the production build and local desktop/mobile browser checks pass. Live no-offer and offer-comparison technical cases were exercised. No actual participant task test or result has been recorded.",
+    "testStatus": "Three coordinator-reported round-one task attempts are now recorded: zero fully achieved goals, one partly achieved and two not achieved. Version 1.1 responds to those failures and has local technical verification, but no participant retest yet. Developer test files remain removed as requested.",
     "liveValidationCaveat": "Gemini returned transient 503 errors during some attempts. A live comparison also initially inferred an exclusion from missing scope; a regression test and conservative scope/price policy were added and the corrected case passed. These are technical checks, not human golden-set accuracy or user outcomes.",
-    "deploymentStatus": "Local only. User explicitly instructed not to deploy on 11 December 2026; no hosting/deployment call was made. Public submission links remain outstanding."
+    "deploymentStatus": "The user reports a publicly accessible deployment of the prior version. Version 1.1 changes are local only; the assistant has not deployed or updated the remote repository. The user must manually publish the updated files."
   },
   "sample": {
     "completedInterviews": 6,
@@ -18,16 +18,18 @@
     "selfReportedMatureNonReturners": ["P4", "P5", "P6"],
     "locations": { "Bengaluru": 5, "Pune": 1 },
     "humanGoldenLabelsCreated": 0,
-    "completedPrototypeTests": 0,
+    "completedPrototypeTests": 3,
+    "prototypeGoalOutcomes": { "fullyAchieved": 0, "partlyAchieved": 1, "notAchieved": 2, "source": "Coordinator-relayed round-one feedback; not independently observed" },
+    "prototypeFeedbackRecord": "mvp_feedback_round_01.json",
     "scheduledPrototypeTests": 0,
     "important": "The three-versus-three split is a purposively assembled research sample, NOT a 50% company retention rate. Reference months differ. No probability sampling, verified transactions, recordings or causal retention experiment are claimed."
   },
   "participants": [
-    { "id": "P1", "record": "interviews/P1.json", "city": "Pune", "lifetimeBookings": "About 8", "reference": "Early November 2026 bathroom cleaning", "outcome": "New paid geyser repair roughly three weeks later", "group": "Self-reported returner", "testTask": "Balcony cleaning decision", "testPreference": "Short weekend session with advance notice", "testStatus": "Willing; not scheduled or completed" },
-    { "id": "P2", "record": "interviews/P2.json", "city": "Bengaluru", "lifetimeBookings": "About 4-5", "reference": "First-half October 2026 purifier service", "outcome": "New paid sofa cleaning in late November", "group": "Self-reported returner", "testTask": "Curtain cleaning decision", "testPreference": "Short evening/weekend session around household schedule", "testStatus": "Willing; not scheduled or completed" },
+    { "id": "P1", "record": "interviews/P1.json", "city": "Pune", "lifetimeBookings": "About 8", "reference": "Early November 2026 bathroom cleaning", "outcome": "New paid geyser repair roughly three weeks later", "group": "Self-reported returner", "testTask": "Balcony cleaning decision", "testPreference": "Short weekend session with advance notice", "testStatus": "Round-one attempt reported; goal not achieved; version-1.1 retest pending" },
+    { "id": "P2", "record": "interviews/P2.json", "city": "Bengaluru", "lifetimeBookings": "About 4-5", "reference": "First-half October 2026 purifier service", "outcome": "New paid sofa cleaning in late November", "group": "Self-reported returner", "testTask": "Curtain cleaning decision", "testPreference": "Short evening/weekend session around household schedule", "testStatus": "Round-one attempt reported; goal not achieved; version-1.1 retest pending" },
     { "id": "P3", "record": "interviews/P3.json", "city": "Bengaluru", "lifetimeBookings": "About 10", "reference": "Late September 2026 pest control", "outcome": "New paid chimney cleaning seven or eight weeks later", "group": "Self-reported returner", "testTask": "Damp-wall issue, or residual pest concern", "testPreference": "Saturday morning", "testStatus": "Willing; not scheduled or completed; landlord/safety/warranty scope requires care" },
     { "id": "P4", "record": "interviews/P4.json", "city": "Bengaluru", "lifetimeBookings": "About 3", "reference": "July 2026 washing-machine repair", "outcome": "No subsequent UC booking reported through interview", "group": "Self-reported mature non-returner", "testTask": "Bathroom-ceiling concern", "testPreference": "Short session after 7 on weekdays or Sunday afternoon", "testStatus": "Willing; not scheduled or completed; explain that verified full-price quotes are not available" },
-    { "id": "P5", "record": "interviews/P5.json", "city": "Bengaluru", "lifetimeBookings": "About 4", "reference": "August 2026 furniture assembly", "outcome": "No later completed service; cancelled corrective revisit excluded", "group": "Self-reported mature non-returner", "testTask": "Mosquito-mesh decision", "testPreference": "Short weekend session or after 7 PM", "testStatus": "Willing; not scheduled or completed" },
+    { "id": "P5", "record": "interviews/P5.json", "city": "Bengaluru", "lifetimeBookings": "About 4", "reference": "August 2026 furniture assembly", "outcome": "No later completed service; cancelled corrective revisit excluded", "group": "Self-reported mature non-returner", "testTask": "Mosquito-mesh decision", "testPreference": "Short weekend session or after 7 PM", "testStatus": "Round-one attempt reported; goal partly achieved; version-1.1 retest pending" },
     { "id": "P6", "record": "interviews/P6.json", "city": "Bengaluru", "lifetimeBookings": "About 7-8", "reference": "Approximately 13-14 June 2026 full-home cleaning", "outcome": "No later UC booking; July salon need met by another provider", "group": "Self-reported mature non-returner", "testTask": "Planning a room repaint", "testPreference": "January after exams, weekday afternoons", "testStatus": "Not available within the stated submission window; do not count as a pre-deadline test" }
   ],
   "findings": [
@@ -98,11 +100,11 @@
     "Some later task examples fall outside the selected anchor's 90-day window, and extra bookings for already-returned participants would not change that anchor's binary outcome.",
     "Warranty/redo visits, attempted claims, cancellations, app openings and ratings are not qualifying completed repeat bookings.",
     "Statements such as would trust more, would pay more or would book together are hypothetical and are not measured conversion or willingness-to-pay results.",
-    "No hypothesis is proven by this sample; the existing nook prototype has not been validated by these interviews or tested with these people."
+    "No hypothesis is proven by this sample. Three subsequent task attempts were reported and exposed major failures; they do not establish retention lift. Version 1.1 has not yet been retested by participants."
   ],
   "nextActions": [
     "Choose one bounded customer-side problem using the evidence, counterexamples and constraints; do not defend the existing generic assistant by default.",
-    "Confirm short pre-deadline test sessions with at least three original participants who fit the selected segment and have a genuine task. P1, P2 and P5 are possible candidates, not a final tested sample.",
+    "After manual deployment of version 1.1, seek short retests from P1, P2 and P5 using the same actual tasks. Preserve their original goals and report both remaining failures and improvements.",
     "State what the prototype cannot verify, and measure actual task outcomes rather than asking whether users like the idea. Respect no-action outcomes and avoid unsafe or unnecessary service recommendations.",
     "Complete the separate human-labelled golden set, broader discovery coverage, public deployment, evidence-log sharing and final ten-slide PDF. None is replaced by six interviews."
   ]

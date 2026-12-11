@@ -8,25 +8,27 @@ The chosen hypothesis is narrower than a general troubleshooting assistant: peop
 
 ### Use the Prototype
 
-1. Describe the real job and any conditions. Choose when you are considering it and who can decide.
+1. Describe the real job and any conditions. Choose when you are considering it and who can decide. City is optional context for your brief, not a provider search or confirmation of local availability.
 2. Add de-identified text from a service listing/quote, clearly label a recollection, or choose **No details yet**. Do not invent an offer. The app does not open links, scrape UC or collect screenshots/documents.
-3. Review six checks: job scope, materials, preparation, timing/visits, price coverage and follow-up. Each interpretation is labelled as stated, excluded/mismatched, unclear or not stated. Source quotations are inspectable.
-4. Copy the job brief and questions if useful. Nothing is sent. If you obtain more details yourself, use **Update provider details** and rerun; changed statuses are shown against the previous check.
+3. With an offer, review six core areas plus identity/contact and household precautions when your input makes them relevant. The header distinguishes total areas reviewed from areas needing attention. Source quotations are inspectable. Without an offer, receive a local job brief and priority-specific questions instead of an empty comparison table.
+4. Copy the job brief and questions if useful. Nothing is sent on your behalf. Use **Edit provider details** to change or append text in the existing editor. Navigation alone preserves consent for unchanged input; edits require agreement again. Source-free briefs make no server or model request.
 5. Optionally save the check on this device or download it. Source text stays in browser memory unless explicitly saved. No access code is required, and the Gemini key remains on the server.
 
 ### AI and Safety Boundaries
 
-The model selects `compare_offer`, `prepare_questions`, `request_task_detail` or a safety stop. No-offer requests use one model call and keep every provider term unknown. Offer comparisons use a second bounded call. The server validates the schema, requires each dimension once and checks every quote against the actual supplied offer text. Literal matches do not prove a semantic interpretation, source authenticity or real-world fulfilment.
+Version `booking-fit-1.1` prepares source-free questions locally, with no model call. Supplied offers use one model comparison call rather than a separate planner and comparison. One bounded retry is allowed for an upstream temporary failure or invalid structured response; quota/auth errors are not retried. The request has a total deadline. Progress stages are streamed from actual server activity, with elapsed time rather than a made-up completion percentage. The model can request clarification or stop for safety. Named schema fields avoid fragile generated row counts and the former three-priority cap. Quotes must still match the supplied text; schema/quote checks do not prove semantic accuracy or provider truthfulness.
 
 A live technical check exposed an inferred exclusion for a balcony omitted from a room list. A conservative policy now weakens exclusions without explicit boundary cues to **Needs clarification**, and treats price coverage as unclear when the requested job's scope is not established. These English-language cue checks are incomplete heuristics, can weaken valid claims, and do not prove that remaining interpretations are correct. The adjustment appears in the exportable trace. It is not a human golden-set result.
 
 All stated information is still only a source claim. The app never declares a booking approved, invents price ranges, diagnoses repairs, chooses DIY chemicals, determines legal responsibility or guarantees availability. Shared/uncertain decision responsibility and later timing produce a pause/planning outcome, not pressure to buy. Safety wording can stop the flow without any server/model request in the browser, but this is not a comprehensive emergency detector.
 
-Both main paths have been exercised with live Gemini technical cases. Transient provider 503 responses were also observed and are surfaced without inventing results or discarding the user's input. Automated/browser fixtures are clearly synthetic and do not count as user research or a success-rate study.
+The original no-offer and comparison flows were exercised technically. Round-one participant feedback then exposed real failures: P1's comparison did not complete, P2 hit repeated format errors, and P5 only partly achieved the goal. P2's exact input reproduced a valid-JSON planner response containing four focus values where the runtime allowed three. Version 1.1 removes that redundant planner and uses named comparison fields. Local verification of the revised P2 input, representative P1/P5 cases, streaming, consent and responsive UI is technical evidence only, not a participant retest. Residual provider failures remain possible and must not be reported as successful checks.
 
 ### Test With P1, P2 and P5
 
-The coordinator reports these participants are ready, but no sessions or outcomes have been recorded. P6's separately stated January availability must not be silently moved before the deadline.
+Three coordinator-reported task sessions are recorded privately in `research_inputs/mvp_feedback_round_01.json`: zero goals fully achieved, one partly achieved, two not achieved, and one unassisted session. P1 used a sample listing; do not call it a verified live UC offer. The supplied 4/7/4 ratings are the coordinator's assessments, not independently collected participant ratings. No version-1.1 participant retest has occurred. P6's January preference remains unchanged.
+
+For round two, repeat the same real tasks and goals after the coordinator manually updates the public deployment. Preserve round-one failures. Record whether the previously failing check completes, whether stated priorities now appear, whether the person correctly distinguishes source claims from unknowns, and whether they still need help. Do not claim that city input adds a directory, that a provider statement proves child safety, or that clearer questions fulfil a goal of finding/booking a provider.
 
 - Reconfirm willingness for a short anonymous-note session. Explain that this is an independent prototype, not UC support, and that it will not book, contact a provider, charge, inspect the home or provide a verified total price.
 - Use their genuine task: P1's balcony, P2's curtains, P5's mosquito mesh. Do not prefill their interview answer or invent listing text. If they have no offer, the No details yet path is a valid task attempt.

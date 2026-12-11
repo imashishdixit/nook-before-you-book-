@@ -22,15 +22,19 @@ import {
   buildCheckResult,
   CHECK_LABELS,
   checkReceipt,
+  checkEventSchema,
   checkResultSchema,
+  containsContactDetails,
   hasBookingSafetyConcern,
   providerBrief,
+  prepareQuestionsResult,
   questionsForCheck,
   savedCheckSchema,
   STATUS_LABELS,
   STATUS_NOTES,
   type BookingInput,
   type CheckResult,
+  type CheckProgress,
   type SavedCheck,
 } from "@/lib/booking-check";
 import styles from "./booking-check.module.css";
@@ -40,7 +44,7 @@ const STORAGE_KEY = "nook-fit-v1";
 const sourceLabels = {
   written: "Text supplied by you. Not independently verified.",
   recalled: "Your recollection. Not a verified provider statement.",
-  none: "No provider details supplied. All terms remain unknown.",
+  none: "Planning brief only. No provider offer has been analysed or verified.",
 };
 
 function readSaved(): SavedCheck[] {
@@ -67,6 +71,7 @@ export default function BookingCheck() {
   const [screen, setScreen] = useState<Screen>("job");
   const [job, setJob] = useState("");
   const [priorities, setPriorities] = useState("");
+  const [city, setCity] = useState("");
   const [readiness, setReadiness] =
     useState<BookingInput["readiness"]>("exploring");
   const [owner, setOwner] = useState<BookingInput["decisionOwner"] | "">("");
@@ -74,6 +79,11 @@ export default function BookingCheck() {
   const [offerText, setOfferText] = useState("");
   const [consent, setConsent] = useState(false);
   const [busy, setBusy] = useState(false);
+  const [progress, setProgress] = useState<CheckProgress>({
+    stage: "reviewing",
+    message: "Preparing your input.",
+  });
+  const [elapsed, setElapsed] = useState(0);
   const [error, setError] = useState("");
   const [message, setMessage] = useState("");
   const [result, setResult] = useState<CheckResult | null>(null);
@@ -98,6 +108,16 @@ export default function BookingCheck() {
     [],
   );
   const safetyConcern = hasBookingSafetyConcern({ job, priorities });
+  useEffect(() => {
+    if (!busy) return;
+    const started = Date.now();
+    setElapsed(0);
+    const timer = window.setInterval(
+      () => setElapsed(Math.floor((Date.now() - started) / 1000)),
+      1000,
+    );
+    return () => window.clearInterval(timer);
+  }, [busy]);
 
   function reset() {
     if (active.current) return;
@@ -111,6 +131,7 @@ export default function BookingCheck() {
     generation.current++;
     setJob("");
     setPriorities("");
+    setCity("");
     setReadiness("exploring");
     setOwner("");
     setOfferKind("none");
@@ -131,7 +152,6 @@ export default function BookingCheck() {
       setError("Describe your job and choose who can decide.");
       return;
     }
-    setConsent(false);
     setScreen("offer");
   }
 
@@ -143,6 +163,7 @@ export default function BookingCheck() {
     const parsed = bookingInputSchema.safeParse({
       job,
       priorities,
+      city,
       readiness,
       decisionOwner: owner,
       offerKind,
@@ -175,8 +196,26 @@ export default function BookingCheck() {
       setScreen("result");
       return;
     }
+    if (
+      containsContactDetails(
+        `${parsed.data.job}\n${parsed.data.priorities}\n${parsed.data.city}\n${parsed.data.offerText}`,
+      )
+    ) {
+      setError("Remove personal contact details before continuing.");
+      return;
+    }
+    if (parsed.data.offerKind === "none") {
+      setPrevious(null);
+      setResult(prepareQuestionsResult(parsed.data));
+      setScreen("result");
+      return;
+    }
     active.current = true;
     setBusy(true);
+    setProgress({
+      stage: "reviewing",
+      message: "Sending your supplied offer for analysis.",
+    });
     const token = ++generation.current;
     const controller = new AbortController();
     request.current = controller;
@@ -186,33 +225,88 @@ export default function BookingCheck() {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
+          Accept: "application/x-ndjson",
         },
         body: JSON.stringify(parsed.data),
         signal: controller.signal,
       });
-      const body = await response.json();
+      let nextResult: CheckResult | undefined;
+      if (
+        response.headers.get("content-type")?.includes("application/x-ndjson")
+      ) {
+        const reader = response.body?.getReader();
+        if (!reader)
+          throw new Error(
+            "The response stream was unavailable. Your input is unchanged.",
+          );
+        const decoder = new TextDecoder();
+        let buffer = "";
+        const processLine = (line: string) => {
+          if (!line.trim()) return;
+          const event = checkEventSchema.safeParse(JSON.parse(line));
+          if (!event.success)
+            throw new Error(
+              "The response could not be displayed safely. Your input is unchanged.",
+            );
+          if (event.data.type === "error") throw new Error(event.data.error);
+          if (event.data.type === "result") nextResult = event.data.result;
+          if (event.data.type === "progress" && token === generation.current)
+            setProgress(event.data.progress);
+        };
+        try {
+          while (true) {
+            const { done, value } = await reader.read();
+            if (done) {
+              buffer += decoder.decode();
+              if (buffer.trim()) processLine(buffer);
+              break;
+            }
+            buffer += decoder.decode(value, { stream: true });
+            if (buffer.length > 180000)
+              throw new Error("The response exceeded the supported size.");
+            let newline: number;
+            while ((newline = buffer.indexOf("\n")) >= 0) {
+              processLine(buffer.slice(0, newline));
+              buffer = buffer.slice(newline + 1);
+            }
+          }
+        } catch (cause) {
+          await reader.cancel().catch(() => {});
+          throw cause;
+        } finally {
+          reader.releaseLock();
+        }
+      } else {
+        const body = await response.json();
+        if (!response.ok)
+          throw new Error(
+            typeof body.error === "string"
+              ? body.error
+              : "The check could not be completed.",
+          );
+        const checked = checkResultSchema.safeParse(body);
+        if (!checked.success)
+          throw new Error(
+            "The response could not be displayed safely. Your input is unchanged.",
+          );
+        nextResult = checked.data;
+      }
       if (token !== generation.current) return;
-      if (!response.ok)
+      if (!nextResult)
         throw new Error(
-          typeof body.error === "string"
-            ? body.error
-            : "The check could not be completed.",
-        );
-      const checked = checkResultSchema.safeParse(body);
-      if (!checked.success)
-        throw new Error(
-          "The response could not be displayed safely. Your input is unchanged.",
+          "The connection ended before a result arrived. Your input is unchanged.",
         );
       setPrevious(
         result &&
           result.job === parsed.data.job &&
           result.priorities === parsed.data.priorities &&
+          result.city === parsed.data.city &&
           result.decisionOwner === parsed.data.decisionOwner &&
           result.readiness === parsed.data.readiness
           ? result
           : null,
       );
-      setResult(checked.data);
+      setResult(nextResult);
       setScreen("result");
     } catch (cause) {
       if (token === generation.current)
@@ -300,6 +394,7 @@ export default function BookingCheck() {
     const check = item.result;
     setJob(check.job);
     setPriorities(check.priorities);
+    setCity(check.city);
     setReadiness(check.readiness);
     setOwner(check.decisionOwner);
     setOfferKind(check.sourceKind);
@@ -402,9 +497,11 @@ export default function BookingCheck() {
                   <em>agreeing to.</em>
                 </h1>
                 <p className={styles.lede}>
-                  Your job is specific.
-                  <br />
-                  The service description should be, too.
+                  Compare the details you have with the job you need done.
+                </p>
+                <p className={styles.small}>
+                  This is not a provider directory. It does not search packages,
+                  show live slots or book services.
                 </p>
                 <div className={styles.promise}>
                   <span>Scope.</span>
@@ -457,11 +554,12 @@ export default function BookingCheck() {
                     When are you thinking?
                     <select
                       value={readiness}
-                      onChange={(event) =>
+                      onChange={(event) => {
                         setReadiness(
                           event.target.value as BookingInput["readiness"],
-                        )
-                      }
+                        );
+                        setConsent(false);
+                      }}
                     >
                       <option value="exploring">Just exploring</option>
                       <option value="soon">I'd like it done soon</option>
@@ -473,11 +571,12 @@ export default function BookingCheck() {
                     <select
                       required
                       value={owner}
-                      onChange={(event) =>
+                      onChange={(event) => {
                         setOwner(
                           event.target.value as BookingInput["decisionOwner"],
-                        )
-                      }
+                        );
+                        setConsent(false);
+                      }}
                     >
                       <option value="" disabled>
                         Choose...
@@ -489,6 +588,23 @@ export default function BookingCheck() {
                     </select>
                   </label>
                 </div>
+                <label htmlFor="fit-city">
+                  City <span>Optional, not an address</span>
+                </label>
+                <input
+                  id="fit-city"
+                  value={city}
+                  onChange={(event) => {
+                    setCity(event.target.value);
+                    setConsent(false);
+                  }}
+                  maxLength={80}
+                  placeholder="For example: Pune"
+                />
+                <p className={styles.small}>
+                  Added to your brief, not used to claim local availability or
+                  prices.
+                </p>
                 {safetyConcern && (
                   <div className={styles.warning} role="alert">
                     This wording may involve immediate danger. Do not wait for a
@@ -518,7 +634,6 @@ export default function BookingCheck() {
                 disabled={busy}
                 onClick={() => {
                   setScreen("job");
-                  setConsent(false);
                   setError("");
                 }}
               >
@@ -603,26 +718,34 @@ export default function BookingCheck() {
                       <div>
                         <h2>No offer is okay.</h2>
                         <p>
-                          We’ll help you ask for the missing details. We won’t
-                          estimate a price, invent a package or say that a
-                          provider covers your job.
+                          Get questions based on your job and priorities,
+                          instantly on this device. This does not analyse an
+                          offer, estimate a price or find a provider.
                         </p>
                       </div>
                     </div>
                   )}
-                  <label className={styles.consent}>
-                    <input
-                      type="checkbox"
-                      required
-                      checked={consent}
-                      onChange={(event) => setConsent(event.target.checked)}
-                    />
-                    <span>
-                      {safetyConcern
-                        ? "I understand this is general safety guidance, not a safety assessment. No information will be sent to Google."
-                        : "I can use this text, have removed personal details, and agree to send my job and these details to Google for this check."}
-                    </span>
-                  </label>
+                  {offerKind !== "none" && (
+                    <label className={styles.consent}>
+                      <input
+                        type="checkbox"
+                        required
+                        checked={consent}
+                        onChange={(event) => setConsent(event.target.checked)}
+                      />
+                      <span>
+                        {safetyConcern
+                          ? "I understand this is general safety guidance, not a safety assessment. No information will be sent to Google."
+                          : "I can use this text, have removed personal details, and agree to send my job and these details to Google for this check."}
+                      </span>
+                    </label>
+                  )}
+                  {offerKind !== "none" && (
+                    <p className={styles.small}>
+                      Consent stays checked for unchanged input. Editing the
+                      text or conditions requires agreement again.
+                    </p>
+                  )}
                 </fieldset>
                 {error && (
                   <p className={styles.error} role="alert">
@@ -648,9 +771,52 @@ export default function BookingCheck() {
                         : "Check the fit"}
                 </button>
                 {busy && (
-                  <p role="status" className={styles.small}>
-                    Checking only your input. No provider is being contacted.
-                  </p>
+                  <div className={styles.progressPanel}>
+                    <ol aria-label="Analysis stages">
+                      {[
+                        "Receive input",
+                        "Compare wording",
+                        "Verify evidence",
+                      ].map((label, index) => {
+                        const current =
+                          progress.stage === "reviewing"
+                            ? 0
+                            : progress.stage === "verifying"
+                              ? 2
+                              : 1;
+                        return (
+                          <li
+                            key={label}
+                            aria-current={
+                              index === current ? "step" : undefined
+                            }
+                            className={
+                              index < current
+                                ? styles.progressDone
+                                : index === current
+                                  ? styles.progressActive
+                                  : ""
+                            }
+                          >
+                            {index < current ? (
+                              <Check size={15} />
+                            ) : (
+                              <span>{index + 1}</span>
+                            )}
+                            {label}
+                          </li>
+                        );
+                      })}
+                    </ol>
+                    <p role="status">
+                      {progress.message}{" "}
+                      <span aria-hidden="true">{elapsed}s elapsed</span>
+                    </p>
+                    <p className={styles.small}>
+                      Stages come from the server, not an estimated completion
+                      percentage. No provider is contacted.
+                    </p>
+                  </div>
                 )}
               </form>
             </section>
@@ -675,13 +841,31 @@ export default function BookingCheck() {
                   </span>
                 </span>
               </div>
+              <div className={styles.resultContext}>
+                <strong>Your job</strong>
+                <p>{result.job}</p>
+                {result.priorities && (
+                  <>
+                    <strong>Your priorities</strong>
+                    <p>{result.priorities}</p>
+                  </>
+                )}
+                {result.city && (
+                  <p>
+                    City: {result.city}. Local availability has not been
+                    checked.
+                  </p>
+                )}
+              </div>
               <div className={styles.sourceBanner}>
                 <ShieldCheck size={18} />
                 <p>
                   {sourceLabels[result.sourceKind]}{" "}
-                  <strong>
-                    Quotes can be checked; interpretation can still be wrong.
-                  </strong>
+                  {result.route !== "questions" && (
+                    <strong>
+                      Quotes can be checked; interpretation can still be wrong.
+                    </strong>
+                  )}
                 </p>
               </div>
               {result.route === "safety" ? (
@@ -695,7 +879,6 @@ export default function BookingCheck() {
                   onClick={() => {
                     setScreen("job");
                     setError("");
-                    setConsent(false);
                   }}
                 >
                   Clarify my job <ArrowRight size={17} />
@@ -715,59 +898,83 @@ export default function BookingCheck() {
                       confirmation.
                     </p>
                   )}
-                  <div className={styles.resultGrid}>
-                    <div>
-                      <div className={styles.sectionTitle}>
-                        <h2>What the details say</h2>
-                        <span>
-                          {
-                            result.rows.filter((row) => row.status !== "stated")
-                              .length
-                          }{" "}
-                          points to check
-                        </span>
-                      </div>
-                      <div className={styles.rows}>
-                        {result.rows.map((row, index) => (
-                          <article
-                            className={styles.checkRow}
-                            key={row.dimension}
-                          >
-                            <div className={styles.rowTop}>
-                              <span className={styles.rowIndex}>
-                                0{index + 1}
-                              </span>
-                              <h3>{CHECK_LABELS[row.dimension]}</h3>
-                              <span
-                                className={`${styles.status} ${styles[row.status]}`}
-                              >
-                                {row.status === "stated" ? (
-                                  <Check size={13} />
-                                ) : (
-                                  <HelpCircle size={13} />
-                                )}
-                                {STATUS_LABELS[row.status]}
-                              </span>
-                            </div>
-                            <p>{STATUS_NOTES[row.status]}</p>
-                            {row.evidenceQuotes.length > 0 && (
-                              <details>
-                                <summary>
-                                  See the source wording{" "}
-                                  <ChevronDown size={13} />
-                                </summary>
-                                {row.evidenceQuotes.map((quote, i) => (
-                                  <blockquote key={i}>{quote}</blockquote>
-                                ))}
-                              </details>
-                            )}
-                          </article>
-                        ))}
-                      </div>
+                  {result.route === "questions" && (
+                    <div className={styles.localNext}>
+                      <button
+                        className={styles.primary}
+                        onClick={() => {
+                          setScreen("offer");
+                          setError("");
+                          setMessage("");
+                        }}
+                      >
+                        Check an actual offer <ArrowRight size={17} />
+                      </button>
+                      <p className={styles.small}>
+                        Opens the provider-details editor. Your job and
+                        conditions stay in place.
+                      </p>
                     </div>
+                  )}
+                  <div
+                    className={`${styles.resultGrid} ${result.route === "questions" ? styles.questionsOnly : ""}`}
+                  >
+                    {result.route !== "questions" && (
+                      <div>
+                        <div className={styles.sectionTitle}>
+                          <h2>What the details say</h2>
+                          <span>
+                            {result.rows.length} areas reviewed ·{" "}
+                            {
+                              result.rows.filter(
+                                (row) => row.status !== "stated",
+                              ).length
+                            }{" "}
+                            need attention
+                          </span>
+                        </div>
+                        <div className={styles.rows}>
+                          {result.rows.map((row, index) => (
+                            <article
+                              className={styles.checkRow}
+                              key={row.dimension}
+                            >
+                              <div className={styles.rowTop}>
+                                <span className={styles.rowIndex}>
+                                  0{index + 1}
+                                </span>
+                                <h3>{CHECK_LABELS[row.dimension]}</h3>
+                                <span
+                                  className={`${styles.status} ${styles[row.status]}`}
+                                >
+                                  {row.status === "stated" ? (
+                                    <Check size={13} />
+                                  ) : (
+                                    <HelpCircle size={13} />
+                                  )}
+                                  {STATUS_LABELS[row.status]}
+                                </span>
+                              </div>
+                              <p>{row.detail || STATUS_NOTES[row.status]}</p>
+                              {row.evidenceQuotes.length > 0 && (
+                                <details open={row.status === "excluded"}>
+                                  <summary>
+                                    See the source wording{" "}
+                                    <ChevronDown size={13} />
+                                  </summary>
+                                  {row.evidenceQuotes.map((quote, i) => (
+                                    <blockquote key={i}>{quote}</blockquote>
+                                  ))}
+                                </details>
+                              )}
+                            </article>
+                          ))}
+                        </div>
+                      </div>
+                    )}
                     <aside className={styles.questions}>
                       <p className={styles.eyebrow}>
-                        THE NEXT USEFUL CONVERSATION
+                        QUESTIONS FOR YOUR JOB AND PRIORITIES
                       </p>
                       <h2>
                         {questions.length
@@ -807,22 +1014,22 @@ export default function BookingCheck() {
                     <div>
                       <h3>A new detail can change the decision.</h3>
                       <p>
-                        Add a reply or a better description. The next check will
-                        show which points changed.
+                        Edit or append provider wording in the same text box.
+                        Your existing input stays here; changes require renewed
+                        consent.
                       </p>
                     </div>
                     <button
                       className={styles.secondary}
                       onClick={() => {
                         setScreen("offer");
-                        setConsent(false);
                         setError("");
                         setMessage("");
                       }}
                     >
                       {result.sourceKind === "none"
-                        ? "Add provider details"
-                        : "Update provider details"}
+                        ? "Open provider-details editor"
+                        : "Edit provider details"}
                       <Plus size={16} />
                     </button>
                   </div>
@@ -855,7 +1062,6 @@ export default function BookingCheck() {
                   className={styles.textButton}
                   onClick={() => {
                     setScreen("job");
-                    setConsent(false);
                     setError("");
                     setMessage("");
                   }}

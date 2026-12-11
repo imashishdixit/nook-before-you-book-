@@ -1,0 +1,93 @@
+{
+  "receivedOn": "2026-12-11",
+  "versionAsReported": "Public Before You Book prototype; exact deployed build/version not supplied",
+  "source": "Coordinator-relayed participant task feedback. Sessions were not independently observed by the assistant.",
+  "privacy": "Volunteered neighbourhoods omitted. No participant names, contact details, videos, screenshots or personal documents stored in this record.",
+  "counts": {
+    "reportedTaskSessions": 3,
+    "reportedUnassistedSessions": 1,
+    "reportedFullyAchievedGoals": 0,
+    "reportedPartlyAchievedGoals": 1,
+    "reportedUnachievedGoals": 2,
+    "interpretation": "Small, non-representative usability round, not a retention experiment or population accuracy estimate. Technical failures count as unsuccessful task attempts; willingness or reaching an output screen does not count as success."
+  },
+  "sessions": [
+    {
+      "participantId": "P1",
+      "interviewGroup": "Self-reported returner",
+      "city": "Pune",
+      "task": "Check balcony coverage in a deep-clean package",
+      "goal": "Weekend balcony cleaning at a fixed upfront price without support chat",
+      "sourceUsed": "Written sample listing stating Balcony cleaning charged extra; also tried No details yet",
+      "sourceCaveat": "The coordinator calls this a sample listing. Do not present it as verified UC policy or an actual provider offer.",
+      "unassisted": false,
+      "goalOutcome": "Not achieved",
+      "observedFailureAsReported": "Offer check failed twice: Gemini is temporarily unavailable. No result was generated.",
+      "correctUnderstanding": ["The app does not invent prices", "Missing information is labelled Not stated"],
+      "confusion": ["Expected service/package discovery", "Expected Add provider details to append rather than return to the offer editor", "Consent was cleared when returning to the editor"],
+      "unmetNeeds": ["Could not obtain the balcony-extra interpretation", "Weekend and price priorities were not reflected in generic questions"],
+      "usefulParts": ["Copyable job brief", "Honest uncertainty labels"],
+      "reportedDuration": "About 3 minutes",
+      "participantQuoteAsRelayed": "I just wanted to know if balcony is included or not. It gave me questions to ask someone else, so I'm back to chatting with support."
+    },
+    {
+      "participantId": "P5",
+      "interviewGroup": "Self-reported mature non-returner",
+      "city": "Bengaluru",
+      "task": "Check a recalled mosquito-mesh quote for three windows",
+      "goal": "Materials included; after 7 PM or weekend installation; convenient fixes afterward",
+      "sourceUsed": "Recollection: INR 399 per window, frame and hardware supplied by customer, revisits on weekday mornings only",
+      "sourceCaveat": "Recollection, not an independently verified quote or guaranteed final total.",
+      "unassisted": true,
+      "goalOutcome": "Partly achieved",
+      "observedBehaviourAsReported": "Timing mismatch was flagged; material questions were raised; local saving worked",
+      "confusion": ["3 points to check appeared above six rows", "Materials only Needs clarification despite customer-supplied hardware being stated"],
+      "unmetNeeds": ["No provider or live slot discovery", "Wait of roughly 15-25 seconds had no meaningful progress information"],
+      "usefulParts": ["Timing mismatch flag", "Copyable brief", "Local save"],
+      "reportedDuration": "About 2 minutes",
+      "participantQuoteAsRelayed": "Okay, it caught that I'd have to buy the hardware and that they only come on weekday mornings. That's exactly what burned me last time. I'd just like it to show me who does it in the evening."
+    },
+    {
+      "participantId": "P2",
+      "interviewGroup": "Self-reported returner",
+      "city": "Bengaluru",
+      "task": "Check cleaning for four thick curtains with a toddler at home",
+      "goal": "Evening/weekend timing, known technician who calls ahead, suitable chemical precautions and no unexpected extras",
+      "sourceUsed": "Written listing, then recollection, then No details yet; exact pasted offer text not supplied with feedback",
+      "unassisted": false,
+      "goalOutcome": "Not achieved",
+      "observedFailureAsReported": "Written/recollection checks failed three times with The AI returned an invalid format",
+      "correctUnderstanding": ["No-details questions covered extra costs"],
+      "confusion": ["Expected toddler, chemical and pre-arrival-call priorities to shape the questions", "Output stayed generic"],
+      "usefulParts": ["Extra-cost question", "Input-preservation message"],
+      "reportedDuration": "About 4 minutes, mostly retries",
+      "participantQuoteAsRelayed": "I wrote that I have a toddler and want child-safe chemicals, and none of the questions mention it. And it errored three times, which I don't have patience for at night."
+    }
+  ],
+  "coordinatorAssessment": {
+    "overallUsabilityApproximate": "About 5/10",
+    "perSessionRatings": { "P1": 4, "P5": 7, "P2": 4 },
+    "attribution": "The coordinator supplied these ratings. Do not label them participant self-ratings or independently collected survey scores.",
+    "positiveObservations": ["Calm visual design", "No sign-in", "Clear privacy wording"],
+    "reportedProblems": ["AI failures", "Spinner-only wait", "Small/light text and badges", "Consent cleared on navigation", "Ambiguous attention count", "Priorities omitted from questions", "No city input"]
+  },
+  "diagnosis": {
+    "P1": "Reported temporary-unavailability message corresponds to upstream provider failure. A specific upstream HTTP response from the participant's session was not captured.",
+    "P2": "Reproduced locally using the coordinator's exact failed input. The select_tool model response was valid JSON with STOP finish reason but contained four focus entries; runtime validation allowed at most three. The comparison stage never ran. Provider-bound stripping allowed this response shape.",
+    "P2InputPrivacy": "The exact input was used only for local diagnosis; neighbourhood detail is not retained in this research record. Provider text: Curtain Dry Cleaning: Rs 249 per curtain panel. Pickup and delivery in 3-4 days. Heavy or thick curtains may attract additional charges. Chemicals used are standard detergents. Professional details shared before the visit.",
+    "counts": "The old count was the number of rows needing attention, not total rows. The UI failed to explain the difference.",
+    "priorities": "The old question generator selected up to three fixed templates; it did not incorporate the user's actual wording or represent identity and product-precaution concerns.",
+    "retestStatus": "No participant retest has occurred. Technical fixes must not overwrite round-one outcomes.",
+    "localIteration": "Version booking-fit-1.1 implemented locally: the redundant capped planner was removed, named comparison fields introduced, one bounded retry added, server progress streamed, no-offer questions made local and priority-specific, personal identity/precaution checks added, consent retained across unchanged navigation, city context added and text/counts clarified.",
+    "verification": "P2's supplied failing input returned a structured comparison locally after the change. Representative P1/P5 inputs using the coordinator's stated terms were also checked. A local browser run verified personalised no-network briefs, live streamed comparison, counts, saved-input consent behaviour and multiple viewport widths. These are technical checks, not new participant outcomes.",
+    "deployment": "No deployment or remote repository update performed. Public behaviour remains unchanged until the user manually uploads and redeploys the updated code."
+  },
+  "iterationRules": [
+    "Preserve these outcomes; do not overwrite them with later successful runs.",
+    "Do not convert temporary provider errors or invalid output into successful fabricated analyses.",
+    "City is contextual input only unless verified geographic capability exists; it must not imply local provider search or availability.",
+    "Questions about children/products must request qualified precautions, not certify child safety.",
+    "Consent may remain checked for unchanged already-consented text, but must be renewed when the data or consent scope changes.",
+    "An improved technical run is not a participant retest. Record any later human retest separately."
+  ]
+}

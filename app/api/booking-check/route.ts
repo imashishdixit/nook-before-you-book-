@@ -2,6 +2,7 @@ import {
   bookingInputSchema,
   containsContactDetails,
   hasBookingSafetyConcern,
+  prepareQuestionsResult,
 } from "@/lib/booking-check";
 import { bookingSafetyResult, runBookingCheck } from "@/lib/booking-agent";
 import { ProviderError } from "@/lib/gemini";
@@ -27,7 +28,7 @@ export async function POST(request: Request) {
       return response(bookingSafetyResult(input));
     if (
       containsContactDetails(
-        `${input.job}\n${input.priorities}\n${input.offerText}`,
+        `${input.job}\n${input.priorities}\n${input.city}\n${input.offerText}`,
       )
     )
       return response(
@@ -37,6 +38,8 @@ export async function POST(request: Request) {
         },
         400,
       );
+    if (input.offerKind === "none")
+      return response(prepareQuestionsResult(input));
     const key = process.env.GEMINI_API_KEY?.trim();
     if (!key)
       return response(
@@ -46,11 +49,70 @@ export async function POST(request: Request) {
         },
         503,
       );
+    if (request.headers.get("accept")?.includes("application/x-ndjson")) {
+      const encoder = new TextEncoder();
+      let closed = false;
+      const stream = new ReadableStream({
+        async start(controller) {
+          const send = (event: unknown) => {
+            if (closed) return;
+            try {
+              controller.enqueue(encoder.encode(JSON.stringify(event) + "\n"));
+            } catch {
+              closed = true;
+            }
+          };
+          send({
+            type: "progress",
+            progress: {
+              stage: "reviewing",
+              message:
+                "Your input is received. Checking your job and conditions.",
+            },
+          });
+          try {
+            const result = await runBookingCheck(
+              input,
+              key,
+              process.env.GEMINI_MODEL?.trim() || "gemini-3.5-flash-lite",
+              (progress) => send({ type: "progress", progress }),
+              request.signal,
+            );
+            send({ type: "result", result });
+          } catch (error) {
+            send({
+              type: "error",
+              error:
+                error instanceof ProviderError
+                  ? error.message
+                  : "The check could not finish. Your input is unchanged.",
+            });
+          } finally {
+            if (!closed) {
+              closed = true;
+              controller.close();
+            }
+          }
+        },
+        cancel() {
+          closed = true;
+        },
+      });
+      return new Response(stream, {
+        headers: {
+          "Content-Type": "application/x-ndjson; charset=utf-8",
+          "Cache-Control": "no-store",
+          "X-Content-Type-Options": "nosniff",
+        },
+      });
+    }
     return response(
       await runBookingCheck(
         input,
         key,
         process.env.GEMINI_MODEL?.trim() || "gemini-3.5-flash-lite",
+        undefined,
+        request.signal,
       ),
     );
   } catch (error) {
