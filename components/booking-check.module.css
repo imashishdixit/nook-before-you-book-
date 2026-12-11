@@ -1,6 +1,6 @@
 .page {
   --ink: #262a25;
-  --muted: #4e564b;
+  --muted: #3e453b;
   --line: #d7d9cf;
   --paper: #f6f3ec;
   --sheet: #fffdf8;
@@ -301,7 +301,7 @@
 }
 .page .eyebrow {
   color: var(--muted);
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 1.6px;
   font-weight: 500;
   margin-bottom: 25px;
@@ -361,12 +361,12 @@
   margin-top: 24px;
 }
 .page .small {
-  font-size: 13px;
-  line-height: 1.8;
+  font-size: 14px;
+  line-height: 1.7;
   color: var(--muted);
 }
 .page .smallCenter {
-  font-size: 10px;
+  font-size: 13px;
   color: var(--muted);
   text-align: center;
   margin-top: 11px;
@@ -1082,15 +1082,17 @@
 .messageHead .eyebrow {
   margin-bottom: 8px;
 }
-.messageText {
+.page .messageText {
   font:
     15px/1.8 "DM Sans",
     sans-serif;
   white-space: pre-wrap;
   background: white;
-  border: 1px solid var(--line);
+  border: 1px solid #bfc4b8;
   padding: 16px 18px;
   margin: 0 0 10px;
+  width: 100%;
+  resize: vertical;
 }
 .compare {
   margin-bottom: 28px;

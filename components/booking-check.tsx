@@ -111,6 +111,7 @@ export default function BookingCheck() {
   const [error, setError] = useState("");
   const [message, setMessage] = useState("");
   const [result, setResult] = useState<CheckResult | null>(null);
+  const [draftMessage, setDraftMessage] = useState("");
   const [saved, setSaved] = useState<SavedCheck[]>([]);
   const heading = useRef<HTMLHeadingElement>(null);
   const request = useRef<AbortController | null>(null);
@@ -123,6 +124,9 @@ export default function BookingCheck() {
     currentResultId.current = result?.id || null;
     heading.current?.focus();
   }, [screen, result]);
+  useEffect(() => {
+    setDraftMessage(result ? providerBrief(result) : "");
+  }, [result]);
   useEffect(
     () => () => {
       generation.current++;
@@ -367,7 +371,7 @@ export default function BookingCheck() {
     setError("");
     setMessage("");
     try {
-      await navigator.clipboard.writeText(providerBrief(result));
+      await navigator.clipboard.writeText(draftMessage);
       if (currentResultId.current === id)
         setMessage(
           "Message copied. Paste it wherever you talk to the provider — we don't send anything.",
@@ -831,6 +835,14 @@ export default function BookingCheck() {
                       {progress.message}{" "}
                       <span aria-hidden="true">{elapsed}s</span>
                     </p>
+                    {filledOffers.length > 1 && (
+                      <p className={styles.small}>
+                        Each option is checked one at a time, so{" "}
+                        {filledOffers.length} options usually take{" "}
+                        {filledOffers.length * 5}–{filledOffers.length * 10}{" "}
+                        seconds.
+                      </p>
+                    )}
                   </div>
                 )}
               </form>
@@ -888,13 +900,18 @@ export default function BookingCheck() {
                 )}
 
               {recommendation.verdict !== "safety" &&
-                recommendation.verdict !== "clarify" &&
-                recommendation.verdict !== "go" && (
+                recommendation.verdict !== "clarify" && (
                   <div className={styles.messageBox}>
                     <div className={styles.messageHead}>
                       <div>
-                        <p className={styles.eyebrow}>READY TO SEND</p>
-                        <h2>Your message to the provider</h2>
+                        <p className={styles.eyebrow}>
+                          READY TO SEND · YOU CAN EDIT IT
+                        </p>
+                        <h2>
+                          {recommendation.verdict === "go"
+                            ? `Confirm with ${recommendation.bestOffer || "the provider"} before booking`
+                            : `Your message to ${recommendation.bestOffer || "the provider"}`}
+                        </h2>
                       </div>
                       <button
                         className={styles.primary}
@@ -903,12 +920,16 @@ export default function BookingCheck() {
                         <Copy size={16} /> Copy message
                       </button>
                     </div>
-                    <pre className={styles.messageText}>
-                      {providerBrief(result)}
-                    </pre>
+                    <textarea
+                      aria-label="Message to the provider"
+                      className={styles.messageText}
+                      value={draftMessage}
+                      onChange={(event) => setDraftMessage(event.target.value)}
+                      rows={Math.min(14, draftMessage.split("\n").length + 1)}
+                    />
                     <p className={styles.small}>
-                      Send it however you normally contact them. Paste their
-                      reply back here to check again.
+                      Edit anything, then send it however you normally contact
+                      them. Paste their reply back here to check again.
                     </p>
                   </div>
                 )}

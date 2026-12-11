@@ -1,0 +1,204 @@
+{
+  "validForHumanEvaluation": false,
+  "referenceLabelOrigin": "Assistant-authored labels; actual user-filled CSV was not obtained",
+  "publicationWarning": "The score below is retained as historical output only. Do not report it as agreement with human hand labels.",
+  "scoredOn": "2026-12-11T16:32:41.908Z",
+  "items": 20,
+  "scored": 20,
+  "invalidOrMissingLabels": [],
+  "stageAgreement": "13/20",
+  "returnStatusAgreement": "13/20",
+  "disagreements": [
+    {
+      "goldenId": "G01",
+      "sourceId": "APS_14870110831",
+      "human": {
+        "stage": "Post-service",
+        "returnStatus": "Unknown"
+      },
+      "machine": {
+        "sourceId": "APS_14870110831",
+        "stage": "Post-service",
+        "returnStatus": "Returned within 90d"
+      },
+      "why": "General praise for how several past jobs went; no dates given",
+      "stageMatch": true,
+      "returnMatch": false
+    },
+    {
+      "goldenId": "G03",
+      "sourceId": "APS_14865301293",
+      "human": {
+        "stage": "Post-service",
+        "returnStatus": "Unknown"
+      },
+      "machine": {
+        "sourceId": "APS_14865301293",
+        "stage": "Post-service",
+        "returnStatus": "Returned within 90d"
+      },
+      "why": "First-time user happy with how the utensil washing went",
+      "stageMatch": true,
+      "returnMatch": false
+    },
+    {
+      "goldenId": "G04",
+      "sourceId": "APS_14874176798",
+      "human": {
+        "stage": "Unknown",
+        "returnStatus": "Unknown"
+      },
+      "machine": {
+        "sourceId": "APS_14874176798",
+        "stage": "Provider choice",
+        "returnStatus": "Unknown"
+      },
+      "why": "Mostly vague praise with a passing note on AC transparency",
+      "stageMatch": false,
+      "returnMatch": true
+    },
+    {
+      "goldenId": "G05",
+      "sourceId": "APS_14883168130",
+      "human": {
+        "stage": "Booking decision",
+        "returnStatus": "Unknown"
+      },
+      "machine": {
+        "sourceId": "APS_14883168130",
+        "stage": "Need recognition",
+        "returnStatus": "Unknown"
+      },
+      "why": "About prices and which services the catalogue offers",
+      "stageMatch": false,
+      "returnMatch": true
+    },
+    {
+      "goldenId": "G06",
+      "sourceId": "APS_14882926894",
+      "human": {
+        "stage": "Booking decision",
+        "returnStatus": "Unknown"
+      },
+      "machine": {
+        "sourceId": "APS_14882926894",
+        "stage": "Provider choice",
+        "returnStatus": "Unknown"
+      },
+      "why": "About a surcharge at booking",
+      "stageMatch": false,
+      "returnMatch": true
+    },
+    {
+      "goldenId": "G09",
+      "sourceId": "APS_14882597635",
+      "human": {
+        "stage": "Booking decision",
+        "returnStatus": "Unknown"
+      },
+      "machine": {
+        "sourceId": "APS_14882597635",
+        "stage": "Need recognition",
+        "returnStatus": "Unknown"
+      },
+      "why": "Misguided while booking, ended up paying for duplicate services",
+      "stageMatch": false,
+      "returnMatch": true
+    },
+    {
+      "goldenId": "G11",
+      "sourceId": "APS_14878245237",
+      "human": {
+        "stage": "Post-service",
+        "returnStatus": "Unknown"
+      },
+      "machine": {
+        "sourceId": "APS_14878245237",
+        "stage": "Booking decision",
+        "returnStatus": "No repeat within 90d"
+      },
+      "why": "Mostly about failed delivery of a prepaid plan, support and refund; earlier InstaHelp has no 90-day proof",
+      "stageMatch": false,
+      "returnMatch": false
+    },
+    {
+      "goldenId": "G14",
+      "sourceId": "APS_14878694588",
+      "human": {
+        "stage": "Post-service",
+        "returnStatus": "Unknown"
+      },
+      "machine": {
+        "sourceId": "APS_14878694588",
+        "stage": "Provider choice",
+        "returnStatus": "Unknown"
+      },
+      "why": "Mainly about unprofessional workers and poor results",
+      "stageMatch": false,
+      "returnMatch": true
+    },
+    {
+      "goldenId": "G15",
+      "sourceId": "APS_14886283918",
+      "human": {
+        "stage": "Post-service",
+        "returnStatus": "Unknown"
+      },
+      "machine": {
+        "sourceId": "APS_14886283918",
+        "stage": "Post-service",
+        "returnStatus": "No repeat within 90d"
+      },
+      "why": "Faulty repair part and support refusing help",
+      "stageMatch": true,
+      "returnMatch": false
+    },
+    {
+      "goldenId": "G17",
+      "sourceId": "RDT002_A05",
+      "human": {
+        "stage": "Provider choice",
+        "returnStatus": "Unknown"
+      },
+      "machine": {
+        "stage": "Post-service",
+        "returnStatus": "No repeat within 90d"
+      },
+      "why": "Support unhelpful, so will use local vendors instead",
+      "stageMatch": false,
+      "returnMatch": false
+    },
+    {
+      "goldenId": "G18",
+      "sourceId": "RDT002_A06",
+      "human": {
+        "stage": "Post-service",
+        "returnStatus": "Unknown"
+      },
+      "machine": {
+        "stage": "Post-service",
+        "returnStatus": "Returned within 90d"
+      },
+      "why": "Praises cleaning work; 3-4 times a year does not show a 90-day gap",
+      "stageMatch": true,
+      "returnMatch": false
+    },
+    {
+      "goldenId": "G19",
+      "sourceId": "RDT002_A09",
+      "human": {
+        "stage": "Post-service",
+        "returnStatus": "Unknown"
+      },
+      "machine": {
+        "stage": "Post-service",
+        "returnStatus": "Returned within 90d"
+      },
+      "why": "Good bathroom cleaning experiences; yearly use",
+      "stageMatch": true,
+      "returnMatch": false
+    }
+  ],
+  "caveat": "Single labeller; journey stage is a judgement call. Agreement measures consistency with one person, not ground truth.",
+  "note": "Reddit items use the original pilot AI labels; assistant corrections are recorded separately."
+}

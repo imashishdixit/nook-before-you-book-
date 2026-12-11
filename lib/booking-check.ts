@@ -1,6 +1,6 @@
 import { z } from "zod";
 
-export const CHECK_VERSION = "booking-fit-2.0";
+export const CHECK_VERSION = "booking-fit-2.1";
 export const MAX_OFFERS = 3;
 export const DIMENSIONS = [
   "scope",
@@ -439,8 +439,52 @@ export function constrainOfferRows(
       "The wording doesn't clearly say what happens if the job isn't done properly.";
     adjustments.push("followup: no correction process in cited words");
   }
-  const identity = find("identity");
+  const wantsOffHours =
+    /\b(evenings?|weekends?|saturday|sunday|after\s+\d)\b/i.test(
+      context.priorities,
+    );
+  const restrictedTimes =
+    /\b(weekdays?|mornings?)\b(?![^.]*\b(?:evening|weekend|saturday|sunday)\b)/i;
+  const revisitClause = clauses(context.offerText).find(
+    (clause) =>
+      /\b(revisits?|follow.?up|fix(?:es)? visit|re-?visit)\b/i.test(clause) &&
+      restrictedTimes.test(clause),
+  );
   if (
+    followup &&
+    wantsOffHours &&
+    revisitClause &&
+    revisitClause.length <= 700
+  ) {
+    followup.status = "excluded";
+    followup.evidenceQuotes = [revisitClause];
+    followup.detail =
+      "Fixes are only offered at times you said don't work for you, so you may not be able to use them.";
+    adjustments.push("followup: revisit times conflict with requested timing");
+  }
+
+  const identity = find("identity");
+  const sameDayDetails = clauses(context.offerText).find(
+    (clause) =>
+      /\b(details|name|technician|professional)\b/i.test(clause) &&
+      /\b(on the day|same day|at arrival|on arrival|when (?:they|he|she) arrive)\b/i.test(
+        clause,
+      ),
+  );
+  if (
+    identity &&
+    /\b(?:pre-call|precall|call ahead|call.{0,15}before|technician name|who is coming|know who)\b/i.test(
+      context.priorities,
+    ) &&
+    sameDayDetails &&
+    sameDayDetails.length <= 700
+  ) {
+    identity.status = "excluded";
+    identity.evidenceQuotes = [sameDayDetails];
+    identity.detail =
+      "You want to know who's coming in advance, but details are only shared on the day. Ask if they can share them earlier and call before arriving.";
+    adjustments.push("identity: details shared only on the day");
+  } else if (
     identity?.status === "stated" &&
     /\b(?:pre-call|precall|call ahead|call.{0,15}before)\b/i.test(
       context.priorities,
@@ -452,37 +496,100 @@ export function constrainOfferRows(
       "Sharing professional details isn't the same as promising a call before arrival.";
     adjustments.push("identity: details shared, but no pre-call promised");
   }
+
   const precautions = find("precautions");
-  if (precautions?.status === "stated") {
+  const wantsChildSafe =
+    /\b(child|children|toddler|baby|kid|pet|allerg\w*|safe|non.?toxic|chemical)/i.test(
+      context.priorities,
+    );
+  const genericProducts = clauses(context.offerText).find((clause) =>
+    /\b(standard|regular|normal|usual)\s+(detergents?|chemicals?|products?|cleaners?)\b/i.test(
+      clause,
+    ),
+  );
+  if (
+    precautions &&
+    wantsChildSafe &&
+    genericProducts &&
+    genericProducts.length <= 700
+  ) {
+    precautions.status = "excluded";
+    precautions.evidenceQuotes = [genericProducts];
+    precautions.detail =
+      "You asked for child-safe products, but the offer only promises standard ones. Ask exactly which products they use and what precautions apply.";
+    adjustments.push(
+      "precautions: standard products versus child-safe request",
+    );
+  } else if (precautions?.status === "stated") {
     precautions.status = "unclear";
     precautions.detail =
       "A provider's claim isn't a safety assessment. Ask which products are used and what precautions apply.";
     adjustments.push("precautions: provider claims do not certify safety");
   }
+
+  // Price rules are deterministic so the same offer gets the same price rating every run.
   const cost = find("cost");
-  if (
-    cost?.status === "excluded" &&
-    cost.evidenceQuotes.some((quote) =>
-      /\b(?:may|might|depending|subject to|after assessment|starting)\b/i.test(
-        quote,
+  const priceClauses = clauses(context.offerText).filter((clause) =>
+    /(?:₹|rs\.?|inr)\s?\d|\d\s?(?:rupees|rs\b)/i.test(clause),
+  );
+  const quotedLater = clauses(context.offerText).find((clause) =>
+    /\b(quoted after|after (?:the )?(?:visit|inspection|assessment|measurement)|on inspection|price on visit|after seeing)\b/i.test(
+      clause,
+    ),
+  );
+  const conditional =
+    /\b(may|might|depending|subject to|starting|from|onwards|approx\w*|estimate)\b|(?<!no |without |zero )\b(extra|additional)\b/i;
+  const firmPrice = priceClauses.find(
+    (clause) =>
+      !conditional.test(clause) ||
+      /\b(flat|fixed|all.?inclusive|everything included|no extra|no hidden|total)\b/i.test(
+        clause,
       ),
-    )
-  ) {
+  );
+  const wantsFixed = /\b(fixed|upfront|up.front|exact|total)\b/i.test(
+    context.priorities,
+  );
+  const conditionalCharge = clauses(context.offerText).find(
+    (clause) =>
+      /\b(charges?|cost|price|fees?|rates?)\b|(?:₹|rs\.?|inr)\s?\d/i.test(
+        clause,
+      ) &&
+      conditional.test(clause) &&
+      !/\b(flat|fixed|no extra|no hidden|all.?inclusive)\b/i.test(clause),
+  );
+  if (cost && quotedLater && quotedLater.length <= 700) {
+    cost.status = wantsFixed ? "excluded" : "unclear";
+    cost.evidenceQuotes = [quotedLater];
+    cost.detail = wantsFixed
+      ? "You want a fixed price up front, but this price is only given after a visit."
+      : "The price is only given after a visit, so the total isn't known yet.";
+    adjustments.push("cost: price quoted only after a visit");
+  } else if (cost && conditionalCharge && conditionalCharge.length <= 700) {
     cost.status = "unclear";
+    cost.evidenceQuotes = [conditionalCharge];
     cost.detail =
-      "There may be extra charges, but the total isn't confirmed. Ask what would trigger them.";
-    adjustments.push("cost: possible extra is uncertainty, not a conflict");
-  }
-  if (
-    cost?.status === "stated" &&
-    (scope?.status !== "stated" ||
-      materials?.status === "excluded" ||
-      cost.evidenceQuotes.some((quote) =>
-        /\b(?:extra|additional|starting|from|may|depending|after.{0,20}(?:assessment|inspection|measur))\b/i.test(
-          quote,
-        ),
-      ))
+      "Extra charges may apply, so the total isn't confirmed. Ask what would trigger them.";
+    adjustments.push("cost: conditional extra charges");
+  } else if (
+    cost &&
+    firmPrice &&
+    scope?.status === "stated" &&
+    materials?.status !== "excluded"
   ) {
+    cost.status = "stated";
+    cost.evidenceQuotes = [firmPrice.slice(0, 700)];
+    cost.detail =
+      "A clear price is stated for your job. Confirm it's the final total when you book.";
+    adjustments.push("cost: firm price for the stated job");
+  } else if (cost && firmPrice && firmPrice.length <= 700) {
+    cost.status = "unclear";
+    cost.evidenceQuotes = [firmPrice];
+    cost.detail =
+      materials?.status === "excluded"
+        ? "A price is stated, but you'd also pay for materials yourself, so the total is higher."
+        : "A clear price is stated, but the offer doesn't confirm it covers your exact job. Ask them to confirm it applies.";
+    adjustments.push("cost: firm price, but job coverage unconfirmed");
+  } else if (cost?.status === "stated") {
     cost.status = "unclear";
     cost.detail =
       "A price is mentioned, but it doesn't settle the full cost of your exact job. Ask for the total.";
@@ -523,16 +630,16 @@ function conditionFor(dimension: Dimension, input: JobContext) {
   const materials = priorityPart(input.priorities, MATERIAL_WORDS);
   switch (dimension) {
     case "scope":
-      return `They'll do exactly your job: ${input.job.replace(/[.\s]+$/, "")}.`;
+      return `They'll do exactly your job: ${jobForMessage(input.job)}.`;
     case "cost":
       return "The total price for your job, including any extras.";
     case "timing":
       return timing
-        ? `A slot that fits your timing (${timing}), including any follow-up visit.`
+        ? `A time that suits you (${lowerFirst(timing)}), including any follow-up visit.`
         : "A time that works for you, and how many visits.";
     case "materials":
       return materials
-        ? `Materials match what you need (${materials}).`
+        ? `What's provided matches what you need (${lowerFirst(materials)}).`
         : "What they bring and what you'd need to buy.";
     case "preparation":
       return "What you need to do before and after the visit.";
@@ -588,6 +695,10 @@ export function recommend(
       "You said this is for later. Nothing here needs a decision now; reconfirm the details when you're ready.",
     );
   const failed = offers.filter((offer) => offer.status === "failed");
+  if (REVIEW_WORDS.test(input.priorities))
+    notes.push(
+      "You mentioned reviews. This check can't see provider ratings — look at them yourself before booking.",
+    );
   if (failed.length)
     notes.push(
       `${failed.map((offer) => offer.label).join(", ")} couldn't be checked. Try again to include ${failed.length > 1 ? "them" : "it"}.`,
@@ -780,6 +891,11 @@ export function prepareQuestionsResult(input: BookingInput) {
   );
 }
 
+const lowerFirst = (text: string) =>
+  text.charAt(0).toLowerCase() + text.slice(1);
+const REVIEW_WORDS =
+  /\b(reviews?|ratings?|rated|stars?|recommend(?:ed|ation)?s?)\b/i;
+
 function questionFor(dimension: Dimension, input: JobContext) {
   const timing = priorityPart(input.priorities, TIMING_WORDS);
   const materials = priorityPart(input.priorities, MATERIAL_WORDS);
@@ -790,16 +906,16 @@ function questionFor(dimension: Dimension, input: JobContext) {
       return "What's the total price for this job, including any extras, before I confirm?";
     case "timing":
       return timing
-        ? `Do you have a slot that fits my timing (${timing})? Would any follow-up visit fit too?`
+        ? `Can you come at a time that suits me (${lowerFirst(timing)})? Would any follow-up visit fit too?`
         : "When could you do it, and how many visits would it take?";
     case "materials":
       return materials
-        ? `I need: ${materials}. What will you bring, and what would I need to buy?`
+        ? `I'd like ${lowerFirst(materials)}. What will you bring, and what would I need to buy?`
         : "What will you bring, and what would I need to buy or arrange?";
     case "preparation":
       return "What do I need to do before and after the visit?";
     case "followup":
-      return "If something isn't done properly, how is it fixed, and is there a charge?";
+      return "If something isn't done properly, how is it fixed, and when could you come back?";
     case "identity":
       return "Who will come, and can they call me before arriving?";
     case "precautions":
@@ -807,32 +923,76 @@ function questionFor(dimension: Dimension, input: JobContext) {
   }
 }
 
+// Open questions for the recommended offer first; required areas are always confirmed.
 export function questionsForCheck(result: CheckResult) {
   if (result.route === "safety" || result.route === "clarify") return [];
   const best =
     result.offers.find(
       (offer) => offer.label === result.recommendation.bestOffer,
     ) || result.offers.find((offer) => offer.status === "checked");
-  const order = best ? [...best.blockers, ...best.unknowns] : result.required;
-  const dimensions = [...new Set(order)];
+  const open = best ? [...best.blockers, ...best.unknowns] : result.required;
+  const confirm = result.required.filter(
+    (dimension) =>
+      dimension === "cost" ||
+      ["identity", "precautions", "timing"].includes(dimension),
+  );
+  const dimensions = [...new Set([...open, ...confirm])];
   const questions = dimensions.map((dimension) => ({
-    dimension,
-    question: questionFor(dimension, result),
+    dimension: dimension as string,
+    question:
+      !open.includes(dimension) && best
+        ? confirmFor(dimension)
+        : questionFor(dimension, result),
   }));
-  if (result.city && questions.length < 5)
+  if (REVIEW_WORDS.test(result.priorities))
     questions.push({
-      dimension: "scope",
+      dimension: "reviews",
+      question:
+        "Could you share recent reviews or ratings for this exact service?",
+    });
+  if (result.city && questions.length < 6)
+    questions.push({
+      dimension: "location",
       question: `Do you serve ${result.city}?`,
     });
-  return questions.slice(0, 5);
+  return questions.slice(0, 6);
+}
+
+function confirmFor(dimension: Dimension) {
+  switch (dimension) {
+    case "cost":
+      return "Can you confirm the total price in writing, with no extra charges?";
+    case "timing":
+      return "Can you confirm the slot you mentioned is available?";
+    case "identity":
+      return "Can you confirm who will come and that they'll call before arriving?";
+    case "precautions":
+      return "Can you confirm which products you'll use?";
+    default:
+      return questionFor(dimension, { job: "", priorities: "" });
+  }
+}
+
+// Drops the customer's own uncertainty ("not sure if...") so the message reads as a request.
+function jobForMessage(job: string) {
+  const kept = clauses(job).filter(
+    (clause) =>
+      !/\b(not sure|unsure|i think|maybe|i don't know|idk|wondering|no idea)\b/i.test(
+        clause,
+      ),
+  );
+  return (kept.join(" ") || job).replace(/[.\s]+$/, "");
 }
 
 export function providerBrief(result: CheckResult) {
   if (result.route === "safety") return result.recommendation.reason;
   const questions = questionsForCheck(result);
+  const opener =
+    result.recommendation.verdict === "go"
+      ? "Hi, I'd like to book your service for this job:"
+      : "Hi, I'm looking for help with this job:";
   return [
-    `Hi, I'm looking for help with this job: ${result.job}`,
-    result.priorities ? `What matters to me: ${result.priorities}` : "",
+    `${opener} ${jobForMessage(result.job)}.`,
     "",
     questions.length
       ? "Before I book, could you please confirm:"

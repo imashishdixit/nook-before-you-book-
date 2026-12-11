@@ -1,0 +1,85 @@
+{
+  "slideCount": 10,
+  "minimumDeclaredSlideFontPt": 14,
+  "pdfBytes": 136786,
+  "pptxBytes": 73131,
+  "links": [
+    {
+      "slide": 1,
+      "label": "Working evidence log",
+      "url": "https://docs.google.com/document/d/1OvTx8cvjMbWjMEzAfKfTmGieWdYUMUq6rPJJ2MGXGpE/edit"
+    },
+    {
+      "slide": 2,
+      "label": "Working evidence log",
+      "url": "https://docs.google.com/document/d/1OvTx8cvjMbWjMEzAfKfTmGieWdYUMUq6rPJJ2MGXGpE/edit"
+    },
+    {
+      "slide": 3,
+      "label": "Try the discovery engine",
+      "url": "https://nook-before-you-book.vercel.app/research"
+    },
+    {
+      "slide": 4,
+      "label": "Working evidence log",
+      "url": "https://docs.google.com/document/d/1OvTx8cvjMbWjMEzAfKfTmGieWdYUMUq6rPJJ2MGXGpE/edit"
+    },
+    {
+      "slide": 5,
+      "label": "Working evidence log",
+      "url": "https://docs.google.com/document/d/1OvTx8cvjMbWjMEzAfKfTmGieWdYUMUq6rPJJ2MGXGpE/edit"
+    },
+    {
+      "slide": 6,
+      "label": "Working evidence log",
+      "url": "https://docs.google.com/document/d/1OvTx8cvjMbWjMEzAfKfTmGieWdYUMUq6rPJJ2MGXGpE/edit"
+    },
+    {
+      "slide": 7,
+      "label": "Open the functional MVP",
+      "url": "https://nook-before-you-book.vercel.app/"
+    },
+    {
+      "slide": 7,
+      "label": "Try the live MVP",
+      "url": "https://nook-before-you-book.vercel.app/"
+    },
+    {
+      "slide": 8,
+      "label": "Working evidence log",
+      "url": "https://docs.google.com/document/d/1OvTx8cvjMbWjMEzAfKfTmGieWdYUMUq6rPJJ2MGXGpE/edit"
+    },
+    {
+      "slide": 9,
+      "label": "Working evidence log",
+      "url": "https://docs.google.com/document/d/1OvTx8cvjMbWjMEzAfKfTmGieWdYUMUq6rPJJ2MGXGpE/edit"
+    },
+    {
+      "slide": 10,
+      "label": "Working evidence log",
+      "url": "https://docs.google.com/document/d/1OvTx8cvjMbWjMEzAfKfTmGieWdYUMUq6rPJJ2MGXGpE/edit"
+    },
+    {
+      "slide": 10,
+      "label": "Open MVP",
+      "url": "https://nook-before-you-book.vercel.app/"
+    },
+    {
+      "slide": 10,
+      "label": "Try discovery",
+      "url": "https://nook-before-you-book.vercel.app/research"
+    },
+    {
+      "slide": 10,
+      "label": "Working evidence log",
+      "url": "https://docs.google.com/document/d/1OvTx8cvjMbWjMEzAfKfTmGieWdYUMUq6rPJJ2MGXGpE/edit"
+    }
+  ],
+  "contentStatus": "Working draft: non-blind assisted labels and source-permission limitations explicitly disclosed. Shared Google Doc must be updated.",
+  "minimumObservedPdfFontPt": 14.0,
+  "pdfLinkAnnotations": 14,
+  "minimumObservedPptxFontPt": 14.0,
+  "pptxSlideCount": 10,
+  "pptxNativeRender": "Not performed; PDF visuals checked and PPTX uses the same geometry, fonts and line breaks",
+  "fellowNameCheck": "No name found in slide text or PDF metadata"
+}

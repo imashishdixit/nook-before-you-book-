@@ -1,0 +1,35 @@
+{
+  "auditedOn": "2026-12-11",
+  "purpose": "Prevent unsupported claims from entering the slide deck or shared evidence log.",
+  "goldenSet": {
+    "status": "Human-label provenance not established; earlier score withdrawn as a human evaluation",
+    "reason": "The screenshot supplied by the user did not expose legible labels. The assistant subsequently authored golden_set_labelled.csv and its reasons, then scored that file as if it were the user's hand labels. This was incorrect.",
+    "invalidHumanScore": "13/20 (65%) for each of two dimensions",
+    "treatment": "Retain prior files for audit. The user subsequently supplied all 20 labels; recomputation is recorded in golden_set_user_agreement.json as AI-assisted, non-blind reference agreement, not independent accuracy.",
+    "blindingCaveat": "Four Reddit items had already been discussed with AI classifications/corrections, and the assistant supplied worked answers for other selected items. The existing set cannot be described as an entirely unseen blind holdout."
+  },
+  "appStore": {
+    "status": "Permission or other lawful basis for automated collection/analysis and redistribution not established",
+    "technicalHistory": "One public feed of 50 reviews was obtained; 32 selected records were processed in saved Gemini runs.",
+    "treatment": "Keep the historical counts visible in the audit, but do not treat the 32 records as a cleared submission corpus, publish their excerpts, or fetch/process more while the permission question remains unresolved.",
+    "caveat": "Technical availability and non-commercial intent alone do not establish permission. This is a source-governance limitation, not a legal determination."
+  },
+  "narrativeCorrections": [
+    "Do not claim none of the participants wrote reviews: P6 explicitly reported a three-star rating with comments; other review histories were not systematically established.",
+    "Annual use in one category does not rule out other-category repeat within 90 days. It establishes neither a positive nor a negative target-metric outcome without more evidence.",
+    "Interview return groups are based on retrospective self-reports, not measured platform transactions.",
+    "Do not express need, consideration, booking and completion as a product of unconditional rates. Use a diagnostic pathway or explicitly defined conditional probabilities.",
+    "Do not assume all deferred tasks occurred inside the original 90-day window or that extra bookings by already-returned participants would change that anchor's binary outcome.",
+    "No evidence establishes that the proposed intervention is cheaper than customer acquisition, causes repeat lift, or outperforms generic AI or a plain checklist.",
+    "Retest ratings are the coordinator's assessments; offers and functionality changed across rounds, so this is not a controlled experiment.",
+    "All three round-two goals were reported partly achieved. Intended next steps are not actual completed bookings.",
+    "Standard detergents and same-day identity disclosure are not proof of danger or an impossible pre-call. Safety or suitability must not be certified from a provider claim.",
+    "Temperature zero and a fixed seed do not guarantee stable LLM interpretations across all requests. Two matching technical runs are not general accuracy evidence."
+  ],
+  "submissionGates": [
+    "Transparent AI-assisted/non-blind provenance for submitted labels; fresh permitted human labels before claiming independent accuracy",
+    "Resolved permission/scope for any external corpus used in the final submission",
+    "Correct the shared Google evidence log; local edits do not update the published document automatically",
+    "Treat current deck as a working draft until those evidence gaps are resolved"
+  ]
+}

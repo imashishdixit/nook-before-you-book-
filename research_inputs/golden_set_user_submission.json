@@ -1,0 +1,29 @@
+{
+  "receivedOn": "2026-12-11",
+  "source": "Labels explicitly supplied by the user in response to the actual-labels clarification",
+  "provenance": "Submitted after assistant-generated labels and model examples had already been exposed. This is an AI-assisted, non-blind reference review, not an independent holdout or proof the labels predated model output.",
+  "sourceTextReference": "golden_set_items.json; all 20 IDs and source texts were supplied in the user's response",
+  "sourcePermissionCaveat": "Sixteen items originate from the previously collected App Store batch whose automated-use permission was not established. Do not claim source clearance or publicly reproduce those excerpts on this basis.",
+  "labels": [
+    { "goldenId": "G01", "sourceId": "APS_14870110831", "stage": "Post-service", "returnStatus": "Unknown", "why": "General praise for how several past jobs went; no dates given" },
+    { "goldenId": "G02", "sourceId": "APS_14887257993", "stage": "Post-service", "returnStatus": "Unknown", "why": "Praises the professional's work quality" },
+    { "goldenId": "G03", "sourceId": "APS_14865301293", "stage": "Post-service", "returnStatus": "Unknown", "why": "First-time user happy with how the utensil washing went" },
+    { "goldenId": "G04", "sourceId": "APS_14874176798", "stage": "Unknown", "returnStatus": "Unknown", "why": "Mostly vague praise with a passing note on AC transparency" },
+    { "goldenId": "G05", "sourceId": "APS_14883168130", "stage": "Booking decision", "returnStatus": "Unknown", "why": "About prices and which services the catalogue offers" },
+    { "goldenId": "G06", "sourceId": "APS_14882926894", "stage": "Booking decision", "returnStatus": "Unknown", "why": "About a surcharge at booking" },
+    { "goldenId": "G07", "sourceId": "APS_14878072006", "stage": "Booking decision", "returnStatus": "Unknown", "why": "Confusion over package duration and credit when booking" },
+    { "goldenId": "G08", "sourceId": "APS_14877546339", "stage": "Booking decision", "returnStatus": "Unknown", "why": "Platform fee added back in the cart" },
+    { "goldenId": "G09", "sourceId": "APS_14882597635", "stage": "Booking decision", "returnStatus": "Unknown", "why": "Misguided while booking, ended up paying for duplicate services" },
+    { "goldenId": "G10", "sourceId": "APS_14866920593", "stage": "Booking decision", "returnStatus": "Unknown", "why": "Platform fee and GST at checkout" },
+    { "goldenId": "G11", "sourceId": "APS_14878245237", "stage": "Post-service", "returnStatus": "Unknown", "why": "Mostly about failed delivery of a prepaid plan, support and refund; earlier InstaHelp has no 90-day proof" },
+    { "goldenId": "G12", "sourceId": "APS_14878767068", "stage": "Post-service", "returnStatus": "Unknown", "why": "Technicians misled and added extra charges during visits" },
+    { "goldenId": "G13", "sourceId": "APS_14889650598", "stage": "Post-service", "returnStatus": "Unknown", "why": "Sofa still stained after cleaning, no support response" },
+    { "goldenId": "G14", "sourceId": "APS_14878694588", "stage": "Post-service", "returnStatus": "Unknown", "why": "Mainly about unprofessional workers and poor results" },
+    { "goldenId": "G15", "sourceId": "APS_14886283918", "stage": "Post-service", "returnStatus": "Unknown", "why": "Faulty repair part and support refusing help" },
+    { "goldenId": "G16", "sourceId": "APS_14874082420", "stage": "Booking decision", "returnStatus": "Unknown", "why": "Total shown at booking increases at confirmation" },
+    { "goldenId": "G17", "sourceId": "RDT002_A05", "stage": "Provider choice", "returnStatus": "Unknown", "why": "Support unhelpful, so will use local vendors instead" },
+    { "goldenId": "G18", "sourceId": "RDT002_A06", "stage": "Post-service", "returnStatus": "Unknown", "why": "Praises cleaning work; 3-4 times a year does not show a 90-day gap" },
+    { "goldenId": "G19", "sourceId": "RDT002_A09", "stage": "Post-service", "returnStatus": "Unknown", "why": "Good bathroom cleaning experiences; yearly use" },
+    { "goldenId": "G20", "sourceId": "RDT002_A12", "stage": "Post-service", "returnStatus": "Unknown", "why": "Drain block technician did nothing" }
+  ]
+}

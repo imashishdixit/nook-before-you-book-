@@ -1,0 +1,95 @@
+{
+  "receivedOn": "2026-12-11",
+  "versionTested": "booking-fit-2.0 (public deployment, per coordinator)",
+  "source": "Coordinator-relayed participant retests on the same real tasks as round one. Not independently observed by the assistant.",
+  "privacy": "Neighbourhoods omitted. No names, contact details or documents recorded. Providers are not identified.",
+  "counts": {
+    "sessions": 3,
+    "checksCompletedWithoutError": "All runs reported (6 single/multi-offer runs) — versus 2 of 3 sessions failing in round one",
+    "unassisted": 3,
+    "goalFullyAchieved": 0,
+    "goalPartlyAchieved": 3,
+    "goalNotAchieved": 0,
+    "coordinatorUsabilityRatings": { "P1": { "round1": 4, "round2": 8 }, "P5": { "round1": 7, "round2": 9 }, "P2": { "round1": 4, "round2": 8 } },
+    "ratingAttribution": "Coordinator's ratings, not participant self-ratings.",
+    "whyPartly": "In each case the participant chose an offer and a next step, but booking happens outside the tool, which is by design."
+  },
+  "sessions": [
+    {
+      "participantId": "P1", "city": "Pune", "task": "Balcony-only cleaning",
+      "offers": [
+        { "label": "A", "kind": "written", "summary": "Deep-clean listing stating balcony cleaning charged extra, quoted after visit" },
+        { "label": "B", "kind": "recalled", "summary": "Balcony-only cleaning, INR 699, weekend slots" }
+      ],
+      "verdicts": { "A alone": "Don't book this as written", "A and B": "Option B is the closer fit — but ask first" },
+      "unassisted": true,
+      "participantExplanation": "It showed me the exact line saying balcony is extra in A. B is only for the balcony and has a fixed price, so B is better, but I should still check a couple of things.",
+      "agreedWithVerdict": "Yes",
+      "message": "Would send with changes: remove a line copied from her own job text ('Not sure if balcony is included...'); add weekend and reviews questions. The A+B message dropped the fixed-price question.",
+      "problems": ["B's price rated Covered in one run and Unclear in another", "Reviews listed as a priority were ignored"],
+      "nextStep": "WhatsApp provider B to confirm the weekend slot and the INR 699 total, then book a Saturday",
+      "goal": "Partly achieved",
+      "timing": "About 4 s (A), about 6 s (A+B)",
+      "quote": "Finally it told me balcony is extra, which I couldn't figure out without chatting with support."
+    },
+    {
+      "participantId": "P5", "city": "Bengaluru", "task": "Mosquito mesh on three windows",
+      "offers": [
+        { "label": "A", "kind": "written", "summary": "INR 399/window, hardware arranged by customer, weekday-morning visits only" },
+        { "label": "B", "kind": "written", "summary": "INR 449/window all-inclusive, evening and weekend slots, free fix visit within 15 days" }
+      ],
+      "verdicts": { "A alone": "Don't book this as written", "A and B": "Looks like a fit — Option B covers what you asked for" },
+      "unassisted": true,
+      "participantExplanation": "A wants me to buy the hardware myself and only comes on weekday mornings, so it's the same trap as last time. B includes the materials and comes in the evening.",
+      "agreedWithVerdict": "Yes",
+      "message": "Would send A's message with a wording fix ('I need: Materials included.' reads awkwardly). No message was generated for B because it was a fit.",
+      "problems": ["A's follow-up row rated Covered in one run because of weekday-morning revisits, Conflicts in another"],
+      "nextStep": "Call B to confirm a Saturday slot and that INR 449 includes everything, then book; drop the DIY kit in her cart",
+      "goal": "Partly achieved, close to fully",
+      "timing": "About 7 s (A)",
+      "quote": "It caught the customer-provided hardware and the weekday-only revisit, and pointed me to the one that does evenings."
+    },
+    {
+      "participantId": "P2", "city": "Bengaluru", "task": "Cleaning four thick curtains with a toddler at home",
+      "offers": [
+        { "label": "A", "kind": "written", "summary": "Dry cleaning INR 249/panel; heavy or thick curtains may attract additional charges; standard detergents; technician details on the day" },
+        { "label": "B", "kind": "recalled", "summary": "At-home steam cleaning INR 1,200 flat, child-safe products, pre-call 30 minutes before, evening or Sunday slots" }
+      ],
+      "verdicts": { "A alone": "Ask before you book", "A and B": "Option B is the closer fit — but ask first" },
+      "unassisted": true,
+      "participantExplanation": "A might charge extra for thick curtains and it's pickup, not at home. B fits better, but it still wants me to confirm the price and the products.",
+      "agreedWithVerdict": "Partly",
+      "message": "Would send A's message as is (asks who is coming, pre-call, products, precautions). The A+B message dropped the technician question.",
+      "problems": ["B's 'flat, no extra charge' price still marked Unclear", "A's standard detergents and same-day technician details flagged only as ask-first, not conflicts"],
+      "nextStep": "WhatsApp B to confirm the INR 1,200 total in writing and book the Sunday slot during her son's nap",
+      "goal": "Partly achieved",
+      "timing": "About 3 s (A), about 5 s (A+B)",
+      "quote": "It asked who's coming and what products they use, which is exactly what I care about with a toddler at home."
+    }
+  ],
+  "remainingIssuesReported": [
+    "Same offer rated differently between runs",
+    "No provider message when the verdict is a fit",
+    "Job text copied word for word into the message",
+    "Reviews not considered",
+    "Safety-related ratings too soft",
+    "Three-offer run took about 24 s with limited progress feedback",
+    "Small, light-grey text still hard to read"
+  ],
+  "v21Fixes": {
+    "version": "booking-fit-2.1, local only until redeployed",
+    "consistency": "Model temperature set to 0 with a fixed seed; price, follow-up, identity and product-safety ratings now decided by fixed rules on the offer text. All three reconstructed retest scenarios gave identical ratings on two consecutive live runs.",
+    "rulesAdded": [
+      "Price quoted only after a visit → conflicts when the customer wants a fixed upfront price (P1 option A)",
+      "'May attract additional charges' → unclear; 'flat, no extra charge' no longer misread as an extra charge (P2)",
+      "A firm price for an explicitly stated job → covered; firm price but job coverage unconfirmed → unclear",
+      "Revisits limited to weekday mornings → conflicts with evening/weekend needs (P5 option A)",
+      "Technician details only on the day → conflicts with a pre-call/known-technician request (P2 option A)",
+      "Standard detergents → conflicts with a child-safe request (P2 option A)"
+    ],
+    "message": "A message is now produced for every verdict, including fits (a booking confirmation). It is editable before copying, drops the customer's own uncertainty phrases, always confirms the total price and timing, and asks for reviews when the customer mentioned them.",
+    "reviews": "When reviews are a priority, the result notes that the tool cannot see provider ratings.",
+    "ux": "Darker, larger secondary text; multi-offer progress note explains sequential checking.",
+    "verification": "Live Gemini runs on reconstructed P1, P2 and P5 scenarios (wording approximated from the coordinator's notes); mocked-AI browser checks; production build. Not a participant retest."
+  }
+}

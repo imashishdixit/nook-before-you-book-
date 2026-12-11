@@ -70,7 +70,8 @@ export async function generateStructured<T extends z.ZodType>(
                 { role: "user", parts: [{ text: JSON.stringify(data) }] },
               ],
               generationConfig: {
-                temperature: 0.1,
+                temperature: 0,
+                seed: 17,
                 maxOutputTokens,
                 responseMimeType: "application/json",
                 responseJsonSchema: providerSchema,
