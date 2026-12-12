@@ -1,6 +1,6 @@
 # AI Evidence Log: Urban Company 90-Day Repeat Study
 
-**Working draft, corrected 11 December 2026. Assisted evaluation is reported transparently; external-source permission checks remain unresolved.** Independent student project, not affiliated with Urban Company.
+**Working draft, updated 12 December 2026; study evidence dated 11 December 2026. Assisted evaluation is reported transparently; external-source permission checks remain unresolved.** Independent student project, not affiliated with Urban Company.
 
 ## Important Correction
 
@@ -10,11 +10,19 @@ The user has now explicitly submitted all 20 labels. Recalculation against the s
 
 ## 1. Testable Links
 
-- [Discovery engine](https://nook-before-you-book.vercel.app/research)
+- [Saved research overview and discovery engine](https://nook-before-you-book.vercel.app/research)
 - [Customer MVP](https://nook-before-you-book.vercel.app/)
 - [Shared evidence-log document](https://docs.google.com/document/d/1OvTx8cvjMbWjMEzAfKfTmGieWdYUMUq6rPJJ2MGXGpE/edit)
 
 Local changes do not update the shared Google Doc. Replace its earlier text with this corrected version before submission. Public page access was checked earlier; that does not guarantee every future AI request will succeed.
+
+### Always-Visible Research Overview
+
+The website now includes a read-only **Overview** as the default research screen. Its public URL is **https://nook-before-you-book.vercel.app/research**. The implementation is local until the updated website is manually published; the existing public deployment is not automatically updated by these edits. The local preview is **http://localhost:3000/research**.
+
+The overview contains the six-interview aggregate synthesis, historical source volumes and permission limits, two coordinator-relayed usability rounds, three assistant-made AI corrections, assisted/non-blind reference-evaluation caveats, and original source/context links. Its evidence date is 11 December 2026. It is a curated saved study summary, **not a fresh Gemini run, a live customer dataset, or independent validation**.
+
+The summary is bundled with the website and is visible to every visitor on a fresh visit or refresh, without an AI call, browser storage, login or import. No raw interviews, personal identifiers, review excerpts or private research files are included. The live Sources, Findings and Human checks workspace remains separate and session-only: adding records or running analysis does not update or publicly publish the overview. Export working research before refreshing. Future changes to the saved overview require a reviewed website update.
 
 ## 2. Workflow and Provenance
 
@@ -22,7 +30,7 @@ The discovery engine accepts researcher-supplied excerpts with source IDs, URLs,
 
 Annotations cover journey stage, reported return status, need triggers, expectations, alternatives, uncertainty and evidence-linked opportunity hypotheses. Company documents are context, not individual customer feedback. The discovery prompt/run version is retained in the private raw outputs. Model used in recorded runs: `gemini-3.5-flash-lite`.
 
-The live research workspace is session-only. It does not automatically scrape UC or fetch submitted URLs. Inputs require the researcher's permission attestation. Keep raw interviews and credentials private.
+The saved Overview is read-only and always available after the updated website is published. The live research workspace is session-only. It does not automatically scrape UC or fetch submitted URLs. Inputs require the researcher's permission attestation. Keep raw interviews and credentials private.
 
 ## 3. Corpus: What Was Processed and What Can Be Claimed
 

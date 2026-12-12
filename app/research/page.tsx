@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState, type FormEvent } from "react";
+import { useEffect, useRef, useState, type FormEvent } from "react";
 import {
   ArrowDownToLine,
   ArrowRight,
@@ -21,6 +21,8 @@ import {
 } from "lucide-react";
 import { CSV_HEADERS, parseSourceCsv } from "@/lib/import";
 import { RedditFinder } from "@/components/source-finder";
+import { PrototypeBrand } from "@/components/prototype-brand";
+import { ResearchOverview } from "@/components/research-overview";
 import {
   deduplicate,
   evaluate,
@@ -37,8 +39,9 @@ import {
   type Source,
 } from "@/lib/research";
 
-type Tab = "Sources" | "Findings" | "Human checks" | "Research kit";
+type Tab = "Overview" | "Sources" | "Findings" | "Human checks" | "Research kit";
 const tabs: { name: Tab; icon: typeof Search }[] = [
+  { name: "Overview", icon: FileText },
   { name: "Sources", icon: Layers3 },
   { name: "Findings", icon: Search },
   { name: "Human checks", icon: ClipboardCheck },
@@ -65,7 +68,9 @@ function download(name: string, content: string, mime = "text/plain") {
 }
 
 export default function ResearchWorkspace() {
-  const [tab, setTab] = useState<Tab>("Sources");
+  const [tab, setTab] = useState<Tab>("Overview");
+  const heading = useRef<HTMLHeadingElement>(null);
+  const previousTab = useRef(tab);
   const [sources, setSources] = useState<Source[]>([]);
   const [draft, setDraft] = useState<Source>(blankSource("S001"));
   const [labels, setLabels] = useState<Record<string, HumanLabel>>({});
@@ -90,6 +95,13 @@ export default function ResearchWorkspace() {
     setError("");
     setNotice("");
   };
+
+  useEffect(() => {
+    if (previousTab.current !== tab) {
+      previousTab.current = tab;
+      heading.current?.focus();
+    }
+  }, [tab]);
 
   function addSources(incoming: Source[]) {
     const parsed = requestSchema.safeParse({
@@ -204,16 +216,11 @@ export default function ResearchWorkspace() {
             className="brand"
             aria-label="Return research home"
             onClick={() => {
-              setTab("Sources");
+              setTab("Overview");
               clearFeedback();
             }}
           >
-            <span className="brand-symbol">
-              <RotateCcw size={24} strokeWidth={1.7} />
-            </span>
-            <span>
-              return<span className="brand-period">.</span>
-            </span>
+            <PrototypeBrand />
           </button>
           <div className="masthead-caption">
             A FIELD GUIDE TO THE NEXT BOOKING
@@ -233,8 +240,14 @@ export default function ResearchWorkspace() {
               <div className="eyebrow">
                 <span className="eyebrow-line" /> PEOPLE FIRST. PATTERNS SECOND.
               </div>
-              <h1>
-                {tab === "Sources" ? (
+              <h1 id="research-title" ref={heading} tabIndex={-1}>
+                {tab === "Overview" ? (
+                  <>
+                    The research behind
+                    <br />
+                    <em>Before You Book.</em>
+                  </>
+                ) : tab === "Sources" ? (
                   <>
                     The story behind
                     <br />
@@ -261,7 +274,9 @@ export default function ResearchWorkspace() {
                 )}
               </h1>
               <p className="lede">
-                {tab === "Sources"
+                {tab === "Overview"
+                  ? "Inspect the study, its findings and its limits. Then try the discovery engine with your own permitted sources."
+                  : tab === "Sources"
                   ? "Collect real experiences. Notice what matters. Find a problem worth solving."
                   : tab === "Findings"
                     ? "These are clues, not conclusions. Follow each one back to the people behind it."
@@ -313,9 +328,11 @@ export default function ResearchWorkspace() {
               <span>
                 {busy
                   ? "Gemini is reading..."
-                  : run
+                    : tab === "Overview"
+                      ? "Saved study / 11 Dec 2026"
+                      : run
                     ? "Analysis ready for review"
-                    : `${unique.length} sources collected`}
+                    : `${unique.length} live sources collected`}
               </span>
             </div>
           </div>
@@ -331,8 +348,20 @@ export default function ResearchWorkspace() {
             </div>
           )}
 
+          {tab === "Overview" && (
+            <ResearchOverview onOpenWorkspace={() => {
+              setTab("Sources");
+              clearFeedback();
+            }} />
+          )}
+
           {tab === "Sources" && (
             <>
+              <div className="message">
+                Live workspace: add permitted records for a new analysis. This
+                session is separate from the saved study in Overview and is not
+                published to other visitors. Export before refreshing.
+              </div>
               <div className="section-heading">
                 <div>
                   <div className="section-kicker">01 / THE RAW MATERIAL</div>
@@ -1055,8 +1084,9 @@ export default function ResearchWorkspace() {
           {tab === "Research kit" && <ResearchKit />}
           <footer className="workspace-footer">
             <span>
-              <LockKeyhole size={13} /> Session-only workspace. Export before
-              refreshing; raw research is not saved to a database.
+              <LockKeyhole size={13} /> The saved overview stays available.
+              Your live workspace is session-only: export before refreshing.
+              Raw research is not saved to a database or published automatically.
             </span>
             <button
               className="text-button"
@@ -1366,10 +1396,10 @@ function ResearchKit() {
           </p>
           <p>
             A hypothesis-led customer prototype is available at the main site.
-            It has not been validated by these interviews. Test a genuine task
-            with at least 3 original segment participants, and change or replace
-            the prototype if the evidence points elsewhere. This workspace is
-            not a substitute for those deliverables.
+            The saved Overview reports the existing interviews and two relayed
+            rounds of task testing; it does not claim validated retention impact.
+            Use this blank kit for further research and keep new results separate
+            from that historical study.
           </p>
         </div>
       </section>

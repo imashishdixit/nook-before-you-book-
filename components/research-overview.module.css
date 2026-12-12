@@ -1,0 +1,200 @@
+.overview {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 40px;
+  overflow-wrap: anywhere;
+}
+.overview > section > h2 {
+  margin-bottom: 14px;
+}
+.introduction,
+.workspace {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  padding: 26px;
+  border-radius: 12px;
+  background: var(--wash);
+}
+.introduction > div,
+.workspace > div {
+  max-width: 720px;
+}
+.introduction h2,
+.workspace h2 {
+  font-size: 24px;
+  margin: 8px 0 12px;
+}
+.introduction p,
+.workspace p,
+.description,
+.references p {
+  color: var(--muted);
+  line-height: 1.8;
+}
+.label {
+  color: var(--accent-hover);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+.summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin: 0;
+}
+.summary > div {
+  border-bottom: 1px solid var(--line);
+  padding: 0 0 22px;
+}
+.summary dt {
+  font-weight: 600;
+}
+.summary dd {
+  margin: 8px 0;
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.summary dd span {
+  display: block;
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.65;
+}
+.tableScroll {
+  max-width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  margin-top: 18px;
+}
+.tableScroll table {
+  width: 100%;
+  min-width: 540px;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 14px;
+}
+.tableScroll caption {
+  text-align: left;
+  padding: 14px 18px;
+  color: var(--muted);
+  font-size: 12px;
+}
+.tableScroll th,
+.tableScroll td {
+  padding: 16px 18px;
+  vertical-align: top;
+  border-top: 1px solid var(--line);
+}
+.tableScroll thead {
+  background: var(--note);
+}
+.tableScroll tbody th {
+  min-width: 155px;
+  font-weight: 600;
+}
+.tableScroll td {
+  color: var(--muted);
+}
+.findings {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+  margin-top: 24px;
+}
+.findings article {
+  border-top: 1px solid var(--line);
+  padding-top: 20px;
+}
+.findings h3 {
+  margin: 10px 0;
+}
+.findings p + p {
+  margin-top: 12px;
+}
+.provenance {
+  color: var(--muted);
+  font-size: 12px;
+}
+.caveat {
+  margin-top: 18px;
+  padding: 18px 20px;
+  border-left: 3px solid var(--border-strong);
+  background: var(--note);
+  color: var(--muted);
+}
+.corrections {
+  padding-left: 24px;
+  margin: 24px 0;
+}
+.corrections li {
+  padding-left: 8px;
+  margin-bottom: 20px;
+}
+.corrections li::marker {
+  color: var(--accent);
+  font-weight: 700;
+}
+.corrections p {
+  margin-top: 8px;
+  color: var(--muted);
+}
+.evaluation {
+  border-block: 1px solid var(--line);
+  padding: 16px 0;
+}
+.evaluation summary {
+  cursor: pointer;
+  font-weight: 600;
+  padding: 8px 0;
+}
+.evaluation p {
+  margin-top: 16px;
+  color: var(--muted);
+}
+.references ul {
+  padding-left: 22px;
+  margin: 0 0 20px;
+}
+.references li + li {
+  margin-top: 12px;
+}
+.workspace {
+  background: var(--note);
+}
+@media (max-width: 800px) {
+  .introduction,
+  .workspace {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+@media (max-width: 600px) {
+  .overview {
+    gap: 30px;
+  }
+  .summary,
+  .findings {
+    grid-template-columns: 1fr;
+  }
+  .summary {
+    gap: 18px;
+  }
+  .summary dd {
+    font-size: 36px;
+  }
+  .introduction,
+  .workspace {
+    padding: 20px;
+  }
+  .introduction h2,
+  .workspace h2 {
+    font-size: 22px;
+  }
+}

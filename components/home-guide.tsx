@@ -18,6 +18,7 @@ import {
   type SavedNote,
 } from "../lib/home-guide";
 import styles from "./home-guide.module.css";
+import { PrototypeBrand } from "./prototype-brand";
 
 const STORAGE_KEY = "nook-notes-v1";
 const notesSchema = z.array(savedNoteSchema).max(10);
@@ -512,20 +513,10 @@ export default function HomeGuide() {
     <div className={styles.home}>
       <div className={styles.shell}>
         <header className={styles.masthead}>
-          <div className={styles.brand} aria-label="nook.">
-            <svg
-              width="30"
-              height="32"
-              viewBox="0 0 30 32"
-              fill="none"
-              aria-hidden="true"
-            >
-              <path d="M3 14 15 4l12 10v14H3V14Z" />
-              <path d="M11 28V17h8v11M8 13h4" />
-            </svg>
-            nook<span>.</span>
+          <div className={styles.brand}>
+            <PrototypeBrand />
           </div>
-          <p className={styles.brandCaption}>Home, understood</p>
+          <p className={styles.brandCaption}>Nook / Home, understood</p>
           <nav className={styles.nav} aria-label="Main navigation">
             <a
               href="/research"

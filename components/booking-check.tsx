@@ -10,7 +10,6 @@ import {
   Copy,
   Download,
   FileText,
-  Home,
   LoaderCircle,
   Plus,
   ShieldCheck,
@@ -40,6 +39,7 @@ import {
   type SavedCheck,
 } from "@/lib/booking-check";
 import styles from "./booking-check.module.css";
+import { PrototypeBrand } from "./prototype-brand";
 
 type Screen = "job" | "offer" | "result" | "saved";
 const STORAGE_KEY = "nook-fit-v2";
@@ -475,10 +475,9 @@ export default function BookingCheck() {
             disabled={busy}
             aria-label="Start a new booking check"
           >
-            <Home size={25} strokeWidth={1.4} />
-            nook<span>.</span>
+            <PrototypeBrand />
           </button>
-          <span className={styles.tagline}>Before you book.</span>
+          <span className={styles.tagline}>Nook / Before you book.</span>
           <nav aria-label="Workspace">
             <a href="/research" target="_blank" rel="noopener noreferrer">
               Research <span className={styles.srOnly}>(new tab)</span>
