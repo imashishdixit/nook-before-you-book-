@@ -329,7 +329,7 @@ export default function ResearchWorkspace() {
                 {busy
                   ? "Gemini is reading..."
                     : tab === "Overview"
-                      ? "Saved study / 11 Dec 2026"
+                      ? "Study updated / 13 Dec 2026"
                       : run
                     ? "Analysis ready for review"
                     : `${unique.length} live sources collected`}
